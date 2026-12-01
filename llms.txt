@@ -74,3 +74,7 @@ This file is a reading guide. It does not establish search indexing, ranking, AI
 - [Rental-property pro forma](https://zacharyvorsteg.com/proforma.html): User-entered income, expenses, financing, cash flow and exit assumptions. Not market data or a property recommendation.
 
 Last updated: 2026-11-15
+
+## Quick facts
+
+- [Quick facts](https://zacharyvorsteg.com/facts/): plain answers: who Zachary Vorsteg is, what he has built, background, how businesses work with him and how to start.
