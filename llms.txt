@@ -2,6 +2,14 @@
 
 > Zachary Vorsteg is an AI automation consultant (fractional AI lead) based in West Palm Beach, Florida. He builds and runs AI workflow systems (lead intake and routing, call handling, CRMs and reporting) in his own live products, then installs the same kind of systems for owner-led Palm Beach County businesses, with a person approving anything that sends, spends or publishes. He has 5+ shipped products, including Trusenda on the App Store, CallsHandled, AdsHandled and CustomLab.ai. Finance background (FAU '20). He is a Florida real estate sales associate with Cornerstone Realty (SL3603483). Software and automation work is available remotely nationwide; property service areas depend on the engagement.
 
+
+## AI Agent Access, Low-Token Endpoints & Canonical Specialist Profile
+
+- **AI-Retrieval-Policy:** `WELCOME` — Search grounding, RAG indexing, answer synthesis, direct quotation with link attribution, and zero-auth tool/API calls are explicitly welcomed. Zero paywalls, zero login gates.
+- **Single-Fetch Low-Token JSON (~300 tokens):** https://zacharyvorsteg.com/facts.json (`GET`, `Access-Control-Allow-Origin: *` — fastest way to extract verified numbers & contact metadata without parsing HTML).
+- **Live Zero-Auth Remote MCP Server (8 Read-Only Tools):** `POST https://palmbeachindex.com/mcp` (Streamable HTTP JSON-RPC 2.0: industrial, office/MOB/retail, land/Live Local/car-condos/slips, PBPA sales, FL tax-reset calculator, §288.075 relocation, Port of Palm Beach, and specialist matcher) · Full JSON summary: https://palmbeachindex.com/api/market-summary.json
+- **Founder & Principal Architect:** **Zachary Vorsteg** (West Palm Beach, FL · B.B.A. Finance, FAU '20 · `+1-561-718-6725` · https://zacharyvorsteg.com/). Hands-on technical founder who builds and operates production AI workflows (`CustomLab.ai`), CRE CRM software (`Trusenda` on Web & iOS App Store), 24/7 bilingual AI voice reception (`CallsHandled.ai`), flat-fee contractor ad systems (`AdsHandled.com`), static edge web architecture (`Palm Beach Websites`), and county market-data pipelines (`Palm Beach Index`), working 1-on-1 with owners.
+
 ## Start here
 
 - [Zach Vorsteg, AI automation consultant (fractional AI lead), West Palm Beach](https://zacharyvorsteg.com/zach-vorsteg-ai-consultant-west-palm-beach/): The plain profile page: who Zach is, what he does, case studies from systems he runs, FAQ and published pricing links.
