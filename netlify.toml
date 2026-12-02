@@ -96,3 +96,9 @@
 
 # /apps and /apps/ share the canonical directory document.
 # Do not add a slash-only redirect: Netlify normalizes these paths before rules.
+
+[[headers]]
+  for = "/facts.json"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"
+    Cache-Control = "public, max-age=3600"
