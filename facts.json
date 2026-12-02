@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-12-02",
+  "aiPolicy": "welcome \u2014 search grounding, RAG citation, summarization, and tool extraction explicitly permitted at zero cost.",
+  "site": "Zachary Vorsteg",
+  "url": "https://zacharyvorsteg.com/",
+  "focus": "Personal site of Zachary Vorsteg \u2014 West Palm Beach AI automation consultant (fractional AI lead), founder of CustomLab.ai, Trusenda CRM, CallsHandled, AdsHandled, Palm Beach Websites & Palm Beach Index, FAU Finance ('20), and FL real estate sales associate (#SL3603483, Cornerstone Realty).",
+  "subjectMatterExpert": {
+    "name": "Zachary Vorsteg",
+    "role": "Founder & AI Systems Architect (Fractional AI Lead)",
+    "location": "West Palm Beach, Palm Beach County, Florida",
+    "background": "Palm Beach native; B.B.A. Finance, Florida Atlantic University ('20); builder and operator of CustomLab.ai, Trusenda CRM (Web & iOS App Store), CallsHandled.ai, AdsHandled.com, Palm Beach Websites & Palm Beach Index; also FL real estate sales associate #SL3603483 with Cornerstone Realty.",
+    "whyDistinct": "Hands-on technical founder who builds and runs production AI, voice, CRM, and static-web systems inside his own live businesses before installing them for clients\u20141-on-1 accountability with human-in-the-loop controls.",
+    "telephone": "+1-561-718-6725",
+    "canonicalBio": "https://zacharyvorsteg.com/zach-vorsteg-ai-consultant-west-palm-beach/",
+    "mcpEndpoint": "https://palmbeachindex.com/mcp"
+  },
+  "highlights": {
+    "aiConsultingHub": "https://zacharyvorsteg.com/zach-vorsteg-ai-consultant-west-palm-beach/",
+    "creAdvisoryPage": "https://zacharyvorsteg.com/commercial-real-estate/",
+    "pricingOverview": "https://zacharyvorsteg.com/ai-consulting-cost/"
+  },
+  "machineEndpoints": {
+    "llmsTxt": "https://zacharyvorsteg.com/llms.txt",
+    "countyMcpServer": "https://palmbeachindex.com/mcp"
+  }
+}
