@@ -9,7 +9,7 @@
   if (location.origin !== origin || !/^G-[A-Z0-9]+$/.test(id)) return;
   /* Missing/invalid data-page: fall back to current URL (do not throw). */
   let page;
-  if (typeof pageAttr === 'string' && pageAttr.startsWith(origin + '/')) page = pageAttr;
+  if (typeof pageAttr === 'string' && pageAttr.startsWith(origin + '/')) page = pageAttr.split('#')[0].split('?')[0] + location.search;
   else page = origin + location.pathname + location.search;
   if (window.gtag || window.google_tag_manager || document.querySelector('script[src*="googletagmanager.com"]')) return;
   window.__siteAnalyticsConsent = true;
@@ -23,16 +23,16 @@
     const value = values[0].toLowerCase();
     return allowed.has(value) ? value : undefined;
   }
-  const attribution = { campaign_source: '', campaign_medium: '', campaign_name: '', campaign_content: '', campaign_term: '', campaign_id: '' };
-  const source = allowedParam('utm_source', sources), medium = allowedParam('utm_medium', mediums);
-  if (source) attribution.campaign_source = source;
-  if (medium) attribution.campaign_medium = medium;
+  /* Website Ops 2026-11-27: GA4 reads utm_* and gclid from page_location (query kept above).
+     No campaign_* overrides: the old empty-string init made every session Direct. */
 
-  const referrerHosts = new Set(['google.com', 'www.google.com', 'bing.com', 'www.bing.com', 'duckduckgo.com', 'www.duckduckgo.com', 'facebook.com', 'www.facebook.com', 'm.facebook.com', 'l.facebook.com', 'instagram.com', 'www.instagram.com', 'linkedin.com', 'www.linkedin.com', 'youtube.com', 'www.youtube.com', 'x.com', 'www.x.com', 'twitter.com', 'www.twitter.com', 't.co', 'chatgpt.com', 'chat.openai.com', 'perplexity.ai', 'www.perplexity.ai', 'claude.ai']);
   let referrer = '';
   try {
     const incoming = new URL(document.referrer);
-    if (['http:', 'https:'].includes(incoming.protocol) && referrerHosts.has(incoming.hostname) && !incoming.port && !incoming.username && !incoming.password) referrer = 'https://' + incoming.hostname;
+    if (['http:', 'https:'].includes(incoming.protocol)) {
+      incoming.username = ''; incoming.password = ''; incoming.hash = '';
+      referrer = incoming.href;
+    }
   } catch (_) {}
 
   /* Lead-form attribution (hidden fields only; never invent emails or submit). */
@@ -173,6 +173,7 @@
     if (!method) return;
     measuredContacts.add(link);
     gtag('event', 'contact_click', { send_to: id, method });
+    if (method === 'phone') gtag('event', 'phone_click', { send_to: id, link_url: href, page_location: page, transport_type: 'beacon' });
   });
   let measuredLead = false;
   window.addEventListener('site:lead-accepted', () => {
@@ -200,7 +201,6 @@
     gtag('consent', 'update', { ...denied, analytics_storage: 'granted' });
     gtag('js', new Date());
     gtag('config', id, {
-      ...attribution,
       send_page_view: false, allow_google_signals: false, allow_ad_personalization_signals: false,
       page_location: page, page_referrer: referrer, page_title: 'Palm Beach Flex',
       cookie_domain: 'none', cookie_expires: 15552000, cookie_update: false
@@ -328,18 +328,9 @@
     return false;
   }
 
-  function parseTrace(text) {
-    const loc = /(?:^|\n)loc=([A-Z]{2})/i.exec(text);
-    return { country: loc ? loc[1].toUpperCase() : '' };
-  }
-
   async function detectGeo() {
     const geo = { country: '', region: '' };
-    try {
-      const trace = await fetch('/cdn-cgi/trace', { credentials: 'omit', cache: 'no-store' }).then((r) => r.text());
-      Object.assign(geo, parseTrace(trace));
-    } catch (_) {}
-    /* Region (California) via shared Worker; fails open to country-only. */
+    /* Country and region via shared Worker (the Cloudflare trace path 404s on Netlify). Fails open as before. */
     try {
       const ctrl = new AbortController();
       const t = setTimeout(() => ctrl.abort(), 1200);
