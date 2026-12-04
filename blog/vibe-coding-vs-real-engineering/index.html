@@ -714,14 +714,6 @@
         }
 
         /* CTA Section */
-        .post-offer { margin: 40px 0 0; padding: 24px; border: 1px solid #d6dcd6; border-left: 4px solid #0066cc; border-radius: 6px; background: #f8f8f5; }
-        .post-offer + .post-offer { margin-top: 16px; }
-        .post-offer p { margin: 0 0 12px; font-size: 1rem; line-height: 1.6; }
-        .post-offer .post-offer-kicker { font-weight: 700; font-size: 1.1rem; color: #222b2b; }
-        .post-offer-calls { border-left-color: #2e7d5b; }
-        .post-offer .post-offer-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 12px 20px; border-radius: 5px; background: #0066cc; color: #fff; text-decoration: none; font-weight: 600; }
-        .post-offer .post-offer-btn:hover { background: #0052a3; }
-        .post-offer .post-offer-link { display: inline-flex; align-items: center; gap: .35em; min-height: 44px; font-weight: 600; color: #0052a3; }
         .article-cta {
             max-width: 800px;
             margin: 60px auto;
@@ -938,8 +930,6 @@
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
         .fade-in { opacity: 1; transform: none; animation: none; }
     [hidden] { display: none !important; }
-        /* No-JS fallback only: with scripting the page paints in its final menu state (prevents CLS). */
-        @media (scripting: none) {
         body:not(.menu-ready) .mobile-menu-btn,
         body:not(.menu-ready) .mobile-menu { display: none; }
         body:not(.menu-ready) .desktop-nav { display: flex; flex-wrap: wrap; }
@@ -947,7 +937,6 @@
             body:not(.menu-ready) header { position: static; }
             body:not(.menu-ready) .header-container { height: auto; min-height: 72px; flex-wrap: wrap; padding-block: 12px; gap: 12px; }
             body:not(.menu-ready) main { padding-top: 0; }
-        }
         }
     </style>
 <link rel="author" href="https://zacharyvorsteg.com/">
@@ -1181,12 +1170,6 @@ Never: Delete files, send messages without draft review
 <hr>
 <p>The vibe coding debate isn&#39;t about AI versus humans. It&#39;s about matching your approach to consequences. I <a href="/blog/how-i-build-in-public-as-a-technical-founder/">build in public</a> because documenting these tradeoffs — when to trust the AI and when to rip out every generated line — clarifies what&#39;s actually at stake. The <a href="/blog/my-solo-founder-automation-stack/">automation stack</a> running on $8/month, the <a href="/blog/algorithmic-trading-bots-side-project/">trading strategies</a> handling real capital, the <a href="/blog/financial-modeling-fundamentals/">financial models</a> screening acquisitions, the <a href="/blog/context-engineering-ai-agents/">context engineering</a> that orchestrates autonomy, the <a href="/blog/agentic-engineering-patterns/">agentic engineering methodology</a> that replaced vibe coding in my actual work, <a href="/blog/how-i-use-agentic-ai-one-person-company/">distributed agentic AI managing four ventures</a>, the <a href="/blog/why-im-a-commercial-real-estate-sales-associate-who-codes/">licensed real estate practice</a> where code meets deal-making, and <a href="/blog/what-breaks-when-you-automate-everything/">the 3 AM failures nobody warns you about</a> — each operates on a different tier of AI assistance. The builders who figure out which tier for which code ship fast without the consequent wreckage. Want to discuss where the lines are? <a href="https://zacharyvorsteg.com/#work">See what I&#39;m building</a> or <a href="https://zacharyvorsteg.com/#contact">connect and compare approaches</a>.</p>
 
-                <p class="post-consult-links">If you want this kind of system in your own business, see <a href="/ai-consulting-west-palm-beach/">AI consulting in West Palm Beach</a>, <a href="/ai-consulting-cost/">what it costs</a>, and <a href="/ai-operating-layer/">ongoing engagements</a>.</p>
-                <aside class="post-offer post-offer-calls" aria-label="CallsHandled AI receptionist">
-                    <p class="post-offer-kicker">Missing calls while you work?</p>
-                    <p><strong>CallsHandled</strong> is an AI receptionist that answers missed and after-hours calls 24/7, captures each caller's details and texts you a summary. Plans start at $297/mo.</p>
-                    <a class="post-offer-link" href="https://callshandled.ai/?utm_source=zacharyvorsteg.com&utm_medium=referral&utm_campaign=blog-cta&utm_content=vibe-coding-vs-real-engineering" target="_blank" rel="noopener">See how CallsHandled works <span aria-hidden="true">↗</span></a>
-                </aside>
             </div>
         </article>
 
@@ -1213,26 +1196,10 @@ Never: Delete files, send messages without draft review
                 <div class="related-articles">
                     
       <div class="related-card">
-        <a href="/blog/questions-to-ask-an-ai-consultant-palm-beach-county/">
-          <h4>Hiring an AI Consultant in Palm Beach County? Ask These 8 First</h4>
-          <p class="related-desc">Hiring an AI consultant in Palm Beach County? Ask who builds it, which hours it saves, what stays with a person and how you&apos;ll know it still works.</p>
-          <span class="related-meta">November 7, 2026</span>
-        </a>
-      </div>
-    
-      <div class="related-card">
-        <a href="/blog/why-every-ai-agent-gets-a-handoff-doc/">
-          <h4>AI Agent Handoff Doc: Why Every Agent I Run Gets One First</h4>
-          <p class="related-desc">An AI agent handoff doc is one page: scope, inputs, quality gates, stop rules and a ledger. Why I write one before any agent touches real work, plus the seven-section template.</p>
-          <span class="related-meta">October 20, 2026</span>
-        </a>
-      </div>
-    
-      <div class="related-card">
-        <a href="/blog/codex-vs-claude-code/">
-          <h4>Codex vs Claude Code (2026): Which One I Use for What</h4>
-          <p class="related-desc">Codex CLI vs Claude Code from daily use across real projects: the exact task split, review gates, what each one gets wrong, and why running both beats picking one.</p>
-          <span class="related-meta">September 8, 2026</span>
+        <a href="/blog/ai-systems-architect-palm-beach-florida/">
+          <h4>What I&apos;ve Learned as an AI Systems Architect in Palm Beach</h4>
+          <p class="related-desc">Zach Vorsteg on AI systems architecture as a solo technical founder in Palm Beach — tools, costs, and what the job market data misses.</p>
+          <span class="related-meta">September 5, 2026</span>
         </a>
       </div>
     
@@ -1249,7 +1216,7 @@ Never: Delete files, send messages without draft review
     </aside>
 
     <!-- Footer -->
-    <footer class="home-footer"><div class="container"><div class="home-footer-top"><div><a class="logo" href="/">Zachary Vorsteg</a><p>A founder who builds.<br>West Palm Beach, Florida.<br><a href="https://palmbeachcompanies.com/">Part of Palm Beach Companies</a></p></div><nav aria-label="Footer navigation"><a href="/about/">About</a><a href="/zach-vorsteg-ai-consultant-west-palm-beach/">AI consultant</a><a href="/portfolio/">Work &amp; ventures</a><a href="/blog/">Insights</a><a href="/production/">Production</a><a href="/ai-operating-layer/">Ongoing engagements</a><a href="/ai-consulting-west-palm-beach/">AI consulting, West Palm Beach</a><a href="/?topic=ai#contact">Let's talk</a></nav><div class="home-footer-connect"><a href="https://www.linkedin.com/in/zacharyvorsteg">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/ZacharyVorsteg">GitHub <span aria-hidden="true">↗</span></a><a href="mailto:zacharyvorsteg@gmail.com">Email <span aria-hidden="true">↗</span></a></div></div><p class="home-footer-disclaimer" style="font-size:13px;opacity:.8;margin:18px 0">Information on this site is general and educational. It is not financial, legal, tax or other professional advice. Case studies describe past work, results vary, and nothing here is a guarantee. Demos use sample data unless stated otherwise. See our <a href="/terms/">Terms</a> and <a href="/terms/#privacy">Privacy</a>.</p><div class="home-footer-bottom"><span>© 2026 Zachary Vorsteg</span><span>Florida real estate sales associate · Cornerstone Realty · SL3603483</span></div></div></footer>
+    <footer class="home-footer"><div class="container"><div class="home-footer-top"><div><a class="logo" href="/">Zachary Vorsteg</a><p>A founder who builds.<br>West Palm Beach, Florida.<br><a href="https://palmbeachcompanies.com/">Part of Palm Beach Companies</a></p></div><nav aria-label="Footer navigation"><a href="/about/">About</a><a href="/zach-vorsteg-ai-consultant-west-palm-beach/">AI consultant</a><a href="/portfolio/">Work &amp; ventures</a><a href="/blog/">Insights</a><a href="/production/">Production</a><a href="/ai-operating-layer/">Ongoing engagements</a><a href="/?topic=ai#contact">Let's talk</a></nav><div class="home-footer-connect"><a href="https://www.linkedin.com/in/zacharyvorsteg">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/ZacharyVorsteg">GitHub <span aria-hidden="true">↗</span></a><a href="mailto:zacharyvorsteg@gmail.com">Email <span aria-hidden="true">↗</span></a></div></div><p class="home-footer-disclaimer" style="font-size:13px;opacity:.8;margin:18px 0">Information on this site is general and educational. It is not financial, legal, tax or other professional advice. Case studies describe past work, results vary, and nothing here is a guarantee. Demos use sample data unless stated otherwise. See our <a href="/terms/">Terms</a> and <a href="/terms/#privacy">Privacy</a>.</p><div class="home-footer-bottom"><span>© 2026 Zachary Vorsteg</span><span>Florida real estate sales associate · Cornerstone Realty · SL3603483</span></div></div></footer>
 
     <script src="/app.js?v=conversion-1" defer></script>
 </body>
