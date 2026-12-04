@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Context Engineering for AI Agents: What I Actually Configure</title>
-    <meta name="description" content="How I configure agent instructions, tool routing, memory and permission hooks for production workflows across my ventures.">
+    <title>Context Engineering for AI Agents: Memory, Context Store &amp; Hooks I Actually Configure</title>
+    <meta name="description" content="How I set up the context store, persistent instructions, tool routing, memory and permission hooks that AI agents run on in production across my ventures.">
     <meta name="keywords" content="context engineering AI agents, context engineering vs prompt engineering, persistent instruction configuration, MCP model context protocol, AI agent hooks, AI agent memory architecture, context engineering solo founder, AI agent subagent routing, context engineering practical guide, AI agent configuration 2026">
     <link rel="canonical" href="https://zacharyvorsteg.com/blog/context-engineering-ai-agents/">
     <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -12,14 +12,14 @@
     <link rel="alternate" type="application/rss+xml" href="/blog/feed.xml">
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Context Engineering for AI Agents: What I Actually Configure">
-    <meta property="og:description" content="How I configure agent instructions, tool routing, memory and permission hooks for production workflows across my ventures.">
+    <meta property="og:title" content="Context Engineering for AI Agents: Memory, Context Store &amp; Hooks I Actually Configure">
+    <meta property="og:description" content="How I set up the context store, persistent instructions, tool routing, memory and permission hooks that AI agents run on in production across my ventures.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://zacharyvorsteg.com/blog/context-engineering-ai-agents/">
     <meta property="og:image" content="https://zacharyvorsteg.com/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Context Engineering for AI Agents: What I Actually Configure">
+    <meta property="og:image:alt" content="Context Engineering for AI Agents: Memory, Context Store &amp; Hooks I Actually Configure">
     <meta property="og:site_name" content="Zachary Vorsteg">
     <meta property="og:locale" content="en_US">
     <meta property="article:published_time" content="2026-03-21">
@@ -28,8 +28,8 @@
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Context Engineering for AI Agents: What I Actually Configure">
-    <meta name="twitter:description" content="How I configure agent instructions, tool routing, memory and permission hooks for production workflows across my ventures.">
+    <meta name="twitter:title" content="Context Engineering for AI Agents: Memory, Context Store &amp; Hooks I Actually Configure">
+    <meta name="twitter:description" content="How I set up the context store, persistent instructions, tool routing, memory and permission hooks that AI agents run on in production across my ventures.">
     <meta name="twitter:image" content="https://zacharyvorsteg.com/og-image.jpg">
 
     <!-- Article Schema -->
@@ -37,8 +37,8 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "Context Engineering for AI Agents: What I Actually Configure",
-      "description": "How I configure agent instructions, tool routing, memory and permission hooks for production workflows across my ventures.",
+      "headline": "Context Engineering for AI Agents: Memory, Context Store & Hooks I Actually Configure",
+      "description": "How I set up the context store, persistent instructions, tool routing, memory and permission hooks that AI agents run on in production across my ventures.",
       "image": "https://zacharyvorsteg.com/og-image.jpg",
       "datePublished": "2026-03-21",
       "author": { "@type": "Person", "@id": "https://zacharyvorsteg.com/#person", "name": "Zachary Vorsteg", "url": "https://zacharyvorsteg.com" },
@@ -67,7 +67,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Context Engineering for AI Agents: What I Actually Configure",
+          "name": "Context Engineering for AI Agents: Memory, Context Store & Hooks I Actually Configure",
           "item": "https://zacharyvorsteg.com/blog/context-engineering-ai-agents/"
         }
       ]
@@ -714,6 +714,14 @@
         }
 
         /* CTA Section */
+        .post-offer { margin: 40px 0 0; padding: 24px; border: 1px solid #d6dcd6; border-left: 4px solid #0066cc; border-radius: 6px; background: #f8f8f5; }
+        .post-offer + .post-offer { margin-top: 16px; }
+        .post-offer p { margin: 0 0 12px; font-size: 1rem; line-height: 1.6; }
+        .post-offer .post-offer-kicker { font-weight: 700; font-size: 1.1rem; color: #222b2b; }
+        .post-offer-calls { border-left-color: #2e7d5b; }
+        .post-offer .post-offer-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 12px 20px; border-radius: 5px; background: #0066cc; color: #fff; text-decoration: none; font-weight: 600; }
+        .post-offer .post-offer-btn:hover { background: #0052a3; }
+        .post-offer .post-offer-link { display: inline-flex; align-items: center; gap: .35em; min-height: 44px; font-weight: 600; color: #0052a3; }
         .article-cta {
             max-width: 800px;
             margin: 60px auto;
@@ -930,6 +938,8 @@
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
         .fade-in { opacity: 1; transform: none; animation: none; }
     [hidden] { display: none !important; }
+        /* No-JS fallback only: with scripting the page paints in its final menu state (prevents CLS). */
+        @media (scripting: none) {
         body:not(.menu-ready) .mobile-menu-btn,
         body:not(.menu-ready) .mobile-menu { display: none; }
         body:not(.menu-ready) .desktop-nav { display: flex; flex-wrap: wrap; }
@@ -937,6 +947,7 @@
             body:not(.menu-ready) header { position: static; }
             body:not(.menu-ready) .header-container { height: auto; min-height: 72px; flex-wrap: wrap; padding-block: 12px; gap: 12px; }
             body:not(.menu-ready) main { padding-top: 0; }
+        }
         }
     </style>
 <link rel="author" href="https://zacharyvorsteg.com/">
@@ -977,7 +988,7 @@
                         <span>/</span>
                         <a href="/blog/">Blog</a>
                         <span>/</span>
-                        <span>Context Engineering for AI Agents: What I Actually Configure</span>
+                        <span>Context Engineering for AI Agents: Memory, Context Store &amp; Hooks I Actually Configure</span>
                     </div>
 
                     <div class="article-meta-top">
@@ -986,8 +997,8 @@
                         <span class="article-time">15 min read</span>
                     </div>
 
-                    <h1>Context Engineering for AI Agents: What I Actually Configure</h1>
-                    <p class="article-description">How I configure agent instructions, tool routing, memory and permission hooks for production workflows across my ventures.</p>
+                    <h1>Context Engineering for AI Agents: Memory, Context Store &amp; Hooks I Actually Configure</h1>
+                    <p class="article-description">How I set up the context store, persistent instructions, tool routing, memory and permission hooks that AI agents run on in production across my ventures.</p>
                 </div>
             </div>
         </section>
@@ -1214,6 +1225,12 @@ simultaneously. Prefers action over discussion. Skip preambles.
 <hr>
 <p>Context engineering isn&#39;t a buzzword. It&#39;s the difference between an AI agent that needs constant hand-holding and one that operates autonomously within defined boundaries. The framework here is live in my coding agent setup — if you&#39;re running agents in production and want to see a working implementation of persistent configurations, MCP routing, and memory architecture in action, <a href="https://zacharyvorsteg.com/#work">dig into what I&#39;m shipping</a> or <a href="https://zacharyvorsteg.com/#contact">connect with me to compare approaches</a>.</p>
 
+                <p class="post-consult-links">If you want this kind of system in your own business, see <a href="/ai-consulting-west-palm-beach/">AI consulting in West Palm Beach</a>, <a href="/ai-consulting-cost/">what it costs</a>, and <a href="/ai-operating-layer/">ongoing engagements</a>.</p>
+                <aside class="post-offer post-offer-calls" aria-label="CallsHandled AI receptionist">
+                    <p class="post-offer-kicker">Missing calls while you work?</p>
+                    <p><strong>CallsHandled</strong> is an AI receptionist that answers missed and after-hours calls 24/7, captures each caller's details and texts you a summary. Plans start at $297/mo.</p>
+                    <a class="post-offer-link" href="https://callshandled.ai/?utm_source=zacharyvorsteg.com&utm_medium=referral&utm_campaign=blog-cta&utm_content=context-engineering-ai-agents" target="_blank" rel="noopener">See how CallsHandled works <span aria-hidden="true">↗</span></a>
+                </aside>
             </div>
         </article>
 
@@ -1239,6 +1256,14 @@ simultaneously. Prefers action over discussion. Skip preambles.
                 <h3>More from AI Workflow & Context Engineering</h3>
                 <div class="related-articles">
                     
+      <div class="related-card">
+        <a href="/blog/claude-code-dangerously-skip-permissions/">
+          <h4>Claude Code --dangerously-skip-permissions: What It Disables, Risks &amp; Safer Setup</h4>
+          <p class="related-desc">What --dangerously-skip-permissions (bypassPermissions) actually turns off in Claude Code, how auto mode differs, and the container gates and hooks I run before letting an agent work unattended.</p>
+          <span class="related-meta">September 7, 2026</span>
+        </a>
+      </div>
+    
       <div class="related-card">
         <a href="/blog/agentic-engineering-patterns/">
           <h4>Agentic Engineering: What Replaced Vibe Coding</h4>
@@ -1268,7 +1293,7 @@ simultaneously. Prefers action over discussion. Skip preambles.
     </aside>
 
     <!-- Footer -->
-    <footer class="home-footer"><div class="container"><div class="home-footer-top"><div><a class="logo" href="/">Zachary Vorsteg</a><p>A founder who builds.<br>West Palm Beach, Florida.<br><a href="https://palmbeachcompanies.com/">Part of Palm Beach Companies</a></p></div><nav aria-label="Footer navigation"><a href="/about/">About</a><a href="/zach-vorsteg-ai-consultant-west-palm-beach/">AI consultant</a><a href="/portfolio/">Work &amp; ventures</a><a href="/blog/">Insights</a><a href="/production/">Production</a><a href="/ai-operating-layer/">Ongoing engagements</a><a href="/?topic=ai#contact">Let's talk</a></nav><div class="home-footer-connect"><a href="https://www.linkedin.com/in/zacharyvorsteg">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/ZacharyVorsteg">GitHub <span aria-hidden="true">↗</span></a><a href="mailto:zacharyvorsteg@gmail.com">Email <span aria-hidden="true">↗</span></a></div></div><p class="home-footer-disclaimer" style="font-size:13px;opacity:.8;margin:18px 0">Information on this site is general and educational. It is not financial, legal, tax or other professional advice. Case studies describe past work, results vary, and nothing here is a guarantee. Demos use sample data unless stated otherwise. See our <a href="/terms/">Terms</a> and <a href="/terms/#privacy">Privacy</a>.</p><div class="home-footer-bottom"><span>© 2026 Zachary Vorsteg</span><span>Florida real estate sales associate · Cornerstone Realty · SL3603483</span></div></div></footer>
+    <footer class="home-footer"><div class="container"><div class="home-footer-top"><div><a class="logo" href="/">Zachary Vorsteg</a><p>A founder who builds.<br>West Palm Beach, Florida.<br><a href="https://palmbeachcompanies.com/">Part of Palm Beach Companies</a></p></div><nav aria-label="Footer navigation"><a href="/about/">About</a><a href="/zach-vorsteg-ai-consultant-west-palm-beach/">AI consultant</a><a href="/portfolio/">Work &amp; ventures</a><a href="/blog/">Insights</a><a href="/production/">Production</a><a href="/ai-operating-layer/">Ongoing engagements</a><a href="/ai-consulting-west-palm-beach/">AI consulting, West Palm Beach</a><a href="/?topic=ai#contact">Let's talk</a></nav><div class="home-footer-connect"><a href="https://www.linkedin.com/in/zacharyvorsteg">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/ZacharyVorsteg">GitHub <span aria-hidden="true">↗</span></a><a href="mailto:zacharyvorsteg@gmail.com">Email <span aria-hidden="true">↗</span></a></div></div><p class="home-footer-disclaimer" style="font-size:13px;opacity:.8;margin:18px 0">Information on this site is general and educational. It is not financial, legal, tax or other professional advice. Case studies describe past work, results vary, and nothing here is a guarantee. Demos use sample data unless stated otherwise. See our <a href="/terms/">Terms</a> and <a href="/terms/#privacy">Privacy</a>.</p><div class="home-footer-bottom"><span>© 2026 Zachary Vorsteg</span><span>Florida real estate sales associate · Cornerstone Realty · SL3603483</span></div></div></footer>
 
     <script src="/app.js?v=conversion-1" defer></script>
 </body>

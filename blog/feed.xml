@@ -7,6 +7,46 @@
     <language>en-us</language>
     <atom:link href="https://zacharyvorsteg.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Hiring an AI Consultant in Palm Beach County? Ask These 8 First</title>
+      <link>https://zacharyvorsteg.com/blog/questions-to-ask-an-ai-consultant-palm-beach-county/</link>
+      <guid isPermaLink="true">https://zacharyvorsteg.com/blog/questions-to-ask-an-ai-consultant-palm-beach-county/</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Hiring an AI consultant in Palm Beach County? Ask who builds it, which hours it saves, what stays with a person and how you&apos;ll know it still works.</description>
+      <category>AI &amp; Engineering</category>
+    </item>
+    <item>
+      <title>AI Agent Handoff Doc: Why Every Agent I Run Gets One First</title>
+      <link>https://zacharyvorsteg.com/blog/why-every-ai-agent-gets-a-handoff-doc/</link>
+      <guid isPermaLink="true">https://zacharyvorsteg.com/blog/why-every-ai-agent-gets-a-handoff-doc/</guid>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
+      <description>An AI agent handoff doc is one page: scope, inputs, quality gates, stop rules and a ledger. Why I write one before any agent touches real work, plus the seven-section template.</description>
+      <category>AI &amp; Engineering</category>
+    </item>
+    <item>
+      <title>Running Multiple Ventures Solo: The Honest Mechanics</title>
+      <link>https://zacharyvorsteg.com/blog/running-multiple-ventures-solo/</link>
+      <guid isPermaLink="true">https://zacharyvorsteg.com/blog/running-multiple-ventures-solo/</guid>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
+      <description>How I run five ventures simultaneously without a co-founder — the prioritization system, automation layer, and the failure modes that nearly broke it.</description>
+      <category>Solo Founder Operations</category>
+    </item>
+    <item>
+      <title>Codex vs Claude Code (2026): Which One I Use for What</title>
+      <link>https://zacharyvorsteg.com/blog/codex-vs-claude-code/</link>
+      <guid isPermaLink="true">https://zacharyvorsteg.com/blog/codex-vs-claude-code/</guid>
+      <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Codex CLI vs Claude Code from daily use across real projects: the exact task split, review gates, what each one gets wrong, and why running both beats picking one.</description>
+      <category>AI &amp; Engineering</category>
+    </item>
+    <item>
+      <title>Claude Code --dangerously-skip-permissions: What It Disables, Risks &amp; Safer Setup</title>
+      <link>https://zacharyvorsteg.com/blog/claude-code-dangerously-skip-permissions/</link>
+      <guid isPermaLink="true">https://zacharyvorsteg.com/blog/claude-code-dangerously-skip-permissions/</guid>
+      <pubDate>Mon, 07 Sep 2026 00:00:00 GMT</pubDate>
+      <description>What --dangerously-skip-permissions (bypassPermissions) actually turns off in Claude Code, how auto mode differs, and the container gates and hooks I run before letting an agent work unattended.</description>
+      <category>AI Workflow &amp; Context Engineering</category>
+    </item>
+    <item>
       <title>What I&apos;ve Learned as an AI Systems Architect in Palm Beach</title>
       <link>https://zacharyvorsteg.com/blog/ai-systems-architect-palm-beach-florida/</link>
       <guid isPermaLink="true">https://zacharyvorsteg.com/blog/ai-systems-architect-palm-beach-florida/</guid>
@@ -39,11 +79,11 @@
       <category>AI Workflow &amp; Context Engineering</category>
     </item>
     <item>
-      <title>Context Engineering for AI Agents: What I Actually Configure</title>
+      <title>Context Engineering for AI Agents: Memory, Context Store &amp; Hooks I Actually Configure</title>
       <link>https://zacharyvorsteg.com/blog/context-engineering-ai-agents/</link>
       <guid isPermaLink="true">https://zacharyvorsteg.com/blog/context-engineering-ai-agents/</guid>
       <pubDate>Sat, 21 Mar 2026 00:00:00 GMT</pubDate>
-      <description>How I configure agent instructions, tool routing, memory and permission hooks for production workflows across my ventures.</description>
+      <description>How I set up the context store, persistent instructions, tool routing, memory and permission hooks that AI agents run on in production across my ventures.</description>
       <category>AI Workflow &amp; Context Engineering</category>
     </item>
     <item>
