@@ -2,6 +2,10 @@
 [build]
   publish = "public"
   command = "npm install && node build-blog.js && node stage-public.cjs"
+  # zacharyvorsteg.com is served by the Netlify site "zacharyvorsteg", which always builds (exit 1).
+  # Two stale extra Netlify sites linked to this repo skip their builds (exit 0 = canceled, not failed).
+  # Remove this line once those sites are unlinked in the Netlify dashboard.
+  ignore = "case \"$SITE_NAME\" in cheery-unicorn-b2813f|fanciful-froyo-c6d471) exit 0 ;; *) exit 1 ;; esac"
 
 # Asset optimization
 [build.processing]
