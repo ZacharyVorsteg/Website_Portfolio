@@ -56,6 +56,19 @@
   [headers.values]
     Cache-Control = "public, max-age=3600, must-revalidate"
 
+# WO-30 (2026-12-07): /index.html and /index.htm duplicate the homepage -> 301 to /.
+[[redirects]]
+  from = "https://zacharyvorsteg.com/index.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://zacharyvorsteg.com/index.htm"
+  to = "/"
+  status = 301
+  force = true
+
 # Redirect old blog URL to new URL (FREC compliance fix)
 # 2026-11-14 (Zach-approved): zachvorsteg.com and www -> https://zacharyvorsteg.com.
 # Inert until zachvorsteg.com + www.zachvorsteg.com are moved onto this Netlify site as domain aliases.
@@ -96,3 +109,9 @@
 
 # /apps and /apps/ share the canonical directory document.
 # Do not add a slash-only redirect: Netlify normalizes these paths before rules.
+
+[[headers]]
+  for = "/facts.json"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"
+    Cache-Control = "public, max-age=3600"
