@@ -36,5 +36,12 @@ Allow: /
 User-agent: Amazonbot
 Allow: /
 
+# Training-only crawlers (no AI answers or search): closed. CCBot and AI answer/search bots stay open.
+User-agent: Bytespider
+Disallow: /
+
+User-agent: cohere-ai
+Disallow: /
+
 Sitemap: https://zacharyvorsteg.com/sitemap.xml
 # AI-readable profile: https://zacharyvorsteg.com/llms.txt (full page index: /llms-full.txt)
