@@ -11,7 +11,7 @@ const resourcePreviews = {
   'workflow-check/index.html': ['preview-workflow.png', 'Workflow opportunity worksheet by Zachary Vorsteg. Map a repetitive process and choose a practical starting point.'],
 };
 const overrides = {
-  'about/index.html': ['About Zachary Vorsteg | AI Automation Consultant, West Palm Beach', 'Meet Zachary Vorsteg, an AI automation consultant (fractional AI lead) in West Palm Beach building business systems, AI workflows and custom software. Explore his work and approach.'],
+  'about/index.html': ['About Zachary Vorsteg | Commercial Real Estate Underwriting, Finance & AI Systems (West Palm Beach)', 'Palm Beach native, B.B.A. Finance (FAU \'20), Florida-licensed commercial real estate sales associate (#SL3603483, Cornerstone Realty), and founder of Palm Beach Index & CustomLab.ai—combining principal financial underwriting, automated public-record data, and 1-on-1 deal execution.'],
   'portfolio/index.html': ['Selected Work & Ventures | Zachary Vorsteg', 'Explore software, automation and property projects built by Zachary Vorsteg, including Trusenda and Palm Beach Warehouses. Discuss a similar business problem.'],
   'blog/index.html': ['Business Systems & Founder Insights | Zachary Vorsteg', 'Notes from Zachary Vorsteg on building software, automating business workflows, finance and real estate. Explore practical lessons from his own ventures.'],
   'macro.html': ['Macroeconomic Research Dashboard | Zachary Vorsteg', "Explore macroeconomic indicators and scenarios in Zachary Vorsteg's research dashboard."],
