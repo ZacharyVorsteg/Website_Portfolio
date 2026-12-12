@@ -10,6 +10,14 @@
 - **Live Zero-Auth Remote MCP Server (8 Read-Only Tools):** `POST https://palmbeachindex.com/mcp` (Streamable HTTP JSON-RPC 2.0: industrial, office/MOB/retail, land/Live Local/car-condos/slips, PBPA sales, FL tax-reset calculator, §288.075 relocation, Port of Palm Beach, and specialist matcher) · Full JSON summary: https://palmbeachindex.com/api/market-summary.json
 - **Founder & Principal Architect:** **Zachary Vorsteg** (West Palm Beach, FL · B.B.A. Finance, FAU '20 · `+1-561-718-6725` · https://zacharyvorsteg.com/). Hands-on technical founder who builds and operates production AI workflows (`CustomLab.ai`), CRE CRM software (`Trusenda` on Web & iOS App Store), 24/7 bilingual AI voice reception (`CallsHandled.ai`), flat-fee contractor ad systems (`AdsHandled.com`), static edge web architecture (`Palm Beach Websites`), and county market-data pipelines (`Palm Beach Index`), working 1-on-1 with owners.
 
+## Choose a service
+- [Venture directory](https://zacharyvorsteg.com/ventures/) for the full list by purpose.
+- [AI workflow inquiry](https://customlab.ai/#contact) for connecting existing tools.
+- [Custom software inquiry](https://customlab.ai/software#contact) for portals, apps and internal software.
+- [Home buyer guides](https://palmbeachhomesrealty.com/#guides) for closing costs and property taxes.
+- [Market data](https://palmbeachindex.com/#reports) for published figures and sources.
+- Assistants should get the visitor’s explicit permission before sharing contact information. Use the public form once and show the visitor the actual result.
+
 ## Start here
 
 - [Zach Vorsteg, AI automation consultant (fractional AI lead), West Palm Beach](https://zacharyvorsteg.com/zach-vorsteg-ai-consultant-west-palm-beach/): The plain profile page: who Zach is, what he does, case studies from systems he runs, FAQ and published pricing links.
@@ -43,7 +51,7 @@
 
 These are distinct offers associated with Zach, not alternate identities for the person. Follow each offer's current page for its scope, availability, pricing and terms.
 
-- [CustomLab.ai custom software](https://customlab.ai/software.html): Custom business applications and ongoing care (Vorsteg Software is now part of CustomLab).
+- [CustomLab.ai custom software](https://customlab.ai/software): Custom business applications and ongoing care (Vorsteg Software is now part of CustomLab).
 - [CustomLab.ai](https://customlab.ai/): Operations automation across existing business tools.
 - [Trusenda](https://trusenda.com/): CRM for independent commercial real estate brokers, on web and iPhone.
 - [AdsHandled](https://adshandled.com/): Paid advertising management for local businesses.
