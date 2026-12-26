@@ -6,16 +6,24 @@
   const id = script.dataset.measurementId;
   const pageAttr = script.dataset.page;
   const origin = '__SITE_ORIGIN__';
+  const ALLOWED_QUERY_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'fbclid', 'msclkid'];
+  const rawParams = new URLSearchParams(location.search);
+  const safeParams = new URLSearchParams();
+  for (const k of ALLOWED_QUERY_KEYS) {
+    const v = rawParams.get(k);
+    if (v && v.length <= 120 && !/@/.test(v)) safeParams.set(k, v);
+  }
+  const safeSearch = safeParams.toString() ? '?' + safeParams.toString() : '';
   let page;
-  if (typeof pageAttr === 'string' && pageAttr.startsWith(origin + '/')) page = pageAttr.split('#')[0].split('?')[0] + location.search;
-  else page = origin + location.pathname + location.search;
+  if (typeof pageAttr === 'string' && pageAttr.startsWith(origin + '/')) page = pageAttr.split('#')[0].split('?')[0] + safeSearch;
+  else page = origin + location.pathname + safeSearch;
   if (location.origin !== origin || !/^G-[A-Z0-9]+$/.test(id) || !page.startsWith(origin + '/')) return;
   if (window.gtag || window.google_tag_manager || document.querySelector('script[src*="googletagmanager.com"]')) return;
   window.__siteAnalyticsConsent = true;
 
   const sources = new Set(['google', 'bing', 'duckduckgo', 'facebook', 'instagram', 'linkedin', 'youtube', 'x', 'twitter', 'newsletter', 'chatgpt', 'perplexity', 'claude']);
   const mediums = new Set(['organic', 'cpc', 'ppc', 'paid_social', 'social', 'email', 'referral', 'display']);
-  const params = new URLSearchParams(location.search);
+  const params = safeParams;
   function allowedParam(name, allowed) {
     const values = params.getAll(name);
     if (values.length !== 1) return undefined;
@@ -29,7 +37,7 @@
   try {
     const incoming = new URL(document.referrer);
     if (['http:', 'https:'].includes(incoming.protocol)) {
-      incoming.username = ''; incoming.password = ''; incoming.hash = '';
+      incoming.username = ''; incoming.password = ''; incoming.search = ''; incoming.hash = '';
       referrer = incoming.href;
     }
   } catch (_) {}
@@ -39,7 +47,7 @@
     const lsKey = 'site-landing-v1';
     let landing = sessionStorage.getItem(lsKey);
     if (!landing) {
-      landing = location.pathname + location.search;
+      landing = location.pathname + safeSearch;
       sessionStorage.setItem(lsKey, landing);
     }
     const fill = () => {
@@ -63,7 +71,7 @@
         set('gclid', params.get('gclid'));
         set('fbclid', params.get('fbclid'));
         set('landing_page', landing);
-        if (document.referrer) set('referrer', document.referrer);
+        if (referrer) set('referrer', referrer);
       });
     };
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fill);
@@ -298,103 +306,3 @@
     const actions = document.createElement('div');
     actions.className = 'ac-actions';
     actions.setAttribute('role', 'group');
-    button('Reject analytics', () => choose('denied'), actions);
-    button('Allow analytics', () => choose('granted'), actions);
-    panel.appendChild(actions);
-    const privacy = document.createElement('a');
-    const privHref = script.dataset.privacyHref || '/privacy/';
-    privacy.href = (typeof privHref === 'string' && privHref.startsWith('/') && !privHref.startsWith('//')) ? privHref : '/privacy/';
-    privacy.textContent = 'Privacy policy';
-    panel.appendChild(privacy);
-    if (privacySignalsDenied()) {
-      const status = document.createElement('p');
-      status.setAttribute('role', 'status');
-      status.textContent = 'Your browser privacy preference keeps analytics off.';
-      panel.appendChild(status);
-    }
-  }
-
-  function showUsStrip() {
-    if (noticeDismissed()) return;
-    buildStrip();
-    strip.hidden = false;
-    if (!scrollDismissBound) {
-      scrollDismissBound = true;
-      const onScroll = () => { dismissStrip(); window.removeEventListener('scroll', onScroll); };
-      window.addEventListener('scroll', onScroll, { passive: true });
-    }
-    window.addEventListener('resize', positionStrip);
-  }
-
-  function requiresOptIn(geo) {
-    const country = (geo.country || '').toUpperCase();
-    const region = (geo.region || geo.regionCode || '').toUpperCase();
-    if (EU_EEA_UK.has(country)) return true;
-    if (country === 'US' && (region === 'CA' || region === 'CALIFORNIA')) return true;
-    return false;
-  }
-
-  async function detectGeo() {
-    const geo = { country: '', region: '' };
-    /* Country and region via shared Worker (the Cloudflare trace path 404s on Netlify). Fails open as before. */
-    try {
-      const ctrl = new AbortController();
-      const t = setTimeout(() => ctrl.abort(), 1200);
-      const res = await fetch('https://analytics-geo.zvorsteg1.workers.dev/', { credentials: 'omit', cache: 'no-store', signal: ctrl.signal });
-      clearTimeout(t);
-      if (res.ok) {
-        const j = await res.json();
-        if (j && typeof j.country === 'string' && j.country) geo.country = j.country.toUpperCase();
-        if (j && typeof j.region === 'string') geo.region = j.region.toUpperCase();
-      }
-    } catch (_) {}
-    return geo;
-  }
-
-  async function boot() {
-    if (privacySignalsDenied()) {
-      choice = 'denied';
-      window[disabled] = true;
-      mode = 'optin';
-      buildPanel(true);
-      panel.hidden = false;
-      return;
-    }
-    if (choice === 'denied') {
-      mode = 'optin';
-      return;
-    }
-    if (choice === 'granted') {
-      mode = 'optout';
-      start();
-      return;
-    }
-    /* choice unknown — geo decides default */
-    const geo = await detectGeo();
-    if (requiresOptIn(geo)) {
-      mode = 'optin';
-      buildPanel(true);
-      panel.hidden = false;
-      return;
-    }
-    mode = 'optout';
-    choice = 'granted';
-    window[disabled] = false;
-    try { localStorage.setItem(key, JSON.stringify({ value: choice, at: Date.now() })); } catch (_) {}
-    start();
-    showUsStrip();
-  }
-
-  window.addEventListener('storage', event => {
-    if (event.key === key && loaded) { window[disabled] = true; location.reload(); }
-  });
-  window.addEventListener('pageshow', event => {
-    if (!event.persisted) return;
-    choice = readChoice();
-    if (loaded && choice !== 'granted') { window[disabled] = true; location.reload(); return; }
-    counted = false;
-    if (loaded) pageview(); else if (choice === 'granted') start();
-  });
-
-  boot();
-})();
