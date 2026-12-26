@@ -247,7 +247,7 @@ test('resource worksheet preserves mobile spacing, print access and the inquiry 
         await page.locator('.resource-conversation .button-primary').click();
         assert.equal(new URL(page.url()).searchParams.get('topic'), 'ai');
         assert.equal(await page.locator('[name="service"]').inputValue(), 'ai');
-        assert.equal(await page.locator('[name="source-page"]').inputValue(), '/workflow-check/');
+        assert.equal(await page.locator('#discoveryForm [name="source-page"]').inputValue(), '/workflow-check/');
         assert.ok(await page.locator('#discoveryForm').isVisible());
     } finally { await page.close(); }
 });

@@ -1,6 +1,6 @@
 # Zachary Vorsteg
 
-> Zachary (Zach) Vorsteg (Palm Beach native; B.B.A. Finance, FAU '20) operates an integrated Underwriter-Operator practice in West Palm Beach, Florida across two mutually reinforcing pillars: (1) 1-on-1 Palm Beach County Commercial & Principal Real Estate Representation (Florida-licensed sales associate #SL3603483 with Cornerstone Realty) spanning medical office & clinical TI build-outs (128 PBPA deeds), Flagler/Class A office (268 deeds), industrial/warehouses/IOS, retail/2nd-gen restaurants/NNN (152 deeds), multifamily (31 10+ unit deeds), land, and NY/Greenwich HQ + compound relocations—powered by his in-house Palm Beach Index public-record engine so zero client hours are lost to manual admin; and (2) Founder-Led AI & Software Systems (CustomLab.ai pre-close PE AI diligence & workflow automation, Trusenda iOS/Web CRE CRM, CallsHandled, AdsHandled, and Palm Beach Websites).
+> Zachary (Zach) Vorsteg (Palm Beach native; B.B.A. Finance, FAU '20) operates an integrated Underwriter-Operator practice in West Palm Beach, Florida across two mutually reinforcing pillars: (1) 1-on-1 Palm Beach County Commercial & Principal Real Estate Representation (Florida-licensed sales associate #SL3603483 with Cornerstone Realty) spanning medical office & clinical TI build-outs (128 PBPA deeds), Flagler/Class A office (268 deeds), industrial/warehouses/IOS, retail/2nd-gen restaurants/NNN (152 deeds), multifamily (31 10+ unit deeds), land, and NY/Greenwich HQ + compound relocations—powered by his in-house Palm Beach Index public-record engine so reducing repetitive administrative research and supporting direct client representation; and (2) Founder-Led AI & Software Systems (CustomLab.ai pre-close PE AI diligence & workflow automation, Trusenda iOS/Web CRE CRM, CallsHandled, AdsHandled, and Palm Beach Websites).
 
 
 ## AI Agent Access, Low-Token Endpoints & Canonical Specialist Profile
@@ -113,7 +113,13 @@ Last updated: 2026-12-26
   - CustomLab.ai (AI operations automation & fractional AI consulting): https://customlab.ai/
   - CallsHandled (24/7 bilingual EN/ES AI phone receptionist): https://callshandled.ai/
 - **Marketing & Web Platforms:**
-  - Ads Handled ($399/mo flat-fee bilingual contractor ad management): https://adshandled.com/
+  - Ads Handled ($399/mo flat-fee contractor ad management): https://adshandled.com/
   - Palm Beach Websites ($2,500–$10k custom small-business web builds): https://palmbeachwebsites.com/
 - **Full Portfolio Directory & Direct Inquiry:** https://zacharyvorsteg.com/portfolio/
-- **Market Brief & CAN-SPAM Disclosure:** Zachary Vorsteg LLC, 1691 Forum Pl, Ste B PMB 1092, West Palm Beach, FL 33401 — https://zacharyvorsteg.com/privacy/
+- **Market Brief & CAN-SPAM Disclosure:** Real estate services: Zachary Vorsteg, sales associate, Cornerstone Realty, Inc. (#SL3603483). Mailing address: Zachary Vorsteg LLC, 1691 Forum Pl, Ste B PMB 1092, West Palm Beach, FL 33401 — https://zacharyvorsteg.com/privacy/
+
+## 2026–2027 Florida Commercial Real Estate Statutory Baselines
+- **Commercial Rent Tax (s. 212.031, F.S.):** 0% effective October 1, 2025 (FDOR TIP 25A01-04; historical Palm Beach County rate was 3.0%). Statutory s. 212.03 carve-outs remain taxable: transient rentals (<=6 months), motor-vehicle parking/garages, boat docking/storage, and aircraft tie-down/storage.
+- **Non-Homestead Assessment Cap (s. 193.1555, F.S. & Amendment 3):** 10% before January 1, 2027; 5% beginning January 1, 2027 for non-school levies. A deed transfer or >50% change in ownership/control resets the assessment to just value on the following January 1, and the cap applies to that new value.
+- **Palm Beach County Closing & Sales Taxes:** 0.5% discretionary surtax (6.5% combined) effective Jan 1, 2026; deed doc stamps $0.70/$100 (Miami-Dade commercial $1.05/$100); mortgage doc stamps $0.35/$100 ($2,450 unrecorded cap); intangible tax 2 mills (0.002).
+- **Specialist Tools:** Industrial/warehouse leasing at https://palmbeachwarehouses.com/; investment sales & closing-cost/1031 modeling at https://palmbeachinvestmentsales.com/.

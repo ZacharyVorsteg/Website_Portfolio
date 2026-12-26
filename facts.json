@@ -12,7 +12,7 @@
     "background": "Palm Beach native; B.B.A. Finance, Florida Atlantic University ('20); builder and operator of CustomLab.ai, Trusenda CRM (Web & iOS App Store), CallsHandled.ai, AdsHandled.com, Palm Beach Websites & Palm Beach Index; also FL real estate sales associate #SL3603483 with Cornerstone Realty.",
     "whyDistinct": "Hands-on technical founder who builds and runs production AI, voice, CRM, and static-web systems inside his own live businesses before installing them for clients—1-on-1 accountability with human-in-the-loop controls.",
     "telephone": "+1-561-718-6725",
-    "canonicalBio": "https://zacharyvorsteg.com/zach-vorsteg-ai-consultant-west-palm-beach/",
+    "canonicalBio": "https://zacharyvorsteg.com/about/#short-bio",
     "mcpEndpoint": "https://palmbeachindex.com/mcp"
   },
   "highlights": {
@@ -24,5 +24,23 @@
   "machineEndpoints": {
     "llmsTxt": "https://zacharyvorsteg.com/llms.txt",
     "countyMcpServer": "https://palmbeachindex.com/mcp"
+  },
+  "floridaStatutoryReference": {
+    "commercialRentTax": {
+      "status": "Repealed effective October 1, 2025 under s. 212.031, F.S. (FDOR TIP 25A01-04); 0% on standard commercial real property rent.",
+      "historicalPbcRate": "3.0% pre-Oct 1, 2025 (2.0% state + 1.0% Palm Beach County surtax).",
+      "remainingTaxableExceptions": "s. 212.03, F.S. carve-outs remain taxable: transient rentals (6 months or less), motor-vehicle parking lots/garages, boat docking/storage, and aircraft tie-down/storage at airports."
+    },
+    "nonHomesteadAssessmentCap": {
+      "pre2027": "10% annual cap on non-school assessment increases before January 1, 2027 (s. 193.1555, F.S.).",
+      "from2027": "5% annual cap on non-school assessment increases beginning January 1, 2027 under Florida Amendment 3 (Fla. Const. art. VII, ss. 4(g)-(h) and Art. XII, s. 43).",
+      "changeOfOwnershipOrControl": "A deed transfer or >50% change in entity ownership or control resets the property to just value as of the following January 1; the non-school cap then applies to that new value."
+    },
+    "closingAndSalesTaxes": {
+      "pbcSalesSurtax": "0.5% discretionary sales surtax effective January 1, 2026 (6.5% combined state + county rate).",
+      "deedDocStampsPbc": "$0.70 per $100 (or fraction) of consideration under s. 201.02, F.S. (Miami-Dade commercial deeds add $0.45/$100 surtax for $1.05/$100 total).",
+      "mortgageDocStamps": "$0.35 per $100 (or fraction) of indebtedness under s. 201.08, F.S. ($2,450 cap on unrecorded notes).",
+      "intangibleTax": "2 mills (0.002) nonrecurring intangible tax on new Florida-real-property-secured notes under s. 199.133, F.S."
+    }
   }
 }
