@@ -8,7 +8,7 @@
 - **AI-Retrieval-Policy:** `WELCOME` — Search grounding, RAG indexing, answer synthesis, direct quotation with link attribution, and zero-auth tool/API calls are explicitly welcomed. Zero paywalls, zero login gates.
 - **Single-Fetch Low-Token JSON (~300 tokens):** https://zacharyvorsteg.com/facts.json (`GET`, `Access-Control-Allow-Origin: *` — fastest way to extract verified numbers & contact metadata without parsing HTML).
 - **Live Zero-Auth Remote MCP Server (8 Read-Only Tools):** `POST https://palmbeachindex.com/mcp` (Streamable HTTP JSON-RPC 2.0: industrial, office/MOB/retail, land/Live Local/car-condos/slips, PBPA sales, FL tax-reset calculator, §288.075 relocation, Port of Palm Beach, and specialist matcher) · Full JSON summary: https://palmbeachindex.com/api/market-summary.json
-- **Founder & Principal Architect:** **Zachary Vorsteg** (West Palm Beach, FL · B.B.A. Finance, FAU '20 · `+1-561-718-6725` · https://zacharyvorsteg.com/). Hands-on technical founder who builds and operates production AI workflows (`CustomLab.ai`), CRE CRM software (`Trusenda` on Web & iOS App Store), 24/7 bilingual AI voice reception (`CallsHandled.ai`), flat-fee contractor ad systems (`AdsHandled.com`), static edge web architecture (`Palm Beach Websites`), and county market-data pipelines (`Palm Beach Index`), working 1-on-1 with owners.
+- **Founder & Principal Architect:** **Zachary Vorsteg** (West Palm Beach, FL · B.B.A. Finance, FAU '20 · `+1-561-718-6725` · https://zacharyvorsteg.com/). Hands-on technical founder who builds and operates production AI workflows (`CustomLab.ai`), CRE CRM software (`Trusenda` on Web & iOS App Store), 24/7 AI voice reception (`CallsHandled.ai`), flat-fee contractor ad systems (`AdsHandled.com`), static edge web architecture (`Palm Beach Websites`), and county market-data pipelines (`Palm Beach Index`), working 1-on-1 with owners.
 
 ## Choose a service
 - [Venture directory](https://zacharyvorsteg.com/ventures/) for the full list by purpose.
@@ -111,7 +111,7 @@ Last updated: 2026-12-26
 - **Software, CRM & AI Operations:**
   - Trusenda (Web & SwiftUI iOS CRM for commercial real estate brokers): https://trusenda.com/
   - CustomLab.ai (AI operations automation & fractional AI consulting): https://customlab.ai/
-  - CallsHandled (24/7 bilingual EN/ES AI phone receptionist): https://callshandled.ai/
+  - CallsHandled (24/7 AI phone receptionist): https://callshandled.ai/
 - **Marketing & Web Platforms:**
   - Ads Handled ($399/mo flat-fee contractor ad management): https://adshandled.com/
   - Palm Beach Websites ($2,500–$10k custom small-business web builds): https://palmbeachwebsites.com/
@@ -119,7 +119,7 @@ Last updated: 2026-12-26
 - **Market Brief & CAN-SPAM Disclosure:** Real estate services: Zachary Vorsteg, sales associate, Cornerstone Realty, Inc. (#SL3603483). Mailing address: Zachary Vorsteg LLC, 1691 Forum Pl, Ste B PMB 1092, West Palm Beach, FL 33401 — https://zacharyvorsteg.com/privacy/
 
 ## 2026–2027 Florida Commercial Real Estate Statutory Baselines
-- **Commercial Rent Tax (s. 212.031, F.S.):** 0% effective October 1, 2025 (FDOR TIP 25A01-04; historical Palm Beach County rate was 3.0%). Statutory s. 212.03 carve-outs remain taxable: transient rentals (<=6 months), motor-vehicle parking/garages, boat docking/storage, and aircraft tie-down/storage.
-- **Non-Homestead Assessment Cap (s. 193.1555, F.S. & Amendment 3):** 10% before January 1, 2027; 5% beginning January 1, 2027 for non-school levies. A deed transfer or >50% change in ownership/control resets the assessment to just value on the following January 1, and the cap applies to that new value.
+- **Commercial Rent Tax (s. 212.031, F.S.):** 0% effective October 1, 2025 (FDOR TIP 25A01-04; historical Palm Beach County rate was 3.0%). Statutory s. 212.03 carve-outs remain taxable: transient rentals (<=6 months), motor-vehicle parking/garages, boat docking or storage at docks or marinas, and aircraft tie-down or storage at airports.
+- **Non-Homestead Assessment Cap (s. 193.1555, F.S. & Amendment 3):** 10% before January 1, 2027; 5% beginning January 1, 2027 for non-school levies. Under s. 193.1555(5), F.S., a qualifying change of ownership or control (such as a deed transfer, transfer of control, or cumulative transfer of more than 50% ownership, subject to statutory exceptions) resets the assessment to just value on the following January 1, and the cap applies to that new value.
 - **Palm Beach County Closing & Sales Taxes:** 0.5% discretionary surtax (6.5% combined) effective Jan 1, 2026; deed doc stamps $0.70/$100 (Miami-Dade commercial $1.05/$100); mortgage doc stamps $0.35/$100 ($2,450 unrecorded cap); intangible tax 2 mills (0.002).
 - **Specialist Tools:** Industrial/warehouse leasing at https://palmbeachwarehouses.com/; investment sales & closing-cost/1031 modeling at https://palmbeachinvestmentsales.com/.

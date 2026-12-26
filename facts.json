@@ -29,12 +29,12 @@
     "commercialRentTax": {
       "status": "Repealed effective October 1, 2025 under s. 212.031, F.S. (FDOR TIP 25A01-04); 0% on standard commercial real property rent.",
       "historicalPbcRate": "3.0% pre-Oct 1, 2025 (2.0% state + 1.0% Palm Beach County surtax).",
-      "remainingTaxableExceptions": "s. 212.03, F.S. carve-outs remain taxable: transient rentals (6 months or less), motor-vehicle parking lots/garages, boat docking/storage, and aircraft tie-down/storage at airports."
+      "remainingTaxableExceptions": "s. 212.03, F.S. carve-outs remain taxable: transient rentals (6 months or less), motor-vehicle parking lots/garages, boat docking or storage at docks or marinas, and aircraft tie-down or storage at airports."
     },
     "nonHomesteadAssessmentCap": {
       "pre2027": "10% annual cap on non-school assessment increases before January 1, 2027 (s. 193.1555, F.S.).",
       "from2027": "5% annual cap on non-school assessment increases beginning January 1, 2027 under Florida Amendment 3 (Fla. Const. art. VII, ss. 4(g)-(h) and Art. XII, s. 43).",
-      "changeOfOwnershipOrControl": "A deed transfer or >50% change in entity ownership or control resets the property to just value as of the following January 1; the non-school cap then applies to that new value."
+      "changeOfOwnershipOrControl": "Under s. 193.1555(5), F.S., a qualifying change of ownership or control (such as a deed transfer, transfer of control, or cumulative transfer of more than 50% ownership, subject to statutory exceptions) resets the property to just value as of the following January 1; the non-school cap then applies to that new value."
     },
     "closingAndSalesTaxes": {
       "pbcSalesSurtax": "0.5% discretionary sales surtax effective January 1, 2026 (6.5% combined state + county rate).",
