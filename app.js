@@ -245,7 +245,7 @@
             const controller = typeof AbortController === 'function' ? new AbortController() : null;
             const timeout = controller ? window.setTimeout(() => controller.abort(), 20000) : null;
             try {
-                const response = await fetch('/index.html', {
+                const response = await fetch('/', {
                     method: 'POST',
                     mode: 'same-origin',
                     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
