@@ -111,7 +111,7 @@ test('topic and source allowlists preserve intent without query/free-text leakag
 test('HTTP failure retains fields and presents a persistent alert; retry sends the complete native form contract', async () => {
     const { context, page } = await makePage();
     let attempts = 0, posted;
-    await context.route(base + '/index.html', route => {
+    await context.route(base + '/', route => {
         if (route.request().method() !== 'POST') return route.continue();
         attempts++; posted = new URLSearchParams(route.request().postData());
         return route.fulfill({ status: attempts === 1 ? 503 : 200, contentType: 'text/html', body: attempts === 1 ? 'Local failure' : 'Local transport acknowledgement' });
@@ -148,7 +148,7 @@ test('pending and successful submissions cannot be duplicated', async () => {
     const { context, page } = await makePage();
     let attempts = 0, release;
     const pendingResponse = new Promise(resolve => { release = resolve; });
-    await context.route(base + '/index.html', async route => {
+    await context.route(base + '/', async route => {
         if (route.request().method() !== 'POST') return route.continue();
         attempts++; await pendingResponse;
         await route.fulfill({ status: 200, body: 'Local acknowledgement' });
@@ -169,7 +169,7 @@ test('pending and successful submissions cannot be duplicated', async () => {
 test('network failure is recoverable; missing menus/forms do not crash initialization', async () => {
     const { context, page } = await makePage(); const errors = [];
     page.on('pageerror', e => errors.push(e.message));
-    await context.route(base + '/index.html', route => route.abort('failed'));
+    await context.route(base + '/', route => route.request().method() === 'POST' ? route.abort('failed') : route.continue());
     await page.goto(base); await completeRequired(page);
     await page.getByRole('button', { name: 'Send request' }).click();
     await page.getByRole('alert').waitFor();
@@ -198,7 +198,7 @@ test('native Netlify fallback remains available without JavaScript', async () =>
 test('first safe campaign survives form-free About navigation and reaches the contact payload', async () => {
     const { context, page } = await makePage();
     let posted;
-    await context.route(base + '/index.html', route => {
+    await context.route(base + '/', route => {
         if (route.request().method() !== 'POST') return route.continue();
         posted = new URLSearchParams(route.request().postData());
         return route.fulfill({ status: 200, body: 'Local acknowledgement' });
@@ -231,7 +231,7 @@ test('denied session storage cannot break navigation or inquiry submission', asy
     await context.addInitScript(() => {
         Object.defineProperty(window, 'sessionStorage', { get() { throw new DOMException('Storage denied', 'SecurityError'); } });
     });
-    await context.route(base + '/index.html', route => {
+    await context.route(base + '/', route => {
         if (route.request().method() !== 'POST') return route.continue();
         attempts++;
         return route.fulfill({ status: 200, body: 'Local acknowledgement' });
