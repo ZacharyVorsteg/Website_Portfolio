@@ -27,7 +27,7 @@ PERSON = {
     "image": DOMAIN + "/images/zach-headshot.jpg",
     "telephone": "+15617186725",
     "email": "mailto:zacharyvorsteg@gmail.com",
-    "jobTitle": "AI Automation Consultant (Fractional AI Lead)",
+    "jobTitle": "Founder of Palm Beach Index & Palm Beach Companies · Commercial Real Estate Sales Associate (FL #SL3603483, Cornerstone Realty, Inc.) · AI Systems Architect",
     "description": ("AI automation consultant (fractional AI lead) based in West Palm Beach, Florida. Designs and ships "
                     "agentic AI systems, LLM integrations, and custom software that remove manual work for small and "
                     "mid-sized businesses across Palm Beach County and nationwide. Founder of CustomLab.ai, with shipped "

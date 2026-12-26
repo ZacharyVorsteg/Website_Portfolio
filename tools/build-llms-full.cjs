@@ -72,6 +72,19 @@ function build(publicDir) {
     }
     out.push('');
   }
+  const factsPath = path.join(publicDir, 'facts.json');
+  if (fs.existsSync(factsPath)) {
+    const ref = JSON.parse(fs.readFileSync(factsPath, 'utf8')).floridaStatutoryReference;
+    if (ref) {
+      out.push('## 2026–2027 Florida Commercial Real Estate Statutory Baselines (from /facts.json)', '');
+      for (const [group, items] of Object.entries(ref)) {
+        for (const [key, value] of Object.entries(items)) {
+          out.push(`- ${group}.${key}: ${value}`);
+        }
+      }
+      out.push('- Specialist Tools: Industrial/warehouse leasing at https://palmbeachwarehouses.com/; investment sales & closing-cost/1031 modeling at https://palmbeachinvestmentsales.com/.', '');
+    }
+  }
   out.push('## Compliance', '',
     '- Zachary Vorsteg is a Florida-licensed real estate sales associate affiliated with Cornerstone Realty, not a broker.',
     '- This file is a reading guide. It does not establish ratings, reviews, results or guarantees.', '');
