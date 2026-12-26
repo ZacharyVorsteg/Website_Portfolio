@@ -11,7 +11,7 @@
   const safeParams = new URLSearchParams();
   for (const k of ALLOWED_QUERY_KEYS) {
     const v = rawParams.get(k);
-    if (v && v.length <= 120 && !/@/.test(v)) safeParams.set(k, v);
+    if (v && v.length <= 120 && !/@/.test(v) && !/\d{3}[-.\s]?\d{3}[-.\s]?\d{4}|\d{7,}/.test(v)) safeParams.set(k, v);
   }
   const safeSearch = safeParams.toString() ? '?' + safeParams.toString() : '';
   let page;
@@ -45,11 +45,21 @@
   /* Lead-form attribution (hidden fields only; never invent emails or submit). */
   try {
     const lsKey = 'site-landing-v1';
-    let landing = sessionStorage.getItem(lsKey);
-    if (!landing) {
-      landing = location.pathname + safeSearch;
-      sessionStorage.setItem(lsKey, landing);
-    }
+    const sanitizeLanding = (raw) => {
+      try {
+        const u = new URL(raw, origin);
+        const p = new URLSearchParams();
+        for (const k of ALLOWED_QUERY_KEYS) {
+          const v = u.searchParams.get(k);
+          if (v && v.length <= 120 && !/@/.test(v) && !/\d{3}[-.\s]?\d{3}[-.\s]?\d{4}|\d{7,}/.test(v)) p.set(k, v);
+        }
+        const qs = p.toString() ? '?' + p.toString() : '';
+        return u.pathname + qs;
+      } catch (_) { return location.pathname + safeSearch; }
+    };
+    const storedLanding = sessionStorage.getItem(lsKey);
+    const landing = storedLanding ? sanitizeLanding(storedLanding) : (location.pathname + safeSearch);
+    sessionStorage.setItem(lsKey, landing);
     const fill = () => {
       document.querySelectorAll('form').forEach((form) => {
         const set = (name, value) => {
