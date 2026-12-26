@@ -158,7 +158,7 @@
   function pageview() {
     if (counted || choice !== 'granted') return;
     counted = true;
-    gtag('event', 'page_view', { send_to: id, page_location: page, page_referrer: referrer, page_title: 'Palm Beach Flex' });
+    gtag('event', 'page_view', { send_to: id, page_location: page, page_referrer: referrer, page_title: document.title || '__SITE_TITLE__' });
   }
   function mayMeasure() {
     return loaded && choice === 'granted' && !window[disabled] && !privacySignalsDenied();
@@ -175,10 +175,17 @@
     if (method === 'phone') gtag('event', 'phone_click', { send_to: id, link_url: href, page_location: page, transport_type: 'beacon' });
   });
   let measuredLead = false;
-  window.addEventListener('site:lead-accepted', () => {
+  window.addEventListener('site:lead-accepted', event => {
     if (!mayMeasure() || measuredLead) return;
     measuredLead = true;
-    gtag('event', 'generate_lead', { send_to: id, method: 'form' });
+    const formId = event && event.detail && typeof event.detail.form_id === 'string' ? event.detail.form_id : 'contact';
+    gtag('event', 'generate_lead', { send_to: id, method: 'form', form_id: formId });
+  });
+  let measuredBrief = false;
+  window.addEventListener('site:brief-registered', () => {
+    if (!mayMeasure() || measuredBrief) return;
+    measuredBrief = true;
+    gtag('event', 'sign_up', { send_to: id, method: 'market_brief' });
   });
 
   function startClarity() {
@@ -201,7 +208,7 @@
     gtag('js', new Date());
     gtag('config', id, {
       send_page_view: false, allow_google_signals: false, allow_ad_personalization_signals: false,
-      page_location: page, page_referrer: referrer, page_title: 'Palm Beach Flex',
+      page_location: page, page_referrer: referrer, page_title: document.title || '__SITE_TITLE__',
       cookie_domain: 'none', cookie_expires: 15552000, cookie_update: false
     });
     pageview();

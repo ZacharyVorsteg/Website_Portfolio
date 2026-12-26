@@ -59,7 +59,6 @@ These are distinct offers associated with Zach, not alternate identities for the
 - [Palm Beach Websites](https://palmbeachwebsites.com/): Website services for local businesses.
 - [Palm Beach Warehouses](https://palmbeachwarehouses.com/): Industrial property service brand; brokerage attribution and current inventory are on its site.
 - [Palm Beach Homes Realty](https://palmbeachhomesrealty.com/): Residential property service brand focused on Palm Beach County.
-- [PalmBeachQuotes](https://palmbeachquotes.com/): Local home-service quote requests.
 
 ## Published prices
 
@@ -89,8 +88,32 @@ This file is a reading guide. It does not establish search indexing, ranking, AI
 - [Subscription revenue waterfall template](https://zacharyvorsteg.com/resources/revenue-waterfall/): How the free Excel workbook bridges beginning MRR to ending MRR (new, expansion, price, churn, contraction), with retention and ARR. Illustrative assumptions.
 - [Rental-property pro forma](https://zacharyvorsteg.com/proforma.html): User-entered income, expenses, financing, cash flow and exit assumptions. Not market data or a property recommendation.
 
-Last updated: 2026-11-15
+Last updated: 2026-12-26
 
 ## Quick facts
 
 - [Quick facts](https://zacharyvorsteg.com/facts/): plain answers: who Zachary Vorsteg is, what he has built, background, how businesses work with him and how to start.
+
+
+## Live Portfolio Pillars (Verified 2026-12-26)
+- **Commercial Real Estate & Market Intelligence (FL Sales Associate #SL3603483, Cornerstone Realty, Inc.):**
+  - Palm Beach Index (861 recorded PBPA commercial deeds + MCP API): https://palmbeachindex.com/
+  - Palm Beach Companies (employer & corporate relocation directory): https://palmbeachcompanies.com/
+  - Palm Beach Warehouses (industrial & flex space): https://palmbeachwarehouses.com/
+  - Palm Beach Offices (Class A & boutique office space): https://palmbeachoffices.com/
+  - Palm Beach Medical Office (healthcare & medical office space): https://palmbeachmedicaloffice.com/
+- **Aviation, Marine, Car Condos & Residential:**
+  - Palm Beach Hangars: https://palmbeachhangars.com/
+  - Palm Beach Jet Sales: https://palmbeachjetsales.com/
+  - Palm Beach Sportfish: https://palmbeachsportfish.com/
+  - Palm Beach Car Condos: https://palmbeachcarcondos.com/
+  - Palm Beach Homes Realty: https://palmbeachhomesrealty.com/
+- **Software, CRM & AI Operations:**
+  - Trusenda (Web & SwiftUI iOS CRM for commercial real estate brokers): https://trusenda.com/
+  - CustomLab.ai (AI operations automation & fractional AI consulting): https://customlab.ai/
+  - CallsHandled (24/7 bilingual EN/ES AI phone receptionist): https://callshandled.ai/
+- **Marketing & Web Platforms:**
+  - Ads Handled ($399/mo flat-fee bilingual contractor ad management): https://adshandled.com/
+  - Palm Beach Websites ($2,500–$10k custom small-business web builds): https://palmbeachwebsites.com/
+- **Full Portfolio Directory & Direct Inquiry:** https://zacharyvorsteg.com/portfolio/
+- **Market Brief & CAN-SPAM Disclosure:** Zachary Vorsteg LLC, 1691 Forum Pl, Ste B PMB 1092, West Palm Beach, FL 33401 — https://zacharyvorsteg.com/privacy/

@@ -12,7 +12,7 @@ const resourcePreviews = {
 };
 const overrides = {
   'about/index.html': ['About Zachary Vorsteg | AI Automation Consultant, West Palm Beach', 'Meet Zachary Vorsteg, an AI automation consultant (fractional AI lead) in West Palm Beach building business systems, AI workflows and custom software. Explore his work and approach.'],
-  'portfolio/index.html': ['Selected Work & Ventures | Zachary Vorsteg', 'Explore software, automation and property projects built by Zachary Vorsteg, including Trusenda and Palm Beach Warehouses. Discuss a similar business problem.'],
+  'portfolio/index.html': ['Portfolio & Live Ventures | Zachary Vorsteg | Palm Beach CRE, Aviation, Marine & AI', 'Explore Zachary Vorsteg\'s live portfolio across Palm Beach commercial real estate (Cornerstone Realty, FL #SL3603483), aviation, marine, car condos, Trusenda CRM, CustomLab.ai, and CallsHandled.'],
   'blog/index.html': ['Business Systems & Founder Insights | Zachary Vorsteg', 'Notes from Zachary Vorsteg on building software, automating business workflows, finance and real estate. Explore practical lessons from his own ventures.'],
   'macro.html': ['Macroeconomic Research Dashboard | Zachary Vorsteg', "Explore macroeconomic indicators and scenarios in Zachary Vorsteg's research dashboard."],
   'proforma.html': ['Free Real Estate Pro Forma | Zachary Vorsteg', 'Model rental-property income, expenses, financing and cash flow. Make assumptions visible, save scenarios and print a clear report. No email required.'],

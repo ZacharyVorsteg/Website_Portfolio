@@ -3,7 +3,16 @@
 
     const campaignKeys = ['utm_source', 'utm_medium', 'utm_campaign'];
     const campaignStorageKey = 'zv-campaign-attribution-v1';
-    const topics = new Set(['ai', 'software', 'finance', 'real-estate', 'production', 'partnership', 'other']);
+    const topicAliases = {
+        'commercial-real-estate': 'real-estate',
+        'luxury-specialty-asset': 'luxury-asset',
+        'ai-software-web': 'ai'
+    };
+    const topics = new Set([
+        'ai', 'software', 'finance', 'real-estate', 'luxury-asset',
+        'production', 'partnership', 'other',
+        'commercial-real-estate', 'luxury-specialty-asset', 'ai-software-web'
+    ]);
     const sourcePages = new Set([
         '/', '/index.html', '/workflow-check/', '/about/', '/portfolio/', '/apps/', '/apps.html', '/proforma.html', '/macro.html',
         '/ai-operating-layer/', '/ai-automation/', '/custom-software/', '/finance/',
@@ -136,9 +145,9 @@
         }
 
         const form = document.getElementById('discoveryForm');
-        const field = name => form?.elements.namedItem(name);
-        const setField = (name, value) => {
-            const input = field(name);
+        const field = (targetForm, name) => targetForm?.elements.namedItem(name);
+        const setField = (targetForm, name, value) => {
+            const input = field(targetForm, name);
             if (input) input.value = value;
         };
         const localSource = () => {
@@ -152,21 +161,46 @@
         };
         function applyTopic(topic) {
             if (!form || !topics.has(topic)) return;
-            const select = field('service');
-            if (select?.options && [...select.options].some(option => option.value === topic)) {
-                select.value = topic;
+            const resolved = topicAliases[topic] || topic;
+            const select = field(form, 'service');
+            if (select?.options) {
+                if ([...select.options].some(option => option.value === topic)) select.value = topic;
+                else if ([...select.options].some(option => option.value === resolved)) select.value = resolved;
                 const optionalDetails = select.closest('details.home-optional-details');
                 if (optionalDetails) optionalDetails.open = true;
             }
-            setField('source-offer', topic);
+            setField(form, 'source-offer', topic);
         }
         if (form) {
             const params = new URLSearchParams(location.search);
-            setField('source-page', localSource());
-            setField('source-offer', '');
-            for (const key of campaignKeys) setField(key, campaignAttribution[key]);
+            setField(form, 'source-page', localSource());
+            setField(form, 'source-offer', '');
+            for (const key of campaignKeys) setField(form, key, campaignAttribution[key]);
             applyTopic(params.get('topic'));
-            initForm(form);
+            initForm(form, {
+                statusId: 'formStatus',
+                eventName: 'site:lead-accepted',
+                sendingLabel: 'Sending request…',
+                sentLabel: 'Request sent',
+                sendingMsg: 'Sending your request…',
+                sentMsg: 'Your request was sent. I typically reply within one business day. This is an inquiry, not a scheduled appointment.',
+                errorMsg: 'We couldn’t confirm that your request was sent. Your details are still here. Please try again, or email zacharyvorsteg@gmail.com.'
+            });
+        }
+
+        const briefForm = document.getElementById('marketBriefForm');
+        if (briefForm) {
+            setField(briefForm, 'source-page', localSource());
+            for (const key of campaignKeys) setField(briefForm, key, campaignAttribution[key]);
+            initForm(briefForm, {
+                statusId: 'marketBriefStatus',
+                eventName: 'site:brief-registered',
+                sendingLabel: 'Registering…',
+                sentLabel: 'Registered',
+                sendingMsg: 'Registering your email for the Market Brief…',
+                sentMsg: 'You’re registered for the Palm Beach Market & AI Systems Brief. This is a newsletter registration, not a direct project or property inquiry.',
+                errorMsg: 'We couldn’t confirm your Market Brief registration. Please try again, or email zacharyvorsteg@gmail.com.'
+            });
         }
 
         function focusTarget(target) {
@@ -201,12 +235,9 @@
             target.scrollIntoView({ behavior: prefersReducedMotion() ? 'instant' : 'smooth', block: 'start' });
         });
         window.addEventListener('popstate', () => applyTopic(new URLSearchParams(location.search).get('topic')));
-
-        // Content is useful without animation or an observer. CSS owns its default visible state.
-        document.querySelectorAll('.fade-in, .fade-in-on-scroll').forEach(element => element.classList.add('visible'));
     }
 
-    function initForm(form) {
+    function initForm(form, copy) {
         const submitButton = form.querySelector('button[type="submit"],input[type="submit"]');
         if (!submitButton || typeof window.fetch !== 'function') return; // Preserve native Netlify submission.
         const originalLabel = submitButton.tagName === 'INPUT' ? submitButton.value : submitButton.textContent;
@@ -216,10 +247,10 @@
         };
         let pending = false;
         let sent = false;
-        let status = document.getElementById('formStatus');
+        let status = document.getElementById(copy.statusId);
         if (!status) {
             status = document.createElement('div');
-            status.id = 'formStatus';
+            status.id = copy.statusId;
             form.appendChild(status);
         }
         status.tabIndex = -1;
@@ -236,16 +267,34 @@
         form.addEventListener('submit', async event => {
             event.preventDefault();
             if (pending || sent) return;
+            // Trim whitespace-only message values so empty spaces cannot bypass required validation.
+            const msgField = form.elements.namedItem('message');
+            if (msgField && typeof msgField.value === 'string' && msgField.required && !msgField.value.trim()) {
+                msgField.value = '';
+            }
             if (!form.reportValidity()) return;
+            // Non-blocking honeypot guard: if a bot fills the hidden bot-field, acknowledge quietly without polluting Netlify Forms.
+            const botField = form.elements.namedItem('bot-field');
+            if (botField && typeof botField.value === 'string' && botField.value.trim() !== '') {
+                sent = true;
+                form.reset();
+                if (form.contains(status)) form.insertAdjacentElement('afterend', status);
+                form.hidden = true;
+                label(copy.sentLabel);
+                showStatus(copy.sentMsg);
+                return;
+            }
             pending = true;
             form.setAttribute('aria-busy', 'true');
             submitButton.disabled = true;
-            label('Sending request…');
-            showStatus('Sending your request…');
+            label(copy.sendingLabel);
+            showStatus(copy.sendingMsg);
             const controller = typeof AbortController === 'function' ? new AbortController() : null;
             const timeout = controller ? window.setTimeout(() => controller.abort(), 20000) : null;
+            // Always POST to the canonical form action ('/' or '/portfolio/'), never '/index.html' which 301-redirects to '/'.
+            const endpoint = form.getAttribute('action') || '/';
             try {
-                const response = await fetch('/index.html', {
+                const response = await fetch(endpoint, {
                     method: 'POST',
                     mode: 'same-origin',
                     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
@@ -253,16 +302,17 @@
                     ...(controller ? { signal: controller.signal } : {})
                 });
                 if (!response.ok) throw new Error('The form endpoint did not accept the request.');
-                // Netlify's HTML response is a transport acknowledgement, not independent proof
-                // of durable storage or notification. Readback remains a deployment QA gate.
                 sent = true;
-                // GA4: the endpoint accepted the inquiry. No form contents are sent, only where it came from.
-                try { if (typeof window.gtag === 'function') window.gtag('event', 'generate_lead', { form_id: form.getAttribute('name') || 'contact', page_path: window.location.pathname }); } catch (_) { /* analytics must never block the form */ }
+                // Notify consent-gated analytics (analytics-consent.js listens for site:lead-accepted / site:brief-registered).
+                try {
+                    const eventName = copy.eventName || 'site:lead-accepted';
+                    window.dispatchEvent(new CustomEvent(eventName, { detail: { form_id: form.getAttribute('name') || 'contact', page_path: window.location.pathname } }));
+                } catch (_) { /* analytics must never block the form */ }
                 form.reset();
                 if (form.contains(status)) form.insertAdjacentElement('afterend', status);
                 form.hidden = true;
-                label('Request sent');
-                showStatus('Your request was sent. I typically reply within one business day. This is an inquiry, not a scheduled appointment.');
+                label(copy.sentLabel);
+                showStatus(copy.sentMsg);
                 const alternative = document.createElement('p');
                 alternative.append('If you don’t hear back, email ');
                 const email = document.createElement('a');
@@ -273,7 +323,7 @@
                 status.focus({ preventScroll: true });
                 status.scrollIntoView({ behavior: prefersReducedMotion() ? 'instant' : 'smooth', block: 'nearest' });
             } catch (_) {
-                showStatus('We couldn’t confirm that your request was sent. Your details are still here. Please try again, or email zacharyvorsteg@gmail.com.', true);
+                showStatus(copy.errorMsg, true);
                 status.focus({ preventScroll: true });
                 status.scrollIntoView({ behavior: prefersReducedMotion() ? 'instant' : 'smooth', block: 'nearest' });
                 label(originalLabel);
