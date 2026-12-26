@@ -306,3 +306,103 @@
     const actions = document.createElement('div');
     actions.className = 'ac-actions';
     actions.setAttribute('role', 'group');
+    button('Reject analytics', () => choose('denied'), actions);
+    button('Allow analytics', () => choose('granted'), actions);
+    panel.appendChild(actions);
+    const privacy = document.createElement('a');
+    const privHref = script.dataset.privacyHref || '/privacy/';
+    privacy.href = (typeof privHref === 'string' && privHref.startsWith('/') && !privHref.startsWith('//')) ? privHref : '/privacy/';
+    privacy.textContent = 'Privacy policy';
+    panel.appendChild(privacy);
+    if (privacySignalsDenied()) {
+      const status = document.createElement('p');
+      status.setAttribute('role', 'status');
+      status.textContent = 'Your browser privacy preference keeps analytics off.';
+      panel.appendChild(status);
+    }
+  }
+
+  function showUsStrip() {
+    if (noticeDismissed()) return;
+    buildStrip();
+    strip.hidden = false;
+    if (!scrollDismissBound) {
+      scrollDismissBound = true;
+      const onScroll = () => { dismissStrip(); window.removeEventListener('scroll', onScroll); };
+      window.addEventListener('scroll', onScroll, { passive: true });
+    }
+    window.addEventListener('resize', positionStrip);
+  }
+
+  function requiresOptIn(geo) {
+    const country = (geo.country || '').toUpperCase();
+    const region = (geo.region || geo.regionCode || '').toUpperCase();
+    if (EU_EEA_UK.has(country)) return true;
+    if (country === 'US' && (region === 'CA' || region === 'CALIFORNIA')) return true;
+    return false;
+  }
+
+  async function detectGeo() {
+    const geo = { country: '', region: '' };
+    /* Country and region via shared Worker (the Cloudflare trace path 404s on Netlify). Fails open as before. */
+    try {
+      const ctrl = new AbortController();
+      const t = setTimeout(() => ctrl.abort(), 1200);
+      const res = await fetch('https://analytics-geo.zvorsteg1.workers.dev/', { credentials: 'omit', cache: 'no-store', signal: ctrl.signal });
+      clearTimeout(t);
+      if (res.ok) {
+        const j = await res.json();
+        if (j && typeof j.country === 'string' && j.country) geo.country = j.country.toUpperCase();
+        if (j && typeof j.region === 'string') geo.region = j.region.toUpperCase();
+      }
+    } catch (_) {}
+    return geo;
+  }
+
+  async function boot() {
+    if (privacySignalsDenied()) {
+      choice = 'denied';
+      window[disabled] = true;
+      mode = 'optin';
+      buildPanel(true);
+      panel.hidden = false;
+      return;
+    }
+    if (choice === 'denied') {
+      mode = 'optin';
+      return;
+    }
+    if (choice === 'granted') {
+      mode = 'optout';
+      start();
+      return;
+    }
+    /* choice unknown — geo decides default */
+    const geo = await detectGeo();
+    if (requiresOptIn(geo)) {
+      mode = 'optin';
+      buildPanel(true);
+      panel.hidden = false;
+      return;
+    }
+    mode = 'optout';
+    choice = 'granted';
+    window[disabled] = false;
+    try { localStorage.setItem(key, JSON.stringify({ value: choice, at: Date.now() })); } catch (_) {}
+    start();
+    showUsStrip();
+  }
+
+  window.addEventListener('storage', event => {
+    if (event.key === key && loaded) { window[disabled] = true; location.reload(); }
+  });
+  window.addEventListener('pageshow', event => {
+    if (!event.persisted) return;
+    choice = readChoice();
+    if (loaded && choice !== 'granted') { window[disabled] = true; location.reload(); return; }
+    counted = false;
+    if (loaded) pageview(); else if (choice === 'granted') start();
+  });
+
+  boot();
+})();
