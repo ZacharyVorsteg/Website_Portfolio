@@ -59,7 +59,7 @@ function injectConsent(dir) {
     // App Review privacy pages that state zero third-party analytics: no analytics or consent scripts on homemaintlog pages.
     // App Review privacy pages that state zero third-party analytics: no analytics or consent scripts on privatejettycoon pages.
     // App Review privacy pages (Wave 3 iOS Apps #16-#18) that state zero third-party analytics: no analytics or consent scripts on seniormahjong, kidsbedtimeroutine (Kids Category / COPPA), or privatebilltracker pages.
-    if (['toddlerworld', 'homemaintlog', 'privatejettycoon', 'seniormahjong', 'kidsbedtimeroutine', 'privatebilltracker', 'vetbinder', 'bidledger', 'civicsdrill'].includes(path.relative(out, full).split(path.sep)[0])) continue;
+    if (['toddlerworld', 'homemaintlog', 'privatejettycoon', 'seniormahjong', 'kidsbedtimeroutine', 'privatebilltracker', 'vetbinder', 'bidledger', 'civicsdrill', 'milesatchel'].includes(path.relative(out, full).split(path.sep)[0])) continue;
     let html = fs.readFileSync(full, 'utf8');
     if (!html.includes('</head>')) continue;
     // Drop legacy ungated GA4 bootstraps if present
@@ -90,7 +90,7 @@ function injectCfBeacon(dir) {
     // App Review privacy pages that state zero third-party analytics: no fleet telemetry or Cloudflare beacon on homemaintlog pages.
     // App Review privacy pages that state zero third-party analytics: no fleet telemetry or Cloudflare beacon on privatejettycoon pages.
     // App Review privacy pages (Wave 3 iOS Apps #16-#18) that state zero third-party analytics: no fleet telemetry or Cloudflare beacon on seniormahjong, kidsbedtimeroutine (Kids Category / COPPA), or privatebilltracker pages.
-    if (['toddlerworld', 'homemaintlog', 'privatejettycoon', 'seniormahjong', 'kidsbedtimeroutine', 'privatebilltracker', 'vetbinder', 'bidledger', 'civicsdrill'].includes(path.relative(out, full).split(path.sep)[0])) continue;
+    if (['toddlerworld', 'homemaintlog', 'privatejettycoon', 'seniormahjong', 'kidsbedtimeroutine', 'privatebilltracker', 'vetbinder', 'bidledger', 'civicsdrill', 'milesatchel'].includes(path.relative(out, full).split(path.sep)[0])) continue;
     let html = fs.readFileSync(full, 'utf8');
     if (!html.includes('</body>')) continue;
     // Fleet telemetry (first-party, cookieless, honors GPC/DNT and the Reject choice), per the 2026-10-31 decision.
