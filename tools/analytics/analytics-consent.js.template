@@ -6,16 +6,26 @@
   const id = script.dataset.measurementId;
   const pageAttr = script.dataset.page;
   const origin = '__SITE_ORIGIN__';
+  const ALLOWED_QUERY_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'fbclid', 'msclkid', 'wbraid', 'gbraid', 'ttclid'];
+  const CLICK_IDS = ['gclid', 'fbclid', 'msclkid', 'wbraid', 'gbraid', 'ttclid'];
+  const keepParam = (k, v) => !!v && !/@/.test(v) && (CLICK_IDS.includes(k) ? /^[A-Za-z0-9._-]{8,500}$/.test(v) && !/^[\d._-]+$/.test(v) && !/^(?:1[-._]?)?(?:\d{3}[-._]?)?\d{3}[-._]?\d{4}(?:[-._]?(?:x|ext)[-._]?\d+)?$/i.test(v) && (v.match(/[A-Za-z]/g) || []).length >= 3 : v.length <= 120 && v.replace(/\D/g, '').length < 7);
+  const rawParams = new URLSearchParams(location.search);
+  const safeParams = new URLSearchParams();
+  for (const k of ALLOWED_QUERY_KEYS) {
+    const v = rawParams.get(k);
+    if (keepParam(k, v)) safeParams.set(k, v);
+  }
+  const safeSearch = safeParams.toString() ? '?' + safeParams.toString() : '';
   let page;
-  if (typeof pageAttr === 'string' && pageAttr.startsWith(origin + '/')) page = pageAttr.split('#')[0].split('?')[0] + location.search;
-  else page = origin + location.pathname + location.search;
+  if (typeof pageAttr === 'string' && pageAttr.startsWith(origin + '/')) page = pageAttr.split('#')[0].split('?')[0] + safeSearch;
+  else page = origin + location.pathname + safeSearch;
   if (location.origin !== origin || !/^G-[A-Z0-9]+$/.test(id) || !page.startsWith(origin + '/')) return;
   if (window.gtag || window.google_tag_manager || document.querySelector('script[src*="googletagmanager.com"]')) return;
   window.__siteAnalyticsConsent = true;
 
   const sources = new Set(['google', 'bing', 'duckduckgo', 'facebook', 'instagram', 'linkedin', 'youtube', 'x', 'twitter', 'newsletter', 'chatgpt', 'perplexity', 'claude']);
   const mediums = new Set(['organic', 'cpc', 'ppc', 'paid_social', 'social', 'email', 'referral', 'display']);
-  const params = new URLSearchParams(location.search);
+  const params = safeParams;
   function allowedParam(name, allowed) {
     const values = params.getAll(name);
     if (values.length !== 1) return undefined;
@@ -29,7 +39,7 @@
   try {
     const incoming = new URL(document.referrer);
     if (['http:', 'https:'].includes(incoming.protocol)) {
-      incoming.username = ''; incoming.password = ''; incoming.hash = '';
+      incoming.username = ''; incoming.password = ''; incoming.search = ''; incoming.hash = '';
       referrer = incoming.href;
     }
   } catch (_) {}
@@ -37,11 +47,21 @@
   /* Lead-form attribution (hidden fields only; never invent emails or submit). */
   try {
     const lsKey = 'site-landing-v1';
-    let landing = sessionStorage.getItem(lsKey);
-    if (!landing) {
-      landing = location.pathname + location.search;
-      sessionStorage.setItem(lsKey, landing);
-    }
+    const sanitizeLanding = (raw) => {
+      try {
+        const u = new URL(raw, origin);
+        const p = new URLSearchParams();
+        for (const k of ALLOWED_QUERY_KEYS) {
+          const v = u.searchParams.get(k);
+          if (keepParam(k, v)) p.set(k, v);
+        }
+        const qs = p.toString() ? '?' + p.toString() : '';
+        return u.pathname + qs;
+      } catch (_) { return location.pathname + safeSearch; }
+    };
+    const storedLanding = sessionStorage.getItem(lsKey);
+    const landing = storedLanding ? sanitizeLanding(storedLanding) : (location.pathname + safeSearch);
+    sessionStorage.setItem(lsKey, landing);
     const fill = () => {
       document.querySelectorAll('form').forEach((form) => {
         const set = (name, value) => {
@@ -63,7 +83,7 @@
         set('gclid', params.get('gclid'));
         set('fbclid', params.get('fbclid'));
         set('landing_page', landing);
-        if (document.referrer) set('referrer', document.referrer);
+        if (referrer) set('referrer', referrer);
       });
     };
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fill);
@@ -158,7 +178,7 @@
   function pageview() {
     if (counted || choice !== 'granted') return;
     counted = true;
-    gtag('event', 'page_view', { send_to: id, page_location: page, page_referrer: referrer, page_title: 'Palm Beach Flex' });
+    gtag('event', 'page_view', { send_to: id, page_location: page, page_referrer: referrer, page_title: document.title || '__SITE_TITLE__' });
   }
   function mayMeasure() {
     return loaded && choice === 'granted' && !window[disabled] && !privacySignalsDenied();
@@ -175,10 +195,17 @@
     if (method === 'phone') gtag('event', 'phone_click', { send_to: id, link_url: href, page_location: page, transport_type: 'beacon' });
   });
   let measuredLead = false;
-  window.addEventListener('site:lead-accepted', () => {
+  window.addEventListener('site:lead-accepted', event => {
     if (!mayMeasure() || measuredLead) return;
     measuredLead = true;
-    gtag('event', 'generate_lead', { send_to: id, method: 'form' });
+    const formId = event && event.detail && typeof event.detail.form_id === 'string' ? event.detail.form_id : 'contact';
+    gtag('event', 'generate_lead', { send_to: id, method: 'form', form_id: formId });
+  });
+  let measuredBrief = false;
+  window.addEventListener('site:brief-registered', () => {
+    if (!mayMeasure() || measuredBrief) return;
+    measuredBrief = true;
+    gtag('event', 'sign_up', { send_to: id, method: 'market_brief' });
   });
 
   function startClarity() {
@@ -201,7 +228,7 @@
     gtag('js', new Date());
     gtag('config', id, {
       send_page_view: false, allow_google_signals: false, allow_ad_personalization_signals: false,
-      page_location: page, page_referrer: referrer, page_title: 'Palm Beach Flex',
+      page_location: page, page_referrer: referrer, page_title: document.title || '__SITE_TITLE__',
       cookie_domain: 'none', cookie_expires: 15552000, cookie_update: false
     });
     pageview();

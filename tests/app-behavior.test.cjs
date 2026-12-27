@@ -15,7 +15,7 @@ const fixture = (minimal = false) => `<!doctype html><html><head><meta charset="
 <div class="mobile-menu" id="mobileMenu" hidden><div class="mobile-menu-content"><button class="mobile-menu-close">Close menu</button><nav><a href="#work">Selected work</a><a href="/?topic=production#contact">Production inquiry</a></nav></div></div>
 <main><a id="software-link" href="/?topic=software#contact">Software inquiry</a><a id="invalid-link" href="#missing">Missing target</a><section id="work"><h2>Selected work</h2></section><div class="spacer"></div>
 <section id="contact" tabindex="-1"><h2>Start a conversation</h2>
-<form id="discoveryForm" name="contact" action="/index.html" method="POST" data-netlify="true"><input type="hidden" name="form-name" value="contact"><label>Name<input name="name" autocomplete="name"></label><label>Email<input name="email" type="email" required></label><details class="home-optional-details"><summary>Optional details</summary><label>Phone<input name="phone" type="tel"></label><label>Service<select name="service" id="service"><option value="">Not sure yet</option>${['ai','software','finance','real-estate','production','partnership','other'].map(v=>`<option value="${v}">${v}</option>`).join('')}</select></label></details><label>Message<textarea name="message" required></textarea></label><input name="bot-field" hidden tabindex="-1"><input name="source-page" type="hidden"><input name="source-offer" type="hidden"><input name="utm_source" type="hidden"><input name="utm_medium" type="hidden"><input name="utm_campaign" type="hidden"><button type="submit">Send request</button><div id="formStatus" role="status" aria-live="polite" tabindex="-1"></div></form></section><div class="spacer"></div></main>`}
+<form id="discoveryForm" name="contact" action="/" method="POST" data-netlify="true"><input type="hidden" name="form-name" value="contact"><label>Name<input name="name" autocomplete="name"></label><label>Email<input name="email" type="email" required></label><label>Service<select name="service" id="service"><option value="">Not sure yet</option>${['ai','software','finance','real-estate','luxury-asset','production','partnership','other'].map(v=>`<option value="${v}">${v}</option>`).join('')}</select></label><details class="home-optional-details"><summary>Optional details</summary><label>Phone<input name="phone" type="tel"></label></details><label>Message<textarea name="message" required></textarea></label><input name="bot-field" hidden tabindex="-1"><input name="source-page" type="hidden"><input name="source-offer" type="hidden"><input name="utm_source" type="hidden"><input name="utm_medium" type="hidden"><input name="utm_campaign" type="hidden"><button type="submit">Send request</button><div id="formStatus" role="status" aria-live="polite" tabindex="-1"></div></form></section><div class="spacer"></div></main>`}
 <script src="/app.js" defer></script></body></html>`;
 let browser, server, base;
 const unexpectedRequests = [];
@@ -80,7 +80,7 @@ test('topic and source allowlists preserve intent without query/free-text leakag
     await page.goto(base + '/?topic=ai&utm_source=portfolio&utm_campaign=fall-2026', { referer: base + '/production/?private_note=ignored' });
     assert.equal(await page.locator('[name=service]').inputValue(), 'ai');
     assert.equal(await page.locator('[name=source-offer]').inputValue(), 'ai');
-    assert.equal(await page.locator('details.home-optional-details').evaluate(e => e.open), true);
+    assert.equal(await page.locator('[name=service]').isVisible(), true);
     assert.equal(await page.locator('[name=source-page]').inputValue(), '/production/');
     assert.equal(await page.locator('[name=utm_source]').inputValue(), 'portfolio');
     await page.evaluate(() => { window.__scrollOptions = []; Element.prototype.scrollIntoView = function(options) { window.__scrollOptions.push(options); }; });
@@ -186,7 +186,7 @@ test('native Netlify fallback remains available without JavaScript', async () =>
     const { context, page } = await makePage({ javaScriptEnabled: false });
     await page.goto(base);
     assert.equal(await page.locator('form').getAttribute('method'), 'POST');
-    assert.equal(await page.locator('form').getAttribute('action'), '/index.html');
+    assert.equal(await page.locator('form').getAttribute('action'), '/');
     assert.equal(await page.locator('[name=form-name]').inputValue(), 'contact');
     assert.equal(await page.locator('[name=phone]').getAttribute('required'), null);
     assert.equal(await page.getByRole('button', { name: 'Send request' }).isVisible(), true);
@@ -267,5 +267,91 @@ test('session records are revalidated and contain only the fixed campaign keys',
     await page.evaluate(() => sessionStorage.setItem('zv-campaign-attribution-v1', JSON.stringify({ utm_source: 'person@example.invalid', raw_query: 'ignored' })));
     await page.goto(base + '/about/');
     assert.equal(await page.evaluate(() => sessionStorage.getItem('zv-campaign-attribution-v1')), null);
+    await context.close();
+});
+
+test('direct inquiry dispatches site:lead-accepted; honeypot suppresses POST without blocking UI', async () => {
+    const { context, page } = await makePage();
+    let posts = 0;
+    await context.route(base + '/', route => {
+        if (route.request().method() !== 'POST') return route.continue();
+        posts++;
+        return route.fulfill({ status: 200, contentType: 'text/html', body: 'ok' });
+    });
+    await page.goto(base);
+    await page.evaluate(() => {
+        window.__events = [];
+        window.addEventListener('site:lead-accepted', e => window.__events.push({ type: e.type, detail: e.detail }));
+    });
+    await completeRequired(page);
+    await page.getByRole('button', { name: 'Send request' }).click();
+    await page.waitForFunction(() => document.querySelector('#discoveryForm').hidden);
+    assert.equal(posts, 1);
+    const events = await page.evaluate(() => window.__events);
+    assert.equal(events.length, 1);
+    assert.equal(events[0].type, 'site:lead-accepted');
+    assert.equal(events[0].detail.form_id, 'contact');
+
+    // Honeypot check: bot filling bot-field must not POST to Netlify
+    await page.goto(base);
+    await completeRequired(page);
+    await page.locator('[name="bot-field"]').evaluate(el => { el.value = 'spam-bot'; });
+    await page.getByRole('button', { name: 'Send request' }).click();
+    await page.waitForFunction(() => document.querySelector('#discoveryForm').hidden);
+    assert.equal(posts, 1, 'Honeypot-triggered submit must not send a POST');
+    await context.close();
+});
+
+test('Market Brief and portfolio forms POST to their canonical action and fire separate analytics events', async () => {
+    const { context, page } = await makePage();
+    const seen = [];
+    await context.route(base + '/portfolio/', route => {
+        if (route.request().method() === 'GET') {
+            return route.fulfill({
+                status: 200,
+                contentType: 'text/html',
+                body: `<!doctype html><html><body>
+                    <form id="discoveryForm" name="portfolio-contact" action="/portfolio/" method="POST" data-netlify="true">
+                        <input type="hidden" name="form-name" value="portfolio-contact">
+                        <input name="bot-field" hidden tabindex="-1">
+                        <input name="email" type="email" required><textarea name="message" required></textarea>
+                        <button type="submit">Send inquiry</button><div id="formStatus"></div>
+                    </form>
+                    <form id="marketBriefForm" name="market-brief" action="/portfolio/" method="POST" data-netlify="true">
+                        <input type="hidden" name="form-name" value="market-brief">
+                        <input name="bot-field" hidden tabindex="-1">
+                        <input name="email" type="email" required>
+                        <button type="submit">Register for the Brief</button><div id="marketBriefStatus"></div>
+                    </form>
+                    <script src="/app.js" defer></script>
+                </body></html>`
+            });
+        }
+        seen.push({ url: new URL(route.request().url()).pathname, body: route.request().postData() });
+        return route.fulfill({ status: 200, contentType: 'text/html', body: 'ok' });
+    });
+    await page.goto(base + '/portfolio/');
+    await page.evaluate(() => {
+        window.__events = [];
+        window.addEventListener('site:lead-accepted', e => window.__events.push({ type: e.type, detail: e.detail }));
+        window.addEventListener('site:brief-registered', e => window.__events.push({ type: e.type, detail: e.detail }));
+    });
+    await page.locator('#discoveryForm [name=email]').fill('buyer@example.invalid');
+    await page.locator('#discoveryForm [name=message]').fill('Looking for 15,000 SF warehouse.');
+    await page.getByRole('button', { name: 'Send inquiry' }).click();
+    await page.waitForFunction(() => document.querySelector('#discoveryForm').hidden);
+
+    await page.locator('#marketBriefForm [name=email]').fill('reader@example.invalid');
+    await page.getByRole('button', { name: 'Register for the Brief' }).click();
+    await page.waitForFunction(() => document.querySelector('#marketBriefForm').hidden);
+
+    assert.equal(seen.length, 2);
+    assert.equal(seen[0].url, '/portfolio/');
+    assert.ok(seen[0].body.includes('form-name=portfolio-contact'));
+    assert.equal(seen[1].url, '/portfolio/');
+    assert.ok(seen[1].body.includes('form-name=market-brief'));
+
+    const events = await page.evaluate(() => window.__events);
+    assert.deepEqual(events.map(e => e.type), ['site:lead-accepted', 'site:brief-registered']);
     await context.close();
 });

@@ -124,7 +124,7 @@ def build():
     person = {
         "@type": "Person", "@id": PERSON_ID, "name": "Zachary Vorsteg", "alternateName": ["Zach Vorsteg"],
         "url": DOMAIN + "/", "image": DOMAIN + "/images/zach-headshot.jpg",
-        "jobTitle": "AI Automation Consultant (Fractional AI Lead)",
+        "jobTitle": "Founder of Palm Beach Index & Palm Beach Companies · Commercial Real Estate Sales Associate (FL #SL3603483, Cornerstone Realty, Inc.) · AI Systems Architect",
         "description": "Zach Vorsteg is an AI automation consultant and fractional AI lead in West Palm Beach, Florida, serving Palm Beach County businesses.",
         "address": {"@type": "PostalAddress", "addressLocality": "West Palm Beach", "addressRegion": "FL", "addressCountry": "US"},
         "areaServed": AREA,
