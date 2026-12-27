@@ -8,7 +8,7 @@
   const origin = '__SITE_ORIGIN__';
   const ALLOWED_QUERY_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'fbclid', 'msclkid', 'wbraid', 'gbraid', 'ttclid'];
   const CLICK_IDS = ['gclid', 'fbclid', 'msclkid', 'wbraid', 'gbraid', 'ttclid'];
-  const keepParam = (k, v) => !!v && !/@/.test(v) && (CLICK_IDS.includes(k) ? /^[A-Za-z0-9._-]{8,500}$/.test(v) && !/^[\d._-]+$/.test(v) && !/(?:^|\D)\d{3}[-._]?\d{3}[-._]?\d{4}(?:\D|$)/.test(v) && (v.match(/[A-Za-z]/g) || []).length >= 3 : v.length <= 120 && v.replace(/\D/g, '').length < 7);
+  const keepParam = (k, v) => !!v && !/@/.test(v) && (CLICK_IDS.includes(k) ? /^[A-Za-z0-9._-]{8,500}$/.test(v) && !/^[\d._-]+$/.test(v) && !/^1?[-._]?\d{3}[-._]?\d{3}[-._]?\d{4}(?:(?:x|ext)[-._]?\d+)?$/i.test(v) && (v.match(/[A-Za-z]/g) || []).length >= 3 : v.length <= 120 && v.replace(/\D/g, '').length < 7);
   const rawParams = new URLSearchParams(location.search);
   const safeParams = new URLSearchParams();
   for (const k of ALLOWED_QUERY_KEYS) {
