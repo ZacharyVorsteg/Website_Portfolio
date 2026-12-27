@@ -1,6 +1,6 @@
 const fs = require('node:fs');
 const path = require('node:path');
-const entries = ["404.html", "editorial.css", "examples.js", "cef0752662da2ce0eb360708188259db.txt", "927722fccc704515917a3a9d2f004432.txt", "workflow-check", "MA_Model_Template.xlsx", "Zachary_Vorsteg_Resume.pdf", "about", "facts", "links", "privacy", "agentic-ai-engineer-west-palm-beach", "ai-automation", "ai-automation-palm-beach-county", "ai-consultant-palm-beach-county", "ai-consulting-west-palm-beach", "zach-vorsteg-ai-consultant-west-palm-beach", "ai-consulting-cost", "ai-for-commercial-real-estate", "ai-operating-layer", "ai-systems-architect-florida", "app.js", "apple-touch-icon.png", "apps", "bidpro", "blog", "commercial-real-estate", "concierge-demo", "custom-software", "customlabcrm", "detailpro", "palmbeachcreunderwrite", "palmbeachjethangar", "floridamarineslip", "fl1031nnn", "warehouserackspec", "mobofficespace", "flsitepourcalc", "crecostseg", "jetmissioncalc", "yachtmaintfuel", "seniormedsvitals", "marinayachttycoon", "entity", "favicon.ico", "finance", "financial_statements-Template.xlsx", "googlea09d70eb2ac56a46.html", "images", "index.html", "llms.txt", "facts.json", "macro.html", "og-image.jpg", "portfolio", "pressurewashpro", "production", "resource-styles.css", "resources", "proforma-model.js", "proforma-ui.js", "proforma-styles.css", "proforma.html", "revenue_waterfall-Template.xlsx", "robots.txt", "sitemap.xml", "site-shell.css", "styles.css", "terms", "ventures"];
+const entries = ["404.html", "editorial.css", "examples.js", "cef0752662da2ce0eb360708188259db.txt", "927722fccc704515917a3a9d2f004432.txt", "workflow-check", "MA_Model_Template.xlsx", "Zachary_Vorsteg_Resume.pdf", "about", "facts", "links", "privacy", "agentic-ai-engineer-west-palm-beach", "ai-automation", "ai-automation-palm-beach-county", "ai-consultant-palm-beach-county", "ai-consulting-west-palm-beach", "zach-vorsteg-ai-consultant-west-palm-beach", "ai-consulting-cost", "ai-for-commercial-real-estate", "ai-operating-layer", "ai-systems-architect-florida", "app.js", "apple-touch-icon.png", "apps", "bidpro", "blog", "commercial-real-estate", "concierge-demo", "custom-software", "customlabcrm", "detailpro", "palmbeachcreunderwrite", "palmbeachjethangar", "floridamarineslip", "fl1031nnn", "warehouserackspec", "mobofficespace", "flsitepourcalc", "crecostseg", "jetmissioncalc", "yachtmaintfuel", "seniormedsvitals", "marinayachttycoon", "toddlerworld", "entity", "favicon.ico", "finance", "financial_statements-Template.xlsx", "googlea09d70eb2ac56a46.html", "images", "index.html", "llms.txt", "facts.json", "macro.html", "og-image.jpg", "portfolio", "pressurewashpro", "production", "resource-styles.css", "resources", "proforma-model.js", "proforma-ui.js", "proforma-styles.css", "proforma.html", "revenue_waterfall-Template.xlsx", "robots.txt", "sitemap.xml", "site-shell.css", "styles.css", "terms", "ventures"];
 const out = path.join(__dirname, 'public');
 // Keep the original creative sources in Git, but publish only the reviewed,
 // disclosed Sloane excerpt. The originals contain unverified commercial claims.
@@ -55,6 +55,8 @@ function injectConsent(dir) {
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) { n += injectConsent(full); continue; }
     if (!entry.name.endsWith('.html')) continue;
+    // Kids Category (COPPA / Apple Guideline 1.3): no analytics or consent scripts on toddlerworld pages.
+    if (path.relative(out, full).split(path.sep)[0] === 'toddlerworld') continue;
     let html = fs.readFileSync(full, 'utf8');
     if (!html.includes('</head>')) continue;
     // Drop legacy ungated GA4 bootstraps if present
@@ -81,6 +83,8 @@ function injectCfBeacon(dir) {
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) { n += injectCfBeacon(full); continue; }
     if (!entry.name.endsWith('.html')) continue;
+    // Kids Category (COPPA / Apple Guideline 1.3): no fleet telemetry or Cloudflare beacon on toddlerworld pages.
+    if (path.relative(out, full).split(path.sep)[0] === 'toddlerworld') continue;
     let html = fs.readFileSync(full, 'utf8');
     if (!html.includes('</body>')) continue;
     // Fleet telemetry (first-party, cookieless, honors GPC/DNT and the Reject choice), per the 2026-10-31 decision.
