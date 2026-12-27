@@ -47,7 +47,7 @@ function normalizePreview(file, relative) {
     const canonicalTag = (head.match(/<link\b[^>]*>/gi) || []).find(t => attr(t, 'rel') === 'canonical');
     const canonical = canonicalTag ? attr(canonicalTag, 'href') : DOMAIN + '/' + relative.replace(/index\.html$/, '');
     const type = meta(head, 'og:type') || (relative.startsWith('blog/') && relative !== 'blog/index.html' ? 'article' : 'website');
-    const utility = /^(bidpro|customlabcrm|detailpro|palmbeachcreunderwrite|palmbeachjethangar|floridamarineslip|fl1031nnn|warehouserackspec|mobofficespace|flsitepourcalc|crecostseg|jetmissioncalc|yachtmaintfuel|pressurewashpro)\//.test(relative);
+    const utility = /^(bidpro|customlabcrm|detailpro|palmbeachcreunderwrite|palmbeachjethangar|floridamarineslip|fl1031nnn|warehouserackspec|mobofficespace|flsitepourcalc|crecostseg|jetmissioncalc|yachtmaintfuel|seniormedsvitals|marinayachttycoon|pressurewashpro)\//.test(relative);
     const resourcePreview = resourcePreviews[relative];
     const image = utility ? `${DOMAIN}/apple-touch-icon.png` : resourcePreview ? `${DOMAIN}/images/${resourcePreview[0]}` : IMAGE;
     const alt = utility ? 'Zachary Vorsteg, app developer' : resourcePreview ? resourcePreview[1] : ALT;
