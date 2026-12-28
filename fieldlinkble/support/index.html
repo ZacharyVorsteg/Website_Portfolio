@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support | SpanBeacon</title>
+<meta name="description" content="Help with SpanBeacon: Bluetooth, NFC tags, Demo Bench and subscriptions.">
+<meta name="theme-color" content="#10233a">
+<link rel="canonical" href="https://zacharyvorsteg.com/fieldlinkble/support/">
+<style>
+:root{color-scheme:dark;--bg:#0a101c;--card:#121c2c;--raised:#1b2a40;--line:#2a3c56;--ink:#f1f6fc;--soft:#a9bacf;--cyan:#22d3ee;--amber:#ffb020}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+.wrap{width:min(47rem,100% - 2.5rem);margin-inline:auto}
+.skip{position:absolute;left:1rem;top:-4rem;background:var(--cyan);color:var(--bg);padding:.6rem 1rem;border-radius:.5rem;z-index:1}
+.skip:focus{top:1rem}
+header{background:linear-gradient(180deg,#10233a,var(--bg));padding:1.5rem 0 1rem;position:relative;overflow:hidden}
+header .wrap{position:relative}
+.bar{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:center;justify-content:space-between}
+.brand{font-weight:700;font-size:1.125rem}
+nav ul{display:flex;gap:.5rem;list-style:none;margin:0;padding:0}
+nav a{display:block;color:var(--ink);text-decoration:none;padding:.5rem 1rem;border-radius:2rem;border:1px solid transparent}
+nav a:hover{border-color:var(--line)}
+nav a[aria-current]{background:var(--raised);border-color:var(--line)}
+.waves{position:absolute;right:max(-6rem,calc(50% - 38rem));top:1rem;width:25rem;height:auto;opacity:.5}
+h1{font-size:clamp(2.1rem,7vw,3.25rem);line-height:1.1;letter-spacing:-.025em;margin:4rem 0 1rem;text-wrap:balance}
+.lead{font-size:1.1875rem;color:#d2deec;margin:0;max-width:36rem}
+.date{color:var(--soft);font-size:.9375rem;margin:1.25rem 0 0}
+main{padding:2rem 0 3rem}
+section{margin:0 0 2.5rem}
+h2{font-size:1.5rem;line-height:1.25;letter-spacing:-.01em;margin:0 0 .75rem}
+p,ul,ol{margin:0 0 1rem}
+ul,ol{padding-left:1.35rem}
+li{margin:.35rem 0}
+li::marker{color:var(--cyan)}
+a{color:var(--cyan);text-underline-offset:.18em;overflow-wrap:anywhere}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:.25rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1.5rem}
+.key{border-color:#1c7f92}
+.note{background:#2a2113;border:1px solid #8a6520;border-radius:1rem;padding:1.25rem 1.5rem}
+.note h2{font-size:1.125rem;color:var(--amber);margin-bottom:.35rem}
+.card>:last-child,.note>:last-child,.answer>:last-child{margin-bottom:0}
+details{background:var(--card);border:1px solid var(--line);border-radius:.875rem;margin:0 0 .75rem}
+summary{cursor:pointer;font-weight:600;padding:1rem 3rem 1rem 1.25rem;position:relative;list-style:none;border-radius:.875rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:1.4rem;top:1.4rem;width:.55rem;height:.55rem;border:solid var(--cyan);border-width:0 2px 2px 0;transform:rotate(45deg)}
+details[open] summary::after{transform:rotate(225deg);top:1.65rem}
+.answer{padding:0 1.25rem 1.25rem;color:#dbe5f1}
+footer{border-top:1px solid var(--line);padding:1.75rem 0 3rem;color:var(--soft);font-size:.9375rem}
+footer ul{display:flex;flex-wrap:wrap;gap:.35rem 1.5rem;list-style:none;padding:0;margin:0}
+@media (max-width:40rem){.waves{width:15rem;right:-5rem;top:4rem;opacity:.35}}
+@media print{body,header,.card,.note,details{background:none;color:#000}.lead,.date,.answer,footer,a,.note h2{color:#000}nav,.waves,.skip{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<svg class="waves" viewBox="0 0 400 400" fill="none" aria-hidden="true" focusable="false"><g stroke="#22d3ee" stroke-width="10" stroke-linecap="round"><path d="M200 130a70 70 0 0 1 70 70"/><path d="M200 80a120 120 0 0 1 120 120" opacity=".65"/><path d="M200 30a170 170 0 0 1 170 170" opacity=".35"/></g><circle cx="200" cy="200" r="26" fill="#ffb020"/></svg>
+<div class="wrap">
+<div class="bar">
+<span class="brand">SpanBeacon</span>
+<nav aria-label="SpanBeacon pages"><ul>
+<li><a href="/fieldlinkble/support/" aria-current="page">Support</a></li>
+<li><a href="/fieldlinkble/privacy/">Privacy</a></li>
+</ul></nav>
+</div>
+<h1>SpanBeacon support</h1>
+<p class="lead">Help with beacons, NFC tags, Demo Bench and your subscription. SpanBeacon runs on iPhone with iOS 17 or later.</p>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<section aria-labelledby="start">
+<h2 id="start">Getting started</h2>
+<details>
+<summary>What is Demo Bench?</summary>
+<div class="answer">
+<p>Demo Bench is a set of simulated beacons and NFC tags, so you can try scanning, tags, inspections and the report without hardware. It has its own sample assets and always shows a <strong>Demo Bench</strong> badge. Nothing in it comes from real equipment, and your own assets are kept separately.</p>
+<p>Turn it on or off with the gear button (Settings) &gt; <strong>Use Demo Bench</strong>. It turns on by itself if Bluetooth is not allowed or not supported, unless you have already chosen.</p>
+</div>
+</details>
+<details>
+<summary>How do I scan and read a device?</summary>
+<div class="answer">
+<ol><li>On the Scan tab, tap <strong>Start Scan</strong> and allow Bluetooth when iOS asks.</li><li>Tap a device, then <strong>Connect</strong>.</li><li>Tap <strong>Read all values</strong>, or turn on <strong>Live updates</strong> for a value that supports them.</li></ol>
+<p>SpanBeacon decodes common standard values. Others are shown as hex and text. It only reads and never writes values to your equipment.</p>
+</div>
+</details>
+</section>
+<section aria-labelledby="ble">
+<h2 id="ble">Bluetooth</h2>
+<details>
+<summary>Bluetooth is off or not allowed</summary>
+<div class="answer">
+<ul><li><strong>Off:</strong> turn on Bluetooth in Control Center or in your iPhone's Settings.</li><li><strong>Not allowed:</strong> open Settings &gt; Privacy &amp; Security &gt; Bluetooth and turn on SpanBeacon.</li><li>If you still see simulated devices, turn off <strong>Use Demo Bench</strong> in the app's Settings.</li></ul>
+</div>
+</details>
+<details>
+<summary>My device is missing or will not connect</summary>
+<div class="answer">
+<ul><li>Check that it is on, in range and uses Bluetooth Low Energy. Classic Bluetooth devices, such as many speakers, may not appear.</li><li>Turn off <strong>Named only</strong> to include devices that broadcast no name.</li><li>Many devices accept one connection at a time. Close other apps that use it.</li><li>Some beacons only broadcast and do not accept connections.</li><li>Scanning stops when you leave the app. Tap Start Scan again when you return.</li></ul>
+</div>
+</details>
+<details>
+<summary>How accurate is the distance?</summary>
+<div class="answer">
+<p>It is only a rough estimate from signal strength, not a measurement. Walls, people, metal and the device's antenna can change it a lot. Use it to tell whether you are getting closer, not to measure.</p>
+</div>
+</details>
+<details>
+<summary>Are the readings accurate?</summary>
+<div class="answer">
+<p>SpanBeacon shows what the device reports. It does not check, correct or calibrate it. Verify critical equipment with calibrated instruments.</p>
+</div>
+</details>
+</section>
+<section aria-labelledby="nfc">
+<h2 id="nfc">NFC tags</h2>
+<details>
+<summary>My iPhone does not find the tag</summary>
+<div class="answer">
+<ul><li>Hold the top of the iPhone within a few centimeters of the tag and keep it still.</li><li>Remove a thick or metal case. On metal surfaces, use tags made for metal.</li><li>Present one tag at a time.</li><li>If time runs out, tap Read tag or Write tag again.</li></ul>
+</div>
+</details>
+<details>
+<summary>The tag is locked, too small or not formatted</summary>
+<div class="answer">
+<ul><li><strong>Locked:</strong> it can be read but not written. Use another tag.</li><li><strong>Too small:</strong> the message shows the bytes needed and available. Shorten the name or location, or use a larger tag. A typical asset takes about 130 to 180 bytes.</li><li><strong>Not NDEF formatted:</strong> use a tag that is sold as NDEF formatted.</li></ul>
+</div>
+</details>
+<details>
+<summary>Why is there no tag UID?</summary>
+<div class="answer">
+<p>iOS does not report a tag's hardware UID in an NDEF session, so SpanBeacon links tags by the asset ID written on them. If you change an asset's ID, write its tag again. The UIDs in Demo Bench are simulated.</p>
+</div>
+</details>
+<details>
+<summary>Does writing replace what is on a tag?</summary>
+<div class="answer">
+<p>Yes. The asset's record replaces the current content. SpanBeacon does not lock tags, so a tag can be written again. Anyone who scans it can read the asset's ID, name, site type and location.</p>
+</div>
+</details>
+</section>
+<section aria-labelledby="pro">
+<h2 id="pro">SpanBeacon Pro</h2>
+<details>
+<summary>What is free, and what is in Pro?</summary>
+<div class="answer">
+<p><strong>Free:</strong> the full Demo Bench, scanning, the GATT inspector, NFC read and write, inspections, the report preview and up to 5 assets.</p>
+<p><strong>Pro:</strong> unlimited assets, sharing the report as a PDF, and exporting the event log as CSV. In the US it is $12.99 per month or $99.99 per year, and it renews automatically until you cancel. There is no free trial.</p>
+<p>If Pro ends, you keep all your assets and can still edit them.</p>
+</div>
+</details>
+<details>
+<summary>How do I restore my subscription?</summary>
+<div class="answer">
+<p>Tap the gear button, then <strong>Restore Purchases</strong>. Use the same Apple Account you subscribed with.</p>
+</div>
+</details>
+<details>
+<summary>How do I manage or cancel?</summary>
+<div class="answer">
+<p>In the app, tap the gear button, then <strong>Manage Subscription</strong>. Or open your iPhone's Settings, tap your name, then Subscriptions &gt; SpanBeacon. Cancel at least 24 hours before the renewal date to avoid the next charge. Deleting the app does not cancel a subscription.</p>
+<p>Apple handles billing and refunds. You can request a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+</div>
+</details>
+</section>
+<section aria-labelledby="data">
+<h2 id="data">Your data</h2>
+<details>
+<summary>Where is my data kept?</summary>
+<div class="answer">
+<p>On your iPhone. SpanBeacon has no account and collects nothing. Your assets may be included in your own iCloud or computer backup. See the <a href="/fieldlinkble/privacy/">privacy policy</a>.</p>
+</div>
+</details>
+<details>
+<summary>How do I delete my data?</summary>
+<div class="answer">
+<p>In the app's Settings, turn off Demo Bench and choose <strong>Delete my data</strong>. Deleting the app also deletes it. Content on NFC tags stays on the tags.</p>
+</div>
+</details>
+<details>
+<summary>Where are the formulas?</summary>
+<div class="answer">
+<p>Signal bands, the distance model, decoders and the tag format are described in <a href="https://mcp.zachvorsteg.com">Formulas &amp; data definitions</a>.</p>
+</div>
+</details>
+</section>
+<section class="card" aria-labelledby="contact">
+<h2 id="contact">Still need help?</h2>
+<p>Contact Zachary Vorsteg through <a href="https://zacharyvorsteg.com">zacharyvorsteg.com</a>. Please include your iPhone model, iOS version and, if you can, the make of the beacon or tag.</p>
+</section>
+<section class="note" aria-labelledby="disclaimer">
+<h2 id="disclaimer">Before you rely on a reading</h2>
+<p>Readings are as reported by the device or demo bench; verify critical equipment with calibrated instruments.</p>
+</section>
+</div>
+</main>
+<footer>
+<div class="wrap">
+<ul>
+<li><a href="/fieldlinkble/support/">Support</a></li>
+<li><a href="/fieldlinkble/privacy/">Privacy policy</a></li>
+<li><a href="https://mcp.zachvorsteg.com">Formulas &amp; data definitions</a></li>
+<li><a href="https://zacharyvorsteg.com">zacharyvorsteg.com</a></li>
+</ul>
+</div>
+</footer>
+</body>
+</html>
