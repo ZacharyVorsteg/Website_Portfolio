@@ -29,28 +29,28 @@
       "id": "cre-aviation-marine",
       "label": "CRE, Aviation & Marine",
       "title": "Palm Beach Commercial Real Estate, Aviation & Marine Intelligence",
-      "summary": "Professional planning calculators for commercial real estate underwriting, exchanges, depreciation, warehouses, medical office, site work, jets, hangars, marinas and yachts. Planning estimates only, not professional advice.",
+      "summary": "Professional planning calculators for commercial real estate underwriting, exchanges, depreciation, warehouses, medical office, site work, jets, hangars, marinas and yachts, plus AR site measuring and voice field reports. Planning estimates only, not professional advice.",
       "wing": "enterprise"
     },
     {
       "id": "trades-business",
       "label": "Trades & Business",
       "title": "Trades, Business & Professional Utilities",
-      "summary": "Offline-first tools for detailers, trade contractors, mileage and tax records, household bills and home maintenance.",
+      "summary": "Offline-first tools for detailers, trade contractors, equipment tracking, mileage and tax records, household bills and home maintenance.",
       "wing": "enterprise"
     },
     {
       "id": "games",
       "label": "Games & Simulations",
       "title": "Interactive Games & Simulations",
-      "summary": "Business-simulation tycoon games and a large-print, ad-free Mahjong game, with progress saved on the device.",
+      "summary": "Business-simulation tycoon games, a 3D boat docking game and a large-print, ad-free Mahjong game, with progress saved on the device.",
       "wing": "consumer"
     },
     {
       "id": "licensing-family",
       "label": "Licensing, Family & Care",
       "title": "Licensing, Family, Senior & Pet Care",
-      "summary": "Exam-prep study apps, a senior medication and vitals binder, a pet records binder, and two Kids Category apps for children ages 5 and under.",
+      "summary": "Exam-prep study apps, a senior medication and vitals binder, a daily readiness and wellness app, a pet records binder, and two Kids Category apps for children ages 5 and under.",
       "wing": "consumer"
     }
   ],
@@ -253,6 +253,40 @@
       ]
     },
     {
+      "name": "SpanLedger: LiDAR Site Measure",
+      "slug": "clearspanlidar",
+      "appStoreId": "6852959350",
+      "pillar": "cre-aviation-marine",
+      "status": "in_review",
+      "supportPath": "/clearspanlidar/support",
+      "category": "BusinessApplication",
+      "tagline": "AR spans, clear heights and clearance checks",
+      "description": "An iOS app for commercial real estate brokers, warehouse, hangar and marina slip inspectors, and contractors. It measures linear spans, ceiling clear heights, column bay spacing, and floor area and perimeter in augmented reality, using the LiDAR scanner on LiDAR-equipped iPhones and camera tracking on other supported iPhones, and runs hangar, boat slip and warehouse clearance checks. The hangar checks compare door width, door height and hangar depth with a built-in catalog of 10 business aircraft, including the Embraer Phenom 300E (52.2 ft wingspan, 51.33 ft length, 16.75 ft tail height) and Gulfstream G280, G500 and G650ER, or with custom aircraft dimensions. It also offers a Blueprint and manual laser-input mode, 3D sample sites, and dimensioned PDF floor plan and site spec export, and works offline with no account required. Planning measurements only; not a survey or a stamped engineering design.",
+      "price": {
+        "monthly": "$14.99",
+        "yearly": "$119.99",
+        "freeTier": true,
+        "tier": "SpanLedger Pro"
+      }
+    },
+    {
+      "name": "SiteMemo: Voice Field Report",
+      "slug": "sitememo",
+      "appStoreId": "6852959991",
+      "pillar": "cre-aviation-marine",
+      "status": "in_review",
+      "supportPath": "/sitememo/support",
+      "category": "BusinessApplication",
+      "tagline": "Spoken site walks turned into punch lists and deal memos",
+      "description": "An iOS app for commercial real estate brokers, general contractors, property managers and inspectors. Walk a property and talk: SiteMemo transcribes spoken notes with on-device speech recognition (typed notes are also supported) and organizes them into site details, punch-list action items with severity tags, estimated cost line items, follow-up deadlines and broker deal-memo takeaways, then produces a Site Inspection / Deal Memo PDF. Notes and reports are processed and stored locally on the device (they may be included in your own iCloud or computer backup if device backups are enabled), and no account is required. Field notes organizer; not an engineering, legal, or appraisal opinion.",
+      "price": {
+        "monthly": "$12.99",
+        "yearly": "$99.99",
+        "freeTier": true,
+        "tier": "SiteMemo Pro"
+      }
+    },
+    {
       "name": "DetailPro CRM",
       "slug": "detailpro",
       "appStoreId": "6849896281",
@@ -341,6 +375,23 @@
       }
     },
     {
+      "name": "SpanBeacon: BLE & NFC Assets",
+      "slug": "fieldlinkble",
+      "appStoreId": "6852960336",
+      "pillar": "trades-business",
+      "status": "in_review",
+      "supportPath": "/fieldlinkble/support",
+      "category": "UtilitiesApplication",
+      "tagline": "Scan Bluetooth beacons, tag assets and log inspections",
+      "description": "An iOS app for hangars, marinas, warehouses and jobsites that connects an equipment list to the hardware on it. It scans nearby Bluetooth Low Energy beacons and sensors, browses their services and characteristics with a GATT inspector, reads and writes NDEF NFC asset tags, and keeps inspections, readings and a timestamped event log for each asset, with an Asset & Telemetry Report. A Demo Bench with simulated beacons and tags lets you try every step without hardware. Data is stored on the iPhone unless a file is shared or a tag is written, and may be part of your own iCloud or computer backup. No account is required.",
+      "price": {
+        "monthly": "$12.99",
+        "yearly": "$99.99",
+        "freeTier": true,
+        "tier": "SpanBeacon Pro"
+      }
+    },
+    {
       "name": "Marina & Yacht Club Tycoon",
       "slug": "marinayachttycoon",
       "appStoreId": "6852683621",
@@ -389,6 +440,23 @@
         "yearly": "$19.99",
         "freeTier": true,
         "tier": "Senior Mahjong Plus"
+      }
+    },
+    {
+      "name": "HarborDrift 3D",
+      "slug": "harbordrift3d",
+      "appStoreId": "6852960230",
+      "pillar": "games",
+      "status": "in_review",
+      "supportPath": "/harbordrift3d/support",
+      "category": "GameApplication",
+      "tagline": "Twin-screw boat docking skill game",
+      "description": "A real-time 3D boat docking skill game built with Apple's SceneKit. You handle twin-screw boats with separate port and starboard throttles and a bow thruster, while wind and tidal current push the hull as you line up with the berth. It has 24 handcrafted harbors in six chapters, three hulls, chase and overhead cameras, an Endless Wind-Shift challenge, and optional Game Center leaderboards, with no ads and no account required. Fictional harbors inspired by the Palm Beach waterfront; not for navigation or boat training.",
+      "price": {
+        "monthly": "$4.99",
+        "yearly": "$29.99",
+        "freeTier": true,
+        "tier": "Pro Pass"
       }
     },
     {
@@ -510,6 +578,23 @@
         "yearly": "$49.99",
         "freeTier": true,
         "tier": "Kids Routine Pro"
+      }
+    },
+    {
+      "name": "VitaReady: Vitals & Live Timer",
+      "slug": "pulseguard",
+      "appStoreId": "6852959972",
+      "pillar": "licensing-family",
+      "status": "in_review",
+      "supportPath": "/pulseguard/support",
+      "category": "HealthApplication",
+      "tagline": "Daily readiness score, hydration log and timers",
+      "description": "An iOS general-wellness app that turns heart rate variability, resting heart rate, sleep and the previous day's activity into a daily readiness score from 0 to 100, compared with your own 28-day baseline. It adds trend charts, hydration logging with a daily goal, and recovery, hydration reminder, and medication and supplement interval timers with an in-app countdown and local notifications, plus Siri and Shortcuts actions. Apple Health access is optional, and Manual Entry is available. For general wellness and personal tracking only; not a medical device.",
+      "price": {
+        "monthly": "$4.99",
+        "yearly": "$34.99",
+        "freeTier": true,
+        "tier": "VitaReady Pro"
       }
     }
   ],
