@@ -376,7 +376,7 @@ ${sections}
           <a href="https://mcp.zachvorsteg.com" target="_blank" rel="noopener">mcp.zachvorsteg.com <span aria-hidden="true">↗</span></a>
         </div>
       </section>
-      <p class="ios-note">Apps marked “In App Review — Coming Soon” are in App Review with Apple and not yet available for download. Apps marked “Coming Soon” are not yet available for download and are not currently in App Review. Support pages for both are linked above. Calculator results are planning estimates, not financial, tax, legal, aviation, marine or engineering advice. Health and pet apps are manual record-keeping tools, not medical or veterinary advice, diagnosis or treatment. Mileage and study apps are independent tools, not affiliated with or endorsed by the IRS, USCIS, FMCSA or any other government agency. BidPro legal pages: <a href="/bidpro/privacy">privacy</a> · <a href="/bidpro/terms">terms</a>.</p>
+      <p class="ios-note">Apps marked “In App Review — Coming Soon” are in App Review with Apple and not yet available for download. Apps marked “Coming Soon” are not yet available for download and are not currently in App Review. Support pages for both are linked above. Calculator results are planning estimates, not financial, tax, legal, aviation, marine or engineering advice. Health and pet apps are record-keeping and general-wellness tools, not medical or veterinary advice, diagnosis, or treatment. Mileage and study apps are independent tools, not affiliated with or endorsed by the IRS, USCIS, FMCSA or any other government agency. BidPro legal pages: <a href="/bidpro/privacy">privacy</a> · <a href="/bidpro/terms">terms</a>.</p>
       </div>
 ${chromeBottom}`;
 

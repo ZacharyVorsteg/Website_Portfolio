@@ -29,28 +29,28 @@
       "id": "cre-aviation-marine",
       "label": "CRE, Aviation & Marine",
       "title": "Palm Beach Commercial Real Estate, Aviation & Marine Intelligence",
-      "summary": "Professional planning calculators for commercial real estate underwriting, exchanges, depreciation, warehouses, medical office, site work, jets, hangars, marinas and yachts. Planning estimates only, not professional advice.",
+      "summary": "Professional planning calculators for commercial real estate underwriting, exchanges, depreciation, warehouses, medical office, site work, jets, hangars, marinas and yachts, plus AR site measuring and voice field reports. Planning estimates only, not professional advice.",
       "wing": "enterprise"
     },
     {
       "id": "trades-business",
       "label": "Trades & Business",
       "title": "Trades, Business & Professional Utilities",
-      "summary": "Offline-first tools for detailers, trade contractors, mileage and tax records, household bills and home maintenance.",
+      "summary": "Offline-first tools for detailers, trade contractors, equipment tracking, mileage and tax records, household bills and home maintenance.",
       "wing": "enterprise"
     },
     {
       "id": "games",
       "label": "Games & Simulations",
       "title": "Interactive Games & Simulations",
-      "summary": "Business-simulation tycoon games and a large-print, ad-free Mahjong game, with progress saved on the device.",
+      "summary": "Business-simulation tycoon games, a 3D boat docking game and a large-print, ad-free Mahjong game, with progress saved on the device.",
       "wing": "consumer"
     },
     {
       "id": "licensing-family",
       "label": "Licensing, Family & Care",
       "title": "Licensing, Family, Senior & Pet Care",
-      "summary": "Exam-prep study apps, a senior medication and vitals binder, a pet records binder, and two Kids Category apps for children ages 5 and under.",
+      "summary": "Exam-prep study apps, a senior medication and vitals binder, a daily readiness and wellness app, a pet records binder, and two Kids Category apps for children ages 5 and under.",
       "wing": "consumer"
     }
   ],
