@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpanLedger: LiDAR Site Measure — Support</title>
+<meta name="description" content="Support and FAQ for SpanLedger: LiDAR Site Measure, an iOS LiDAR and AR site measurement app by Zachary Vorsteg.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://zacharyvorsteg.com/clearspanlidar/support/">
+<style>
+  :root{color-scheme:light dark}
+  body{margin:0;background:#0f172a;color:#e6edf6;font:16px/1.65 -apple-system,Segoe UI,Roboto,sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:40px 22px 80px}
+  h1{font-size:28px;margin:0 0 6px}.upd{color:#8aa0c0;font-size:14px;margin-bottom:28px}
+  h2{font-size:19px;margin:30px 0 8px;color:#7fb0ff}
+  h3{font-size:17px;margin:22px 0 6px;color:#cfe0ff}
+  a{color:#7fb0ff}
+  ul{padding-left:20px}li{margin:4px 0}
+  .box{background:#16213a;border:1px solid #25304d;border-radius:10px;padding:14px 18px;margin:18px 0;color:#cdd9ec;font-size:14px}
+  footer{margin-top:40px;color:#5b6a8a;font-size:13px;border-top:1px solid #25304d;padding-top:16px}
+</style>
+</head>
+<body><div class="wrap">
+<h1>SpanLedger: LiDAR Site Measure Support</h1>
+<div class="upd">Last updated: December 27, 2026</div>
+
+<div class="box"><strong>Planning measurements only.</strong> SpanLedger is not a survey and not a stamped engineering design. Verify critical clearances with calibrated instruments and qualified professionals.</div>
+
+<h2>What is SpanLedger?</h2>
+<p>SpanLedger: LiDAR Site Measure (<code>com.vorsteg.clearspanlidar</code>) is an iOS app by Zachary Vorsteg for commercial real estate brokers, warehouse, hangar and marina slip inspectors, and contractors. It measures linear spans, ceiling clear heights, column bay spacing, and floor area and perimeter in augmented reality, using the LiDAR scanner on LiDAR-equipped iPhones and camera tracking on other supported iPhones. It also includes an interactive Blueprint and manual laser-input mode, 3D sample warehouse, hangar and boat slip sites, hangar, slip and warehouse clearance checks, and dimensioned PDF floorplan and site spec export. It works offline, with no ads and no account required.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>Do I need a LiDAR iPhone?</h3>
+<p>No. On iPhones with a LiDAR scanner, SpanLedger uses LiDAR scene reconstruction for AR measuring. On other AR-capable iPhones it uses standard AR camera tracking and raycasts. On any device, the Blueprint and manual laser-input mode and the 3D sample sites work without AR or a camera.</p>
+
+<h3>How do I measure without visiting a site?</h3>
+<p>Open the Demo 3D tab and choose the sample warehouse, hangar or boat slip. Drag to orbit, pinch to zoom, and tap a dimension to see its value and send it to the matching clearance check. In the Blueprint tab you can draw a plan on a scaled grid or type distances read from a tape or laser distance meter.</p>
+
+<h3>How do the clearance checks work?</h3>
+<p>Each check compares an available dimension with the required dimension. Clearance = available − required. A result is <strong>Fits</strong> when the clearance meets the safety margin, <strong>Tight</strong> when it clears but is below the margin, and <strong>No fit</strong> when the required size is larger than what is available. The overall result is the worst axis, and the app names the tightest dimension.</p>
+<ul>
+  <li><strong>Hangar:</strong> door width vs wingspan (default margin 5 ft), door height vs tail height (2 ft), and hangar depth vs aircraft length (5 ft). Ten business aircraft are included, or enter your own.</li>
+  <li><strong>Boat slip:</strong> slip length vs LOA (2 ft), slip width vs beam (2 ft), depth at mean low water vs draft (1.5 ft), and optional bridge clearance at mean high water vs air draft (2 ft).</li>
+  <li><strong>Warehouse:</strong> storage height below sprinkler deflectors (18 in standard spray, 36 in ESFR planning default), rack aisle width vs truck minimum aisle, and dock door width and height vs trailer size.</li>
+</ul>
+<p>The hangar and slip rules match the hangar-fit and slip-fit checks on <a href="https://mcp.zachvorsteg.com">mcp.zachvorsteg.com</a>. Margins are adjustable planning defaults; confirm critical clearances with the operator, marina, manufacturer or a qualified professional.</p>
+
+<h3>How accurate is AR measuring?</h3>
+<p>AR measurements are estimates that depend on lighting, surface texture, tracking and how carefully points are placed. Use them for planning, and verify critical dimensions with a calibrated tape or laser distance meter.</p>
+
+<h3>Can I export a PDF?</h3>
+<p>Yes. Open a project in the Projects tab to export a one-page summary PDF for free, or the full multi-page site spec PDF with SpanLedger Pro. PDFs include the dimensioned plan, measurement table, clearance results and notes, and can be shared with the iOS share sheet.</p>
+
+<h3>Why does the app ask for camera access?</h3>
+<p>AR measuring needs the camera to see the site and place points. If you decline, you can still use Blueprint, manual laser input and the 3D sample sites. Camera images are processed on your iPhone and never stored or uploaded.</p>
+
+<h3>Does the app collect any data?</h3>
+<p>No. The App Store privacy label is Data Not Collected. The app does not require an account, and your projects stay on your device.</p>
+
+<h3>What is free, and what does SpanLedger Pro include?</h3>
+<p>Free use includes AR measuring where supported, Blueprint and manual laser input, the 3D sample sites, all three clearance checks, up to 2 saved projects, and the one-page summary PDF. SpanLedger Pro adds unlimited projects and the full multi-page site spec PDF.</p>
+
+<h3>How much does SpanLedger Pro cost?</h3>
+<p>SpanLedger Pro is an auto-renewable subscription offered at $14.99/month and $119.99/year, billed and managed through the Apple App Store (Apple In-App Purchase). It can be canceled at any time.</p>
+
+<h3>How is SpanLedger Pro billed and renewed?</h3>
+<p>Payment is charged to your Apple Account at confirmation of purchase through Apple In-App Purchase. The subscription renews automatically at the then-current price (currently $14.99/month or $119.99/year) unless auto-renewal is turned off; to avoid renewal, cancel at least 24 hours before the end of the current period. Your Apple Account is charged for renewal within 24 hours before the end of the current period.</p>
+
+<h3>How do I manage or cancel my subscription?</h3>
+<p>Open the Settings app on your iPhone, tap Apple Account (your name), then tap Subscriptions. Select SpanLedger to view, change, or cancel SpanLedger Pro. Billing, renewals, cancellations, and refunds are handled by Apple. See <a href="https://support.apple.com/billing">Apple Subscription Support</a> for more help.</p>
+
+<h3>How do I restore purchases?</h3>
+<p>If you reinstall the app or switch to a new device, sign in with the same Apple Account used to purchase and use Restore Purchases on the paywall or in Settings.</p>
+
+<h3>How do I contact support?</h3>
+<p>Email <a href="mailto:zacharyvorsteg@gmail.com">zacharyvorsteg@gmail.com</a> or <a href="mailto:zvorsteg@icloud.com">zvorsteg@icloud.com</a> and include your device model and iOS version so we can help faster.</p>
+
+<h2>Support &amp; Questions</h2>
+<div class="box">
+<strong>Zachary Vorsteg</strong><br>
+<strong>App support &amp; privacy:</strong> <a href="mailto:zacharyvorsteg@gmail.com">zacharyvorsteg@gmail.com</a> or <a href="mailto:zvorsteg@icloud.com">zvorsteg@icloud.com</a><br>
+<strong>Web:</strong> <a href="https://zacharyvorsteg.com">https://zacharyvorsteg.com</a> · <a href="https://mcp.zachvorsteg.com">https://mcp.zachvorsteg.com</a>
+</div>
+
+<h2>Additional Resources</h2>
+<ul>
+  <li><a href="/clearspanlidar/privacy/">Privacy Policy</a> — How the app handles information (Data Not Collected).</li>
+  <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a> — Terms of use for the app.</li>
+  <li><a href="https://support.apple.com/billing">Apple Subscription Support</a> — Manage, cancel, or request a refund for an Apple subscription.</li>
+</ul>
+<ul>
+  <li><a href="https://zacharyvorsteg.com">zacharyvorsteg.com</a> — Zachary Vorsteg.</li>
+  <li><a href="https://mcp.zachvorsteg.com">mcp.zachvorsteg.com</a> — Zachary Vorsteg's public read-only MCP server, whose hangar-fit and slip-fit checks use the same clearance rules as SpanLedger.</li>
+  <li><a href="https://dockandrack.com">dockandrack.com</a> — loading dock and warehouse racking resources.</li>
+  <li><a href="https://palmbeachwarehouses.com">palmbeachwarehouses.com</a> — Palm Beach County warehouse resources.</li>
+</ul>
+<footer>SpanLedger: LiDAR Site Measure · Support · <a href="/clearspanlidar/privacy/">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a> · <a href="https://zacharyvorsteg.com">zacharyvorsteg.com</a></footer>
+</div></body></html>
