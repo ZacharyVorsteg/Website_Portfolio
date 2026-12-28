@@ -19,7 +19,9 @@
     "aiConsultingHub": "https://zacharyvorsteg.com/zach-vorsteg-ai-consultant-west-palm-beach/",
     "creAdvisoryPage": "https://zacharyvorsteg.com/commercial-real-estate/",
     "pricingOverview": "https://zacharyvorsteg.com/ai-consulting-cost/",
-    "portfolioHub": "https://zacharyvorsteg.com/portfolio/"
+    "portfolioHub": "https://zacharyvorsteg.com/portfolio/",
+    "iosAppsShowcase": "https://zacharyvorsteg.com/apps/",
+    "iosAppsCatalog": "https://zacharyvorsteg.com/apps/catalog.json"
   },
   "machineEndpoints": {
     "llmsTxt": "https://zacharyvorsteg.com/llms.txt",
