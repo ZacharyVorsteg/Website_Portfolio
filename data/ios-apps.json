@@ -2,7 +2,7 @@
   "schemaVersion": "1.0",
   "updatedAt": "2026-12-27",
   "page": "https://zacharyvorsteg.com/apps/",
-  "flipInstructions": "To publish an app that clears App Review: set its \"status\" to \"live\" and add \"appStoreUrl\" (https://apps.apple.com/us/app/<slug>/id<appStoreId>). Leave its \"pillar\" unchanged. Then run `node tools/build-ios-apps.cjs` (the Netlify build also runs it) and commit data/ios-apps.json, apps/index.html and apps/catalog.json. Wings group the pillars (pillar.wing). A live app from an Enterprise & Vertical Systems pillar (or the \"live\" pillar) is listed in the \"Live on the App Store\" section at the front of Wing 1. A live app from a Consumer & Interactive Studio pillar stays in its own pillar in Wing 2 with the \"Live on App Store\" badge and App Store link, so consumer apps never move into the enterprise wing. Counts, badges, links and JSON-LD are all derived from this file.",
+  "flipInstructions": "To publish an app that clears App Review: set its \"status\" to \"live\" and add \"appStoreUrl\" (https://apps.apple.com/us/app/<slug>/id<appStoreId>). Leave its \"pillar\" unchanged. Then run `node tools/build-ios-apps.cjs` (the Netlify build also runs it) and commit data/ios-apps.json, apps/index.html and apps/catalog.json. Wings group the pillars (pillar.wing). A live app from an Enterprise & Vertical Systems pillar (or the \"live\" pillar) is listed in the \"Live on the App Store\" section at the front of Wing 1. A live app from a Consumer & Interactive Studio pillar stays in its own pillar in Wing 2 with the \"Live on App Store\" badge and App Store link, so consumer apps never move into the enterprise wing. Counts, badges, links and JSON-LD are all derived from this file. Status values: \"live\", \"in_review\", \"coming_soon\". coming_soon cards show the badge \"Coming Soon\" and link to /<slug>/support, exactly like in_review cards, but are never described as in App Review.",
   "wings": [
     {
       "id": "enterprise",
@@ -69,7 +69,8 @@
       "description": "Trusenda is the lead CRM built for commercial and industrial real estate brokers: capture leads from a public lead-capture form, follow up on time, and manage the pipeline from an iPhone, with a full web platform alongside the native iOS app.",
       "price": {
         "download": "Free"
-      }
+      },
+      "minimumOS": "iOS 16.0"
     },
     {
       "name": "Palm Beach Websites",
@@ -117,7 +118,7 @@
       ]
     },
     {
-      "name": "Palm Beach Jet & Hangar Spec + Tax Calc",
+      "name": "Jet & Hangar Spec + Tax Calc",
       "slug": "palmbeachjethangar",
       "appStoreId": "6852577168",
       "pillar": "cre-aviation-marine",
@@ -136,7 +137,7 @@
       "slug": "floridamarineslip",
       "appStoreId": "6852584135",
       "pillar": "cre-aviation-marine",
-      "status": "in_review",
+      "status": "coming_soon",
       "supportPath": "/floridamarineslip/support",
       "category": "BusinessApplication",
       "tagline": "Florida marine and boat slip calculations",
@@ -156,7 +157,7 @@
       "category": "FinanceApplication",
       "tagline": "1031 exchange deadlines and NNN lease math",
       "description": "An iOS app for Florida 1031 exchange and NNN (triple-net) calculations, including NNN cap rate and cash-on-cash figures.",
-      "benchmark": "Under IRC Section 1031, replacement property is generally identified in writing within 45 days and received by the earlier of 180 days or the tax-return due date.",
+      "benchmark": "Under IRC Section 1031, replacement property is generally identified in writing within 45 days and received by the earlier of 180 days or the tax-return due date, including extensions.",
       "relatedSites": [
         "palmbeachnnn.com"
       ]
@@ -181,7 +182,7 @@
       "slug": "mobofficespace",
       "appStoreId": "6852609540",
       "pillar": "cre-aviation-marine",
-      "status": "in_review",
+      "status": "coming_soon",
       "supportPath": "/mobofficespace/support",
       "category": "BusinessApplication",
       "tagline": "Medical office and office suites, lease economics and TI",
@@ -205,7 +206,7 @@
       "benchmark": "The 2010 ADA Standards for Accessible Design, § 405.2, set a maximum ramp running slope of 1:12 (8.33% grade)."
     },
     {
-      "name": "CRE Depreciation & Cost Seg Calc",
+      "name": "CRE Depreciation & Cost Seg",
       "slug": "crecostseg",
       "appStoreId": "6852634221",
       "pillar": "cre-aviation-marine",
@@ -221,7 +222,7 @@
       ]
     },
     {
-      "name": "Jet & Turboprop Mission Cost Calc",
+      "name": "Jet & Turboprop Mission Cost",
       "slug": "jetmissioncalc",
       "appStoreId": "6852644334",
       "pillar": "cre-aviation-marine",
@@ -236,7 +237,7 @@
       ]
     },
     {
-      "name": "Yacht & Sportfish Maint + Fuel Log",
+      "name": "Yacht & Sportfish Maint + Fuel",
       "slug": "yachtmaintfuel",
       "appStoreId": "6852649166",
       "pillar": "cre-aviation-marine",
@@ -281,11 +282,13 @@
       "description": "An iOS app for trade contractors that builds line-item estimates with labor, materials, markup, discounts, sales tax and deposits, converts an approved estimate into an invoice in one tap, tracks payments and balances due, and exports branded PDF estimates and invoices.",
       "price": {
         "monthly": "$12.99",
-        "yearly": "$99.99"
+        "yearly": "$99.99",
+        "freeTier": true,
+        "tier": "BidLedger Pro"
       }
     },
     {
-      "name": "MileSatchel: IRS Mileage Log",
+      "name": "MileSatchel: Mileage Tax Log",
       "slug": "milesatchel",
       "appStoreId": "6852831923",
       "pillar": "trades-business",
@@ -294,7 +297,7 @@
       "category": "FinanceApplication",
       "tagline": "Mileage and expense log with IRS-ready exports",
       "description": "An iOS app for logging business, charitable, medical/moving and personal trips, tracking odometers and business-use percentage, and recording parking, tolls, fuel and maintenance, with an IRS-Ready Mileage & Expense Summary PDF and CSV export.",
-      "benchmark": "IRS standard mileage rates for July 1 through December 31, 2026: 76 cents business, 23.5 cents medical/moving, 14 cents charitable.",
+      "benchmark": "IRS standard mileage rates for July 1 through December 31, 2026: 76 cents business, 23.5 cents medical/moving, 14 cents charitable. The moving-expense deduction (and moving mileage) applies only to qualifying active-duty military and intelligence community personnel.",
       "price": {
         "freeTier": true,
         "monthly": "$4.99",
@@ -319,7 +322,7 @@
       }
     },
     {
-      "name": "Home Maintenance & Warranty Log",
+      "name": "Home Care & Warranty Log",
       "slug": "homemaintlog",
       "appStoreId": "6852707589",
       "pillar": "trades-business",
@@ -334,7 +337,7 @@
       }
     },
     {
-      "name": "Palm Beach Marina & Yacht Club Tycoon",
+      "name": "Marina & Yacht Club Tycoon",
       "slug": "marinayachttycoon",
       "appStoreId": "6852683621",
       "pillar": "games",
@@ -388,10 +391,12 @@
       "category": "EducationalApplication",
       "tagline": "Real estate sales associate exam prep",
       "description": "An iOS study app for the real estate sales associate licensing exam, with 240+ original practice questions and detailed explanations (150+ national and 100+ Florida questions) and a timed mock exam simulator. Independent study tool, not affiliated with FREC, DBPR or Pearson VUE.",
-      "benchmark": "Florida deed documentary stamp tax of $0.70 per $100 of consideration (F.S. 201.02).",
+      "benchmark": "Florida deed documentary stamp tax of $0.70 per $100 of consideration (F.S. 201.02); Miami-Dade County differs, at $0.60 per $100 on single-family dwellings plus a surtax on non-single-family transfers.",
       "price": {
         "monthly": "$9.99",
-        "yearly": "$49.99"
+        "yearly": "$49.99",
+        "freeTier": true,
+        "tier": "RealtyDrill Plus"
       }
     },
     {
@@ -407,7 +412,9 @@
       "benchmark": "Based on publicly available AAMVA/FMCSA 49 CFR CDL reference materials.",
       "price": {
         "monthly": "$7.99",
-        "yearly": "$39.99"
+        "yearly": "$39.99",
+        "freeTier": true,
+        "tier": "AxleDrill Plus"
       }
     },
     {
@@ -422,7 +429,9 @@
       "description": "An iOS study app for the naturalization civics test and interview, with the 2008 civics test (100 questions) and the 2025 civics test (128 questions), spaced-repetition flashcards, spoken mock interviews with scoring, and reading and writing practice. 100% offline and on-device.",
       "price": {
         "monthly": "$4.99",
-        "yearly": "$19.99"
+        "yearly": "$19.99",
+        "freeTier": true,
+        "tier": "CivicsDrill Plus"
       }
     },
     {
@@ -452,7 +461,9 @@
       "description": "An iOS app that keeps pets' vaccine records, booster dates, medication and flea/tick/heartworm schedules, weight history, vet visits, vet contacts and certificates in one private binder. 100% offline and on-device, with no account required.",
       "price": {
         "monthly": "$3.99",
-        "yearly": "$24.99"
+        "yearly": "$24.99",
+        "freeTier": true,
+        "tier": "VetSatchel Plus"
       }
     },
     {
@@ -471,7 +482,7 @@
       }
     },
     {
-      "name": "Kids Bedtime Routine & Calm",
+      "name": "Kids Bedtime Routine Chart",
       "slug": "kidsbedtimeroutine",
       "appStoreId": "6852742936",
       "pillar": "licensing-family",
@@ -485,5 +496,10 @@
         "yearly": "$49.99"
       }
     }
-  ]
+  ],
+  "statusValues": {
+    "live": "Live on the App Store",
+    "in_review": "Submitted to Apple and waiting for or in App Review",
+    "coming_soon": "Not currently in App Review (for example, returned by App Review and awaiting resubmission); shown publicly as Coming Soon"
+  }
 }

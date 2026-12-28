@@ -37,7 +37,7 @@ for (const a of apps) {
   if (seenIds.has(a.appStoreId)) errors.push(`${where}: duplicate appStoreId ${a.appStoreId}`);
   seenIds.add(a.appStoreId);
   if (!pillarIds.has(a.pillar)) errors.push(`${where}: unknown pillar ${a.pillar}`);
-  if (!['live', 'in_review'].includes(a.status)) errors.push(`${where}: status must be "live" or "in_review"`);
+  if (!['live', 'in_review', 'coming_soon'].includes(a.status)) errors.push(`${where}: status must be "live", "in_review" or "coming_soon"`);
   if (a.status === 'live') {
     if (!a.appStoreUrl || !/^https:\/\/apps\.apple\.com\//.test(a.appStoreUrl) || !a.appStoreUrl.includes('id' + a.appStoreId)) {
       errors.push(`${where}: live apps need an appStoreUrl on apps.apple.com containing id${a.appStoreId}`);
@@ -46,8 +46,8 @@ for (const a of apps) {
   if (a.supportPath) {
     const rel = a.supportPath.replace(/^\//, '').replace(/\/$/, '');
     if (!fs.existsSync(path.join(ROOT, rel, 'index.html'))) errors.push(`${where}: support page ${a.supportPath} does not exist in the repo`);
-  } else if (a.status === 'in_review') {
-    errors.push(`${where}: in-review apps need a supportPath`);
+  } else if (a.status !== 'live') {
+    errors.push(`${where}: apps that are not live need a supportPath`);
   }
   for (const site of a.relatedSites || []) {
     if (/provenplaza/i.test(site)) errors.push(`${where}: provenplaza.com must never be linked from /apps`);
@@ -60,9 +60,10 @@ if (errors.length) {
 
 const live = apps.filter((a) => a.status === 'live');
 const inReview = apps.filter((a) => a.status === 'in_review');
-const counts = { total: apps.length, live: live.length, inReview: inReview.length };
+const comingSoon = apps.filter((a) => a.status === 'coming_soon');
+const counts = { total: apps.length, live: live.length, inReview: inReview.length, comingSoon: comingSoon.length };
 const curatedPillars = pillars.filter((p) => p.id !== 'live');
-const STATUS_LABEL = { live: 'Live on App Store', in_review: 'In App Review — Coming Soon' };
+const STATUS_LABEL = { live: 'Live on App Store', in_review: 'In App Review — Coming Soon', coming_soon: 'Coming Soon' };
 
 function monogram(name) {
   const words = name.replace(/[:&+]/g, ' ').split(/\s+/).filter((w) => w && !/^(the|and|of)$/i.test(w));
@@ -115,11 +116,17 @@ function card(a, index) {
             <dl class="ios-meta">
               <div><dt>Platform</dt><dd>iOS</dd></div>
               <div><dt>App Store ID</dt><dd>${esc(a.appStoreId)}</dd></div>
+              ${a.minimumOS ? `<div><dt>Requires</dt><dd>${esc(a.minimumOS)} or later</dd></div>` : ''}
               ${price ? `<div><dt>Pricing</dt><dd>${esc(price)}</dd></div>` : ''}
             </dl>
             ${related}
             <div class="ios-actions">${actions.join('\n              ')}</div>
           </article>`;
+}
+
+function statusTally(list) {
+  const n = (st) => list.filter((a) => a.status === st).length;
+  return [n('live') ? `${n('live')} live` : '', n('in_review') ? `${n('in_review')} in App Review` : '', n('coming_soon') ? `${n('coming_soon')} coming soon` : ''].filter(Boolean).join(' · ');
 }
 
 let counter = 0;
@@ -128,9 +135,7 @@ function renderPillar(p) {
   if (!list.length) return '';
   const cards = list.map((a) => card(a, ++counter)).join('\n');
   const num = p.id === 'live' ? 'Collection' : `Pillar ${String(curatedPillars.indexOf(p) + 1).padStart(2, '0')}`;
-  const liveCount = list.filter((a) => a.status === 'live').length;
-  const reviewCount = list.length - liveCount;
-  const tally = [liveCount ? `${liveCount} live` : '', reviewCount ? `${reviewCount} in App Review` : ''].filter(Boolean).join(' · ');
+  const tally = statusTally(list);
   return `        <section class="ios-pillar" id="${esc(p.id)}" aria-labelledby="${esc(p.id)}-title">
           <div class="ios-pillar-head">
             <p class="ios-eyebrow">${esc(num)} · ${esc(tally)}</p>
@@ -153,12 +158,28 @@ const sectionApps = (p) => {
 const wingPillars = (w) => pillars.filter((p) => p.wing === w.id);
 const wingApps = (w) => apps.filter((a) => appWing(a) === w.id);
 
+// One shared display order: wings in config order, sections in config order, cards in config order.
+const displayOrder = [];
+const displaySection = new Map();
+for (const w of wings) {
+  for (const p of wingPillars(w)) {
+    for (const a of sectionApps(p)) {
+      if (displaySection.has(a.slug)) continue;
+      displayOrder.push(a);
+      displaySection.set(a.slug, p.id);
+    }
+  }
+}
+if (displayOrder.length !== apps.length) {
+  console.error(`Display order covers ${displayOrder.length} of ${apps.length} apps`);
+  process.exit(1);
+}
+
 const sections = wings.map((w, wi) => {
   const inner = wingPillars(w).map(renderPillar).filter(Boolean).join('\n\n');
   if (!inner) return '';
   const wa = wingApps(w);
-  const wl = wa.filter((a) => a.status === 'live').length;
-  const tally = [`${wa.length} apps`, wl ? `${wl} live` : '', wa.length - wl ? `${wa.length - wl} in App Review` : ''].filter(Boolean).join(' · ');
+  const tally = [`${wa.length} apps`, statusTally(wa)].filter(Boolean).join(' · ');
   const infra = w.id === 'enterprise'
     ? `\n        <aside class="ios-infra" aria-label="AI agent infrastructure">\n          <p><strong>AI agent infrastructure:</strong> Zachary Vorsteg's public, read-only MCP server for AI agents and developers: <a href="https://mcp.zachvorsteg.com" target="_blank" rel="noopener">mcp.zachvorsteg.com <span aria-hidden="true">↗</span></a></p>\n        </aside>`
     : '';
@@ -202,17 +223,20 @@ function appNode(a) {
     url: isLive ? a.appStoreUrl : ORIGIN + a.supportPath,
     author: { '@id': ORIGIN + '/#person' },
     publisher: { '@id': ORIGIN + '/#person' },
-    creativeWorkStatus: isLive ? 'Published' : 'In App Review',
+    creativeWorkStatus: isLive ? 'Published' : a.status === 'in_review' ? 'In App Review' : 'Coming Soon',
   };
   if (!isLive) node.mainEntityOfPage = ORIGIN + a.supportPath;
   if (a.supportUrl) node.softwareHelp = { '@type': 'CreativeWork', url: a.supportUrl };
   if (a.supportPath && isLive) node.softwareHelp = { '@type': 'CreativeWork', url: ORIGIN + a.supportPath };
+  if (a.minimumOS) node.softwareRequirements = `Requires ${a.minimumOS} or later`;
   const p = a.price;
   if (p && p.download === 'Free') {
     node.offers = { '@type': 'Offer', price: '0', priceCurrency: 'USD', availability: 'https://schema.org/InStock', url: a.appStoreUrl };
   } else if (p && p.monthly) {
+    // Apps with a free tier (download price 0) per their support page; otherwise the monthly subscription price.
     node.offers = {
       '@type': 'Offer',
+      price: p.freeTier ? '0' : p.monthly.replace('$', ''),
       priceCurrency: 'USD',
       priceSpecification: [
         { '@type': 'UnitPriceSpecification', price: p.monthly.replace('$', ''), priceCurrency: 'USD', billingDuration: 'P1M', unitText: 'month' },
@@ -231,7 +255,7 @@ const graph = {
       '@id': PAGE + '#webpage',
       url: PAGE,
       name: 'iOS Apps by Zachary Vorsteg',
-      description: `A curated showcase of ${counts.total} native iOS apps designed and built by Zachary Vorsteg: ${counts.live} live on the App Store and ${counts.inReview} in App Review, spanning commercial real estate, aviation and marine intelligence, business utilities, games, and family and care apps.`,
+      description: `A curated showcase of ${counts.total} native iOS apps designed and built by Zachary Vorsteg: ${counts.live} live on the App Store, ${counts.inReview} in App Review${counts.comingSoon ? ` and ${counts.comingSoon} coming soon` : ''}, spanning commercial real estate, aviation and marine intelligence, business utilities, games, and family and care apps.`,
       inLanguage: 'en-US',
       isPartOf: { '@type': 'WebSite', '@id': ORIGIN + '/#website', name: 'Zachary Vorsteg', url: ORIGIN + '/' },
       about: { '@id': ORIGIN + '/#person' },
@@ -254,14 +278,14 @@ const graph = {
       name: 'iOS apps by Zachary Vorsteg',
       numberOfItems: counts.total,
       itemListOrder: 'https://schema.org/ItemListOrderAscending',
-      itemListElement: apps.map((a, i) => ({ '@type': 'ListItem', position: i + 1, item: appNode(a) })),
+      itemListElement: displayOrder.map((a, i) => ({ '@type': 'ListItem', position: i + 1, item: appNode(a) })),
     },
   ],
 };
 const jsonLd = JSON.stringify(graph, null, 2).replace(/</g, '\\u003c');
 
 const title = `iOS Apps by Zachary Vorsteg | ${counts.total} Native Apps, Enterprise to Consumer`;
-const metaDesc = `${counts.total} native iOS apps by Zachary Vorsteg: ${counts.live} live on the App Store and ${counts.inReview} in App Review, from commercial real estate, aviation and marine calculators to business tools, games and family apps.`;
+const metaDesc = `${counts.total} native iOS apps by Zachary Vorsteg: ${counts.live} live on the App Store, ${counts.inReview} in App Review${counts.comingSoon ? ` and ${counts.comingSoon} coming soon` : ''}, from commercial real estate, aviation and marine calculators to business tools, games and family apps.`;
 
 const css = fs.readFileSync(path.join(__dirname, 'ios-apps.css'), 'utf8');
 const chromeTop = fs.readFileSync(path.join(__dirname, 'ios-apps-chrome-top.html'), 'utf8');
@@ -324,7 +348,8 @@ ${chromeTop}<main id="main" tabindex="-1">
           <dl class="ios-stats" aria-label="Collection summary">
             <div class="ios-stat"><dt>iOS apps</dt><dd>${counts.total}</dd></div>
             <div class="ios-stat is-live"><dt>Live on App Store</dt><dd>${counts.live}</dd></div>
-            <div class="ios-stat"><dt>In App Review</dt><dd>${counts.inReview}</dd></div>
+            <div class="ios-stat"><dt>In App Review</dt><dd>${counts.inReview}</dd></div>${counts.comingSoon ? `
+            <div class="ios-stat"><dt>Coming Soon</dt><dd>${counts.comingSoon}</dd></div>` : ''}
           </dl>
         </div>
       </section>
@@ -351,7 +376,7 @@ ${sections}
           <a href="https://mcp.zachvorsteg.com" target="_blank" rel="noopener">mcp.zachvorsteg.com <span aria-hidden="true">↗</span></a>
         </div>
       </section>
-      <p class="ios-note">Apps marked “In App Review — Coming Soon” have been submitted to Apple and are not yet available for download; their support pages are linked above. Calculator results are planning estimates, not financial, tax, legal, aviation, marine or engineering advice. Study apps are independent educational tools. BidPro legal pages: <a href="/bidpro/privacy">privacy</a> · <a href="/bidpro/terms">terms</a>.</p>
+      <p class="ios-note">Apps marked “In App Review — Coming Soon” are in App Review with Apple and not yet available for download. Apps marked “Coming Soon” are not yet available for download and are not currently in App Review. Support pages for both are linked above. Calculator results are planning estimates, not financial, tax, legal, aviation, marine or engineering advice. Health and pet apps are manual record-keeping tools, not medical or veterinary advice, diagnosis or treatment. Mileage and study apps are independent tools, not affiliated with or endorsed by the IRS, USCIS, FMCSA or any other government agency. BidPro legal pages: <a href="/bidpro/privacy">privacy</a> · <a href="/bidpro/terms">terms</a>.</p>
       </div>
 ${chromeBottom}`;
 
@@ -361,13 +386,16 @@ const catalog = {
   page: PAGE,
   counts,
   wings: wings.map((w) => ({ id: w.id, title: w.title, apps: wingApps(w).length, live: wingApps(w).filter((a) => a.status === 'live').length, pillars: wingPillars(w).filter((p) => p.id !== 'live').map((p) => p.id) })),
-  pillars: pillars.map((p) => ({ id: p.id, title: p.title, wing: p.wing, apps: sectionApps(p).length })),
-  apps: apps.map((a) => ({
+  sections: pillars.map((p) => ({ id: p.id, title: p.title, wing: p.wing, apps: sectionApps(p).length, members: sectionApps(p).map((a) => a.slug) })),
+  pillars: pillars.filter((p) => p.id !== 'live').map((p) => ({ id: p.id, title: p.title, wing: p.wing, apps: apps.filter((a) => a.pillar === p.id).length, members: apps.filter((a) => a.pillar === p.id).map((a) => a.slug) })),
+  apps: displayOrder.map((a, i) => ({
+    position: i + 1,
     name: a.name,
     slug: a.slug,
     appStoreId: a.appStoreId,
     pillar: a.pillar,
     wing: appWing(a),
+    displaySection: displaySection.get(a.slug),
     status: a.status,
     statusLabel: STATUS_LABEL[a.status],
     operatingSystem: 'iOS',
@@ -375,6 +403,7 @@ const catalog = {
     description: a.description,
     ...(a.status === 'live' ? { appStoreUrl: a.appStoreUrl } : {}),
     ...(a.supportPath ? { supportUrl: ORIGIN + a.supportPath } : a.supportUrl ? { supportUrl: a.supportUrl } : {}),
+    ...(a.minimumOS ? { minimumOS: a.minimumOS } : {}),
     ...(a.price ? { pricing: priceText(a) } : {}),
     ...(a.relatedSites ? { relatedSites: a.relatedSites.map((s) => 'https://' + s + '/') } : {}),
   })),
@@ -394,4 +423,4 @@ function sync(file, content) {
 }
 const wroteHtml = sync(OUT_HTML, html);
 const wroteCatalog = sync(OUT_CATALOG, catalogText);
-if (!process.exitCode) console.log(`iOS apps showcase: ${counts.total} apps (${counts.live} live, ${counts.inReview} in review). ${CHECK ? 'Up to date.' : `Updated: ${[wroteHtml && 'apps/index.html', wroteCatalog && 'apps/catalog.json'].filter(Boolean).join(', ') || 'nothing (already current)'}`}`);
+if (!process.exitCode) console.log(`iOS apps showcase: ${counts.total} apps (${counts.live} live, ${counts.inReview} in review, ${counts.comingSoon} coming soon). ${CHECK ? 'Up to date.' : `Updated: ${[wroteHtml && 'apps/index.html', wroteCatalog && 'apps/catalog.json'].filter(Boolean).join(', ') || 'nothing (already current)'}`}`);

@@ -5,7 +5,8 @@
   "counts": {
     "total": 28,
     "live": 3,
-    "inReview": 25
+    "inReview": 23,
+    "comingSoon": 2
   },
   "wings": [
     {
@@ -29,45 +30,144 @@
       ]
     }
   ],
-  "pillars": [
+  "sections": [
     {
       "id": "live",
       "title": "Live on the App Store",
       "wing": "enterprise",
-      "apps": 3
+      "apps": 3,
+      "members": [
+        "trusenda",
+        "palmbeachwebsites",
+        "adshandled"
+      ]
     },
     {
       "id": "cre-aviation-marine",
       "title": "Palm Beach Commercial Real Estate, Aviation & Marine Intelligence",
       "wing": "enterprise",
-      "apps": 10
+      "apps": 10,
+      "members": [
+        "palmbeachcreunderwrite",
+        "palmbeachjethangar",
+        "floridamarineslip",
+        "fl1031nnn",
+        "warehouserackspec",
+        "mobofficespace",
+        "flsitepourcalc",
+        "crecostseg",
+        "jetmissioncalc",
+        "yachtmaintfuel"
+      ]
     },
     {
       "id": "trades-business",
       "title": "Trades, Business & Professional Utilities",
       "wing": "enterprise",
-      "apps": 5
+      "apps": 5,
+      "members": [
+        "detailpro",
+        "bidledger",
+        "milesatchel",
+        "privatebilltracker",
+        "homemaintlog"
+      ]
     },
     {
       "id": "games",
       "title": "Interactive Games & Simulations",
       "wing": "consumer",
-      "apps": 3
+      "apps": 3,
+      "members": [
+        "marinayachttycoon",
+        "privatejettycoon",
+        "seniormahjong"
+      ]
     },
     {
       "id": "licensing-family",
       "title": "Licensing, Family, Senior & Pet Care",
       "wing": "consumer",
-      "apps": 7
+      "apps": 7,
+      "members": [
+        "realtydrill",
+        "axledrill",
+        "civicsdrill",
+        "seniormedsvitals",
+        "vetbinder",
+        "toddlerworld",
+        "kidsbedtimeroutine"
+      ]
+    }
+  ],
+  "pillars": [
+    {
+      "id": "cre-aviation-marine",
+      "title": "Palm Beach Commercial Real Estate, Aviation & Marine Intelligence",
+      "wing": "enterprise",
+      "apps": 10,
+      "members": [
+        "palmbeachcreunderwrite",
+        "palmbeachjethangar",
+        "floridamarineslip",
+        "fl1031nnn",
+        "warehouserackspec",
+        "mobofficespace",
+        "flsitepourcalc",
+        "crecostseg",
+        "jetmissioncalc",
+        "yachtmaintfuel"
+      ]
+    },
+    {
+      "id": "trades-business",
+      "title": "Trades, Business & Professional Utilities",
+      "wing": "enterprise",
+      "apps": 5,
+      "members": [
+        "detailpro",
+        "bidledger",
+        "milesatchel",
+        "privatebilltracker",
+        "homemaintlog"
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Interactive Games & Simulations",
+      "wing": "consumer",
+      "apps": 3,
+      "members": [
+        "marinayachttycoon",
+        "privatejettycoon",
+        "seniormahjong"
+      ]
+    },
+    {
+      "id": "licensing-family",
+      "title": "Licensing, Family, Senior & Pet Care",
+      "wing": "consumer",
+      "apps": 7,
+      "members": [
+        "realtydrill",
+        "axledrill",
+        "civicsdrill",
+        "seniormedsvitals",
+        "vetbinder",
+        "toddlerworld",
+        "kidsbedtimeroutine"
+      ]
     }
   ],
   "apps": [
     {
+      "position": 1,
       "name": "Trusenda",
       "slug": "trusenda",
       "appStoreId": "6754225499",
       "pillar": "live",
       "wing": "enterprise",
+      "displaySection": "live",
       "status": "live",
       "statusLabel": "Live on App Store",
       "operatingSystem": "iOS",
@@ -75,14 +175,17 @@
       "description": "Trusenda is the lead CRM built for commercial and industrial real estate brokers: capture leads from a public lead-capture form, follow up on time, and manage the pipeline from an iPhone, with a full web platform alongside the native iOS app.",
       "appStoreUrl": "https://apps.apple.com/us/app/trusenda/id6754225499",
       "supportUrl": "https://trusenda.com",
+      "minimumOS": "iOS 16.0",
       "pricing": "Download: Free"
     },
     {
+      "position": 2,
       "name": "Palm Beach Websites",
       "slug": "palmbeachwebsites",
       "appStoreId": "6811746347",
       "pillar": "live",
       "wing": "enterprise",
+      "displaySection": "live",
       "status": "live",
       "statusLabel": "Live on App Store",
       "operatingSystem": "iOS",
@@ -93,11 +196,13 @@
       "pricing": "Download: Free"
     },
     {
+      "position": 3,
       "name": "Ads Handled",
       "slug": "adshandled",
       "appStoreId": "6797348579",
       "pillar": "live",
       "wing": "enterprise",
+      "displaySection": "live",
       "status": "live",
       "statusLabel": "Live on App Store",
       "operatingSystem": "iOS",
@@ -107,11 +212,13 @@
       "pricing": "Download: Free"
     },
     {
+      "position": 4,
       "name": "Palm Beach CRE Underwrite",
       "slug": "palmbeachcreunderwrite",
       "appStoreId": "6852568445",
       "pillar": "cre-aviation-marine",
       "wing": "enterprise",
+      "displaySection": "cre-aviation-marine",
       "status": "in_review",
       "statusLabel": "In App Review — Coming Soon",
       "operatingSystem": "iOS",
@@ -124,11 +231,13 @@
       ]
     },
     {
-      "name": "Palm Beach Jet & Hangar Spec + Tax Calc",
+      "position": 5,
+      "name": "Jet & Hangar Spec + Tax Calc",
       "slug": "palmbeachjethangar",
       "appStoreId": "6852577168",
       "pillar": "cre-aviation-marine",
       "wing": "enterprise",
+      "displaySection": "cre-aviation-marine",
       "status": "in_review",
       "statusLabel": "In App Review — Coming Soon",
       "operatingSystem": "iOS",
@@ -141,13 +250,15 @@
       ]
     },
     {
+      "position": 6,
       "name": "Florida Marine & Slip Calc",
       "slug": "floridamarineslip",
       "appStoreId": "6852584135",
       "pillar": "cre-aviation-marine",
       "wing": "enterprise",
-      "status": "in_review",
-      "statusLabel": "In App Review — Coming Soon",
+      "displaySection": "cre-aviation-marine",
+      "status": "coming_soon",
+      "statusLabel": "Coming Soon",
       "operatingSystem": "iOS",
       "applicationCategory": "BusinessApplication",
       "description": "An iOS app for Florida marine and boat slip calculations, with data stored locally on the device.",
@@ -158,11 +269,13 @@
       ]
     },
     {
+      "position": 7,
       "name": "FL 1031 & NNN Exchange Calc",
       "slug": "fl1031nnn",
       "appStoreId": "6852596068",
       "pillar": "cre-aviation-marine",
       "wing": "enterprise",
+      "displaySection": "cre-aviation-marine",
       "status": "in_review",
       "statusLabel": "In App Review — Coming Soon",
       "operatingSystem": "iOS",
@@ -174,11 +287,13 @@
       ]
     },
     {
+      "position": 8,
       "name": "Warehouse & Rack Spec Calc",
       "slug": "warehouserackspec",
       "appStoreId": "6852599798",
       "pillar": "cre-aviation-marine",
       "wing": "enterprise",
+      "displaySection": "cre-aviation-marine",
       "status": "in_review",
       "statusLabel": "In App Review — Coming Soon",
       "operatingSystem": "iOS",
@@ -191,13 +306,15 @@
       ]
     },
     {
+      "position": 9,
       "name": "MOB & Office Space + TI Calc",
       "slug": "mobofficespace",
       "appStoreId": "6852609540",
       "pillar": "cre-aviation-marine",
       "wing": "enterprise",
-      "status": "in_review",
-      "statusLabel": "In App Review — Coming Soon",
+      "displaySection": "cre-aviation-marine",
+      "status": "coming_soon",
+      "statusLabel": "Coming Soon",
       "operatingSystem": "iOS",
       "applicationCategory": "BusinessApplication",
       "description": "An iOS app for planning medical office (MOB) and office suites, comparing rentable and usable square footage, and estimating lease economics and tenant improvement (TI) costs.",
@@ -208,11 +325,13 @@
       ]
     },
     {
+      "position": 10,
       "name": "FL Site & Pour Calc",
       "slug": "flsitepourcalc",
       "appStoreId": "6852614629",
       "pillar": "cre-aviation-marine",
       "wing": "enterprise",
+      "displaySection": "cre-aviation-marine",
       "status": "in_review",
       "statusLabel": "In App Review — Coming Soon",
       "operatingSystem": "iOS",
@@ -221,11 +340,13 @@
       "supportUrl": "https://zacharyvorsteg.com/flsitepourcalc/support"
     },
     {
-      "name": "CRE Depreciation & Cost Seg Calc",
+      "position": 11,
+      "name": "CRE Depreciation & Cost Seg",
       "slug": "crecostseg",
       "appStoreId": "6852634221",
       "pillar": "cre-aviation-marine",
       "wing": "enterprise",
+      "displaySection": "cre-aviation-marine",
       "status": "in_review",
       "statusLabel": "In App Review — Coming Soon",
       "operatingSystem": "iOS",
@@ -238,11 +359,13 @@
       ]
     },
     {
-      "name": "Jet & Turboprop Mission Cost Calc",
+      "position": 12,
+      "name": "Jet & Turboprop Mission Cost",
       "slug": "jetmissioncalc",
       "appStoreId": "6852644334",
       "pillar": "cre-aviation-marine",
       "wing": "enterprise",
+      "displaySection": "cre-aviation-marine",
       "status": "in_review",
       "statusLabel": "In App Review — Coming Soon",
       "operatingSystem": "iOS",
@@ -254,11 +377,13 @@
       ]
     },
     {
-      "name": "Yacht & Sportfish Maint + Fuel Log",
+      "position": 13,
+      "name": "Yacht & Sportfish Maint + Fuel",
       "slug": "yachtmaintfuel",
       "appStoreId": "6852649166",
       "pillar": "cre-aviation-marine",
       "wing": "enterprise",
+      "displaySection": "cre-aviation-marine",
       "status": "in_review",
       "statusLabel": "In App Review — Coming Soon",
       "operatingSystem": "iOS",
@@ -271,11 +396,13 @@
       ]
     },
     {
+      "position": 14,
       "name": "DetailPro CRM",
       "slug": "detailpro",
       "appStoreId": "6849896281",
       "pillar": "trades-business",
       "wing": "enterprise",
+      "displaySection": "trades-business",
       "status": "in_review",
       "statusLabel": "In App Review — Coming Soon",
       "operatingSystem": "iOS",
@@ -285,25 +412,29 @@
       "pricing": "Free tier · Pro $14.99/mo or $119.99/yr"
     },
     {
+      "position": 15,
       "name": "BidLedger: Estimate & Invoice",
       "slug": "bidledger",
       "appStoreId": "6852774456",
       "pillar": "trades-business",
       "wing": "enterprise",
+      "displaySection": "trades-business",
       "status": "in_review",
       "statusLabel": "In App Review — Coming Soon",
       "operatingSystem": "iOS",
       "applicationCategory": "BusinessApplication",
       "description": "An iOS app for trade contractors that builds line-item estimates with labor, materials, markup, discounts, sales tax and deposits, converts an approved estimate into an invoice in one tap, tracks payments and balances due, and exports branded PDF estimates and invoices.",
       "supportUrl": "https://zacharyvorsteg.com/bidledger/support",
-      "pricing": "Subscription $12.99/mo or $99.99/yr"
+      "pricing": "Free tier · BidLedger Pro $12.99/mo or $99.99/yr"
     },
     {
-      "name": "MileSatchel: IRS Mileage Log",
+      "position": 16,
+      "name": "MileSatchel: Mileage Tax Log",
       "slug": "milesatchel",
       "appStoreId": "6852831923",
       "pillar": "trades-business",
       "wing": "enterprise",
+      "displaySection": "trades-business",
       "status": "in_review",
       "statusLabel": "In App Review — Coming Soon",
       "operatingSystem": "iOS",
@@ -313,11 +444,13 @@
       "pricing": "Free tier · MileSatchel Plus $4.99/mo or $29.99/yr"
     },
     {
+      "position": 17,
       "name": "Private Bill & Sub Tracker",
       "slug": "privatebilltracker",
       "appStoreId": "6852761913",
       "pillar": "trades-business",
       "wing": "enterprise",
+      "displaySection": "trades-business",
       "status": "in_review",
       "statusLabel": "In App Review — Coming Soon",
       "operatingSystem": "iOS",
@@ -327,11 +460,13 @@
       "pricing": "Subscription $3.99/mo or $24.99/yr"
     },
     {
-      "name": "Home Maintenance & Warranty Log",
+      "position": 18,
+      "name": "Home Care & Warranty Log",
       "slug": "homemaintlog",
       "appStoreId": "6852707589",
       "pillar": "trades-business",
       "wing": "enterprise",
+      "displaySection": "trades-business",
       "status": "in_review",
       "statusLabel": "In App Review — Coming Soon",
       "operatingSystem": "iOS",
@@ -341,11 +476,13 @@
       "pricing": "Subscription $4.99/mo or $34.99/yr"
     },
     {
-      "name": "Palm Beach Marina & Yacht Club Tycoon",
+      "position": 19,
+      "name": "Marina & Yacht Club Tycoon",
       "slug": "marinayachttycoon",
       "appStoreId": "6852683621",
       "pillar": "games",
       "wing": "consumer",
+      "displaySection": "games",
       "status": "in_review",
       "statusLabel": "In App Review — Coming Soon",
       "operatingSystem": "iOS",
@@ -355,11 +492,13 @@
       "pricing": "Subscription $9.99/mo or $69.99/yr"
     },
     {
+      "position": 20,
       "name": "Private Jet & FBO Tycoon",
       "slug": "privatejettycoon",
       "appStoreId": "6852720402",
       "pillar": "games",
       "wing": "consumer",
+      "displaySection": "games",
       "status": "in_review",
       "statusLabel": "In App Review — Coming Soon",
       "operatingSystem": "iOS",
@@ -369,11 +508,13 @@
       "pricing": "Subscription $9.99/mo or $69.99/yr"
     },
     {
+      "position": 21,
       "name": "Large-Print Senior Mahjong",
       "slug": "seniormahjong",
       "appStoreId": "6852740635",
       "pillar": "games",
       "wing": "consumer",
+      "displaySection": "games",
       "status": "in_review",
       "statusLabel": "In App Review — Coming Soon",
       "operatingSystem": "iOS",
@@ -383,53 +524,61 @@
       "pricing": "Subscription $2.99/mo or $19.99/yr"
     },
     {
+      "position": 22,
       "name": "RealtyDrill: Real Estate Exam",
       "slug": "realtydrill",
       "appStoreId": "6852827970",
       "pillar": "licensing-family",
       "wing": "consumer",
+      "displaySection": "licensing-family",
       "status": "in_review",
       "statusLabel": "In App Review — Coming Soon",
       "operatingSystem": "iOS",
       "applicationCategory": "EducationalApplication",
       "description": "An iOS study app for the real estate sales associate licensing exam, with 240+ original practice questions and detailed explanations (150+ national and 100+ Florida questions) and a timed mock exam simulator. Independent study tool, not affiliated with FREC, DBPR or Pearson VUE.",
       "supportUrl": "https://zacharyvorsteg.com/realtydrill/support",
-      "pricing": "Subscription $9.99/mo or $49.99/yr"
+      "pricing": "Free tier · RealtyDrill Plus $9.99/mo or $49.99/yr"
     },
     {
+      "position": 23,
       "name": "AxleDrill: CDL Permit Prep",
       "slug": "axledrill",
       "appStoreId": "6852832157",
       "pillar": "licensing-family",
       "wing": "consumer",
+      "displaySection": "licensing-family",
       "status": "in_review",
       "statusLabel": "In App Review — Coming Soon",
       "operatingSystem": "iOS",
       "applicationCategory": "EducationalApplication",
       "description": "An iOS study app for the CDL knowledge tests for a commercial learner's permit and CDL endorsements, covering all 8 knowledge test categories with 240+ original practice questions, a pre-trip inspection walk-around trainer, an air-brake reference and a stopping distance calculator.",
       "supportUrl": "https://zacharyvorsteg.com/axledrill/support",
-      "pricing": "Subscription $7.99/mo or $39.99/yr"
+      "pricing": "Free tier · AxleDrill Plus $7.99/mo or $39.99/yr"
     },
     {
+      "position": 24,
       "name": "CivicsDrill: Citizenship Test",
       "slug": "civicsdrill",
       "appStoreId": "6852775105",
       "pillar": "licensing-family",
       "wing": "consumer",
+      "displaySection": "licensing-family",
       "status": "in_review",
       "statusLabel": "In App Review — Coming Soon",
       "operatingSystem": "iOS",
       "applicationCategory": "EducationalApplication",
       "description": "An iOS study app for the naturalization civics test and interview, with the 2008 civics test (100 questions) and the 2025 civics test (128 questions), spaced-repetition flashcards, spoken mock interviews with scoring, and reading and writing practice. 100% offline and on-device.",
       "supportUrl": "https://zacharyvorsteg.com/civicsdrill/support",
-      "pricing": "Subscription $4.99/mo or $19.99/yr"
+      "pricing": "Free tier · CivicsDrill Plus $4.99/mo or $19.99/yr"
     },
     {
+      "position": 25,
       "name": "Senior Meds & Vitals Binder",
       "slug": "seniormedsvitals",
       "appStoreId": "6852683529",
       "pillar": "licensing-family",
       "wing": "consumer",
+      "displaySection": "licensing-family",
       "status": "in_review",
       "statusLabel": "In App Review — Coming Soon",
       "operatingSystem": "iOS",
@@ -439,25 +588,29 @@
       "pricing": "Subscription $4.99/mo or $34.99/yr"
     },
     {
+      "position": 26,
       "name": "VetSatchel: Pet Vaccine & Meds",
       "slug": "vetbinder",
       "appStoreId": "6852775609",
       "pillar": "licensing-family",
       "wing": "consumer",
+      "displaySection": "licensing-family",
       "status": "in_review",
       "statusLabel": "In App Review — Coming Soon",
       "operatingSystem": "iOS",
       "applicationCategory": "LifestyleApplication",
       "description": "An iOS app that keeps pets' vaccine records, booster dates, medication and flea/tick/heartworm schedules, weight history, vet visits, vet contacts and certificates in one private binder. 100% offline and on-device, with no account required.",
       "supportUrl": "https://zacharyvorsteg.com/vetbinder/support",
-      "pricing": "Subscription $3.99/mo or $24.99/yr"
+      "pricing": "Free tier · VetSatchel Plus $3.99/mo or $24.99/yr"
     },
     {
+      "position": 27,
       "name": "Toddler Vehicle & Animal World",
       "slug": "toddlerworld",
       "appStoreId": "6852707148",
       "pillar": "licensing-family",
       "wing": "consumer",
+      "displaySection": "licensing-family",
       "status": "in_review",
       "statusLabel": "In App Review — Coming Soon",
       "operatingSystem": "iOS",
@@ -467,11 +620,13 @@
       "pricing": "Subscription $6.99/mo or $49.99/yr"
     },
     {
-      "name": "Kids Bedtime Routine & Calm",
+      "position": 28,
+      "name": "Kids Bedtime Routine Chart",
       "slug": "kidsbedtimeroutine",
       "appStoreId": "6852742936",
       "pillar": "licensing-family",
       "wing": "consumer",
+      "displaySection": "licensing-family",
       "status": "in_review",
       "statusLabel": "In App Review — Coming Soon",
       "operatingSystem": "iOS",
