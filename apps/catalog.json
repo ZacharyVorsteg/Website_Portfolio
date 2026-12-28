@@ -1,0 +1,429 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-12-27",
+  "page": "https://zacharyvorsteg.com/apps/",
+  "counts": {
+    "total": 28,
+    "live": 3,
+    "inReview": 25
+  },
+  "pillars": [
+    {
+      "id": "live",
+      "title": "Live on the App Store",
+      "apps": 3
+    },
+    {
+      "id": "cre-aviation-marine",
+      "title": "Palm Beach Commercial Real Estate, Aviation & Marine Intelligence",
+      "apps": 10
+    },
+    {
+      "id": "trades-business",
+      "title": "Trades, Business & Professional Utilities",
+      "apps": 5
+    },
+    {
+      "id": "games",
+      "title": "Interactive Games & Simulations",
+      "apps": 3
+    },
+    {
+      "id": "licensing-family",
+      "title": "Licensing, Family, Senior & Pet Care",
+      "apps": 7
+    }
+  ],
+  "apps": [
+    {
+      "name": "Trusenda",
+      "slug": "trusenda",
+      "appStoreId": "6754225499",
+      "pillar": "live",
+      "status": "live",
+      "statusLabel": "Live on App Store",
+      "operatingSystem": "iOS",
+      "applicationCategory": "BusinessApplication",
+      "description": "Trusenda is the lead CRM built for commercial and industrial real estate brokers: capture leads from a public lead-capture form, follow up on time, and manage the pipeline from an iPhone, with a full web platform alongside the native iOS app.",
+      "appStoreUrl": "https://apps.apple.com/us/app/trusenda/id6754225499",
+      "supportUrl": "https://trusenda.com",
+      "pricing": "Download: Free"
+    },
+    {
+      "name": "Palm Beach Websites",
+      "slug": "palmbeachwebsites",
+      "appStoreId": "6811746347",
+      "pillar": "live",
+      "status": "live",
+      "statusLabel": "Live on App Store",
+      "operatingSystem": "iOS",
+      "applicationCategory": "BusinessApplication",
+      "description": "Palm Beach Websites helps existing client teams respond to website inquiries on the go. With an invitation, a team can view inquiries in a private business workspace, search and filter leads by status, assign teammates, schedule follow-ups, and add notes.",
+      "appStoreUrl": "https://apps.apple.com/us/app/palm-beach-websites/id6811746347",
+      "supportUrl": "https://palmbeachwebsites.com/",
+      "pricing": "Download: Free"
+    },
+    {
+      "name": "Ads Handled",
+      "slug": "adshandled",
+      "appStoreId": "6797348579",
+      "pillar": "live",
+      "status": "live",
+      "statusLabel": "Live on App Store",
+      "operatingSystem": "iOS",
+      "applicationCategory": "BusinessApplication",
+      "description": "The Ads Handled app is where advertising results land: every lead from a campaign appears the moment someone reaches out, with a tap to call back, lead tracking from new to won, and a push notification when a new lead arrives.",
+      "appStoreUrl": "https://apps.apple.com/us/app/ads-handled/id6797348579",
+      "pricing": "Download: Free"
+    },
+    {
+      "name": "Palm Beach CRE Underwrite",
+      "slug": "palmbeachcreunderwrite",
+      "appStoreId": "6852568445",
+      "pillar": "cre-aviation-marine",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "BusinessApplication",
+      "description": "An iOS app for Palm Beach County commercial real estate underwriting and pro forma calculations. Data is stored locally on the device; the app works offline and does not require an account.",
+      "supportUrl": "https://zacharyvorsteg.com/palmbeachcreunderwrite/support",
+      "relatedSites": [
+        "https://palmbeachwarehouses.com/",
+        "https://palmbeachoffices.com/"
+      ]
+    },
+    {
+      "name": "Palm Beach Jet & Hangar Spec + Tax Calc",
+      "slug": "palmbeachjethangar",
+      "appStoreId": "6852577168",
+      "pillar": "cre-aviation-marine",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "BusinessApplication",
+      "description": "An iOS app for jet and hangar specifications and tax calculations, with data stored locally on the device.",
+      "supportUrl": "https://zacharyvorsteg.com/palmbeachjethangar/support",
+      "relatedSites": [
+        "https://palmbeachjetsales.com/",
+        "https://palmbeachhangars.com/"
+      ]
+    },
+    {
+      "name": "Florida Marine & Slip Calc",
+      "slug": "floridamarineslip",
+      "appStoreId": "6852584135",
+      "pillar": "cre-aviation-marine",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "BusinessApplication",
+      "description": "An iOS app for Florida marine and boat slip calculations, with data stored locally on the device.",
+      "supportUrl": "https://zacharyvorsteg.com/floridamarineslip/support",
+      "relatedSites": [
+        "https://palmbeachboatslips.com/",
+        "https://palmbeachsuperyachts.com/"
+      ]
+    },
+    {
+      "name": "FL 1031 & NNN Exchange Calc",
+      "slug": "fl1031nnn",
+      "appStoreId": "6852596068",
+      "pillar": "cre-aviation-marine",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "FinanceApplication",
+      "description": "An iOS app for Florida 1031 exchange and NNN (triple-net) calculations, including NNN cap rate and cash-on-cash figures.",
+      "supportUrl": "https://zacharyvorsteg.com/fl1031nnn/support",
+      "relatedSites": [
+        "https://palmbeachnnn.com/"
+      ]
+    },
+    {
+      "name": "Warehouse & Rack Spec Calc",
+      "slug": "warehouserackspec",
+      "appStoreId": "6852599798",
+      "pillar": "cre-aviation-marine",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "BusinessApplication",
+      "description": "An iOS app for planning warehouse pallet racking layouts and checking dock-board and yard-ramp slope and grade.",
+      "supportUrl": "https://zacharyvorsteg.com/warehouserackspec/support",
+      "relatedSites": [
+        "https://dockandrack.com/",
+        "https://palmbeachwarehouses.com/"
+      ]
+    },
+    {
+      "name": "MOB & Office Space + TI Calc",
+      "slug": "mobofficespace",
+      "appStoreId": "6852609540",
+      "pillar": "cre-aviation-marine",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "BusinessApplication",
+      "description": "An iOS app for planning medical office (MOB) and office suites, comparing rentable and usable square footage, and estimating lease economics and tenant improvement (TI) costs.",
+      "supportUrl": "https://zacharyvorsteg.com/mobofficespace/support",
+      "relatedSites": [
+        "https://palmbeachmedicaloffice.com/",
+        "https://palmbeachoffices.com/"
+      ]
+    },
+    {
+      "name": "FL Site & Pour Calc",
+      "slug": "flsitepourcalc",
+      "appStoreId": "6852614629",
+      "pillar": "cre-aviation-marine",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "UtilitiesApplication",
+      "description": "An iOS app for planning-level concrete cubic-yardage and truck-load estimates, rebar grid and wire mesh quantity estimates, and ramp slope checks for site work.",
+      "supportUrl": "https://zacharyvorsteg.com/flsitepourcalc/support"
+    },
+    {
+      "name": "CRE Depreciation & Cost Seg Calc",
+      "slug": "crecostseg",
+      "appStoreId": "6852634221",
+      "pillar": "cre-aviation-marine",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "FinanceApplication",
+      "description": "An iOS app for preliminary planning estimates of commercial real estate depreciation, cost segregation reclassification, and bonus depreciation.",
+      "supportUrl": "https://zacharyvorsteg.com/crecostseg/support",
+      "relatedSites": [
+        "https://palmbeachnnn.com/",
+        "https://palmbeachwarehouses.com/"
+      ]
+    },
+    {
+      "name": "Jet & Turboprop Mission Cost Calc",
+      "slug": "jetmissioncalc",
+      "appStoreId": "6852644334",
+      "pillar": "cre-aviation-marine",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "BusinessApplication",
+      "description": "An iOS app for illustrative, on-device planning estimates of jet and turboprop mission operating costs, including direct operating cost per flight hour and per nautical mile, and charter vs. fractional vs. whole ownership break-even comparisons.",
+      "supportUrl": "https://zacharyvorsteg.com/jetmissioncalc/support",
+      "relatedSites": [
+        "https://palmbeachjetsales.com/"
+      ]
+    },
+    {
+      "name": "Yacht & Sportfish Maint + Fuel Log",
+      "slug": "yachtmaintfuel",
+      "appStoreId": "6852649166",
+      "pillar": "cre-aviation-marine",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "LifestyleApplication",
+      "description": "An iOS app for keeping a personal maintenance and fuel log and for illustrative, on-device planning estimates of yacht and sportfish fuel burn, range, and annual ownership costs.",
+      "supportUrl": "https://zacharyvorsteg.com/yachtmaintfuel/support",
+      "relatedSites": [
+        "https://palmbeachsuperyachts.com/",
+        "https://palmbeachboatslips.com/"
+      ]
+    },
+    {
+      "name": "DetailPro CRM",
+      "slug": "detailpro",
+      "appStoreId": "6849896281",
+      "pillar": "trades-business",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "BusinessApplication",
+      "description": "A mobile app for professional auto detailers to track customers, schedule appointments, create quotes, manage service packages, and attach before/after photos to document work.",
+      "supportUrl": "https://zacharyvorsteg.com/detailpro/support",
+      "pricing": "Free tier · Pro $14.99/mo or $119.99/yr"
+    },
+    {
+      "name": "BidLedger: Estimate & Invoice",
+      "slug": "bidledger",
+      "appStoreId": "6852774456",
+      "pillar": "trades-business",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "BusinessApplication",
+      "description": "An iOS app for trade contractors that builds line-item estimates with labor, materials, markup, discounts, sales tax and deposits, converts an approved estimate into an invoice in one tap, tracks payments and balances due, and exports branded PDF estimates and invoices.",
+      "supportUrl": "https://zacharyvorsteg.com/bidledger/support",
+      "pricing": "Subscription $12.99/mo or $99.99/yr"
+    },
+    {
+      "name": "MileSatchel: IRS Mileage Log",
+      "slug": "milesatchel",
+      "appStoreId": "6852831923",
+      "pillar": "trades-business",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "FinanceApplication",
+      "description": "An iOS app for logging business, charitable, medical/moving and personal trips, tracking odometers and business-use percentage, and recording parking, tolls, fuel and maintenance, with an IRS-Ready Mileage & Expense Summary PDF and CSV export.",
+      "supportUrl": "https://zacharyvorsteg.com/milesatchel/support",
+      "pricing": "Free tier · MileSatchel Plus $4.99/mo or $29.99/yr"
+    },
+    {
+      "name": "Private Bill & Sub Tracker",
+      "slug": "privatebilltracker",
+      "appStoreId": "6852761913",
+      "pillar": "trades-business",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "FinanceApplication",
+      "description": "An iOS app that helps you keep track of recurring bills and subscriptions. It is a 100% offline, on-device tracker with no bank login or account linking required.",
+      "supportUrl": "https://zacharyvorsteg.com/privatebilltracker/support",
+      "pricing": "Subscription $3.99/mo or $24.99/yr"
+    },
+    {
+      "name": "Home Maintenance & Warranty Log",
+      "slug": "homemaintlog",
+      "appStoreId": "6852707589",
+      "pillar": "trades-business",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "LifestyleApplication",
+      "description": "An iOS app that helps you keep track of home maintenance tasks, appliance and warranty records, and receipt photos, and export personal Home Care & Warranty Log PDFs, using 100% offline on-device storage.",
+      "supportUrl": "https://zacharyvorsteg.com/homemaintlog/support",
+      "pricing": "Subscription $4.99/mo or $34.99/yr"
+    },
+    {
+      "name": "Palm Beach Marina & Yacht Club Tycoon",
+      "slug": "marinayachttycoon",
+      "appStoreId": "6852683621",
+      "pillar": "games",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "GameApplication",
+      "description": "An iOS game by Zachary Vorsteg. In version 1.0, game progress is saved 100% on-device.",
+      "supportUrl": "https://zacharyvorsteg.com/marinayachttycoon/support",
+      "pricing": "Subscription $9.99/mo or $69.99/yr"
+    },
+    {
+      "name": "Private Jet & FBO Tycoon",
+      "slug": "privatejettycoon",
+      "appStoreId": "6852720402",
+      "pillar": "games",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "GameApplication",
+      "description": "An iOS simulation game in which you build and run a private jet and fixed-base operator (FBO) business. In version 1.0, game save state is stored 100% offline on-device.",
+      "supportUrl": "https://zacharyvorsteg.com/privatejettycoon/support",
+      "pricing": "Subscription $9.99/mo or $69.99/yr"
+    },
+    {
+      "name": "Large-Print Senior Mahjong",
+      "slug": "seniormahjong",
+      "appStoreId": "6852740635",
+      "pillar": "games",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "GameApplication",
+      "description": "A 100% offline, ad-free, large-print solitaire Mahjong game designed for easy reading and relaxed play.",
+      "supportUrl": "https://zacharyvorsteg.com/seniormahjong/support",
+      "pricing": "Subscription $2.99/mo or $19.99/yr"
+    },
+    {
+      "name": "RealtyDrill: Real Estate Exam",
+      "slug": "realtydrill",
+      "appStoreId": "6852827970",
+      "pillar": "licensing-family",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "EducationalApplication",
+      "description": "An iOS study app for the real estate sales associate licensing exam, with 240+ original practice questions and detailed explanations (150+ national and 100+ Florida questions) and a timed mock exam simulator. Independent study tool, not affiliated with FREC, DBPR or Pearson VUE.",
+      "supportUrl": "https://zacharyvorsteg.com/realtydrill/support",
+      "pricing": "Subscription $9.99/mo or $49.99/yr"
+    },
+    {
+      "name": "AxleDrill: CDL Permit Prep",
+      "slug": "axledrill",
+      "appStoreId": "6852832157",
+      "pillar": "licensing-family",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "EducationalApplication",
+      "description": "An iOS study app for the CDL knowledge tests for a commercial learner's permit and CDL endorsements, covering all 8 knowledge test categories with 240+ original practice questions, a pre-trip inspection walk-around trainer, an air-brake reference and a stopping distance calculator.",
+      "supportUrl": "https://zacharyvorsteg.com/axledrill/support",
+      "pricing": "Subscription $7.99/mo or $39.99/yr"
+    },
+    {
+      "name": "CivicsDrill: Citizenship Test",
+      "slug": "civicsdrill",
+      "appStoreId": "6852775105",
+      "pillar": "licensing-family",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "EducationalApplication",
+      "description": "An iOS study app for the naturalization civics test and interview, with the 2008 civics test (100 questions) and the 2025 civics test (128 questions), spaced-repetition flashcards, spoken mock interviews with scoring, and reading and writing practice. 100% offline and on-device.",
+      "supportUrl": "https://zacharyvorsteg.com/civicsdrill/support",
+      "pricing": "Subscription $4.99/mo or $19.99/yr"
+    },
+    {
+      "name": "Senior Meds & Vitals Binder",
+      "slug": "seniormedsvitals",
+      "appStoreId": "6852683529",
+      "pillar": "licensing-family",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "HealthApplication",
+      "description": "An iOS app with large-print medication reminders, a manual log for blood pressure, heart rate, weight and glucose readings, and a printable doctor-visit PDF summary, stored in 100% on-device local storage.",
+      "supportUrl": "https://zacharyvorsteg.com/seniormedsvitals/support",
+      "pricing": "Subscription $4.99/mo or $34.99/yr"
+    },
+    {
+      "name": "VetSatchel: Pet Vaccine & Meds",
+      "slug": "vetbinder",
+      "appStoreId": "6852775609",
+      "pillar": "licensing-family",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "LifestyleApplication",
+      "description": "An iOS app that keeps pets' vaccine records, booster dates, medication and flea/tick/heartworm schedules, weight history, vet visits, vet contacts and certificates in one private binder. 100% offline and on-device, with no account required.",
+      "supportUrl": "https://zacharyvorsteg.com/vetbinder/support",
+      "pricing": "Subscription $3.99/mo or $24.99/yr"
+    },
+    {
+      "name": "Toddler Vehicle & Animal World",
+      "slug": "toddlerworld",
+      "appStoreId": "6852707148",
+      "pillar": "licensing-family",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "EducationalApplication",
+      "description": "An iOS app designed for children ages 5 and under, with 100% on-device offline play, built to be strictly compliant with COPPA and Apple App Store Review Guideline 1.3 (Kids Category).",
+      "supportUrl": "https://zacharyvorsteg.com/toddlerworld/support",
+      "pricing": "Subscription $6.99/mo or $49.99/yr"
+    },
+    {
+      "name": "Kids Bedtime Routine & Calm",
+      "slug": "kidsbedtimeroutine",
+      "appStoreId": "6852742936",
+      "pillar": "licensing-family",
+      "status": "in_review",
+      "statusLabel": "In App Review — Coming Soon",
+      "operatingSystem": "iOS",
+      "applicationCategory": "LifestyleApplication",
+      "description": "An iOS app designed for children ages 5 and under (Made for Kids — Ages 5 & Under), with a 100% offline, on-device visual bedtime routine and calm stories, built to be strictly compliant with COPPA and Apple App Store Review Guideline 1.3 (Kids Category).",
+      "supportUrl": "https://zacharyvorsteg.com/kidsbedtimeroutine/support",
+      "pricing": "Subscription $6.99/mo or $49.99/yr"
+    }
+  ]
+}
