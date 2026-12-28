@@ -17,8 +17,16 @@ const CHECK = process.argv.includes('--check');
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const data = JSON.parse(fs.readFileSync(DATA, 'utf8'));
 const pillars = data.pillars;
+const wings = data.wings || [];
 const apps = data.apps;
 const pillarIds = new Set(pillars.map((p) => p.id));
+const wingIds = new Set(wings.map((w) => w.id));
+for (const p of pillars) {
+  if (!wingIds.has(p.wing)) { console.error(`data/ios-apps.json validation failed:
+- pillar ${p.id}: missing or unknown wing`); process.exit(1); }
+}
+const pillarWing = Object.fromEntries(pillars.map((p) => [p.id, p.wing]));
+const appWing = (a) => pillarWing[a.pillar];
 
 const errors = [];
 const seenIds = new Set();
@@ -100,7 +108,7 @@ function card(a, index) {
               <span class="ios-badge ${isLive ? 'ios-badge-live' : 'ios-badge-review'}">${esc(STATUS_LABEL[a.status])}</span>
             </div>
             <p class="ios-no" aria-hidden="true">No. ${String(index).padStart(2, '0')}</p>
-            <h3>${esc(a.name)}</h3>
+            <h4>${esc(a.name)}</h4>
             <p class="ios-tagline">${esc(a.tagline)}</p>
             <p class="ios-desc">${esc(a.description)}</p>
             ${a.benchmark ? `<p class="ios-benchmark"><span>Reference</span>${esc(a.benchmark)}</p>` : ''}
@@ -115,30 +123,62 @@ function card(a, index) {
 }
 
 let counter = 0;
-const sections = pillars.map((p) => {
-  // The live section is derived from status, so a flipped app moves there from its pillar automatically.
-  const list = p.id === 'live' ? apps.filter((a) => a.status === 'live') : apps.filter((a) => a.pillar === p.id && a.status !== 'live');
+function renderPillar(p) {
+  const list = sectionApps(p);
   if (!list.length) return '';
   const cards = list.map((a) => card(a, ++counter)).join('\n');
   const num = p.id === 'live' ? 'Collection' : `Pillar ${String(curatedPillars.indexOf(p) + 1).padStart(2, '0')}`;
   const liveCount = list.filter((a) => a.status === 'live').length;
   const reviewCount = list.length - liveCount;
   const tally = [liveCount ? `${liveCount} live` : '', reviewCount ? `${reviewCount} in App Review` : ''].filter(Boolean).join(' · ');
-  return `      <section class="ios-pillar" id="${esc(p.id)}" aria-labelledby="${esc(p.id)}-title">
-        <div class="ios-pillar-head">
-          <p class="ios-eyebrow">${esc(num)} · ${esc(tally)}</p>
-          <h2 id="${esc(p.id)}-title">${esc(p.title)}</h2>
-          <p>${esc(p.summary)}</p>
-        </div>
-        <div class="ios-grid">
+  return `        <section class="ios-pillar" id="${esc(p.id)}" aria-labelledby="${esc(p.id)}-title">
+          <div class="ios-pillar-head">
+            <p class="ios-eyebrow">${esc(num)} · ${esc(tally)}</p>
+            <h3 id="${esc(p.id)}-title">${esc(p.title)}</h3>
+            <p>${esc(p.summary)}</p>
+          </div>
+          <div class="ios-grid">
 ${cards}
-        </div>
+          </div>
+        </section>`;
+}
+
+// Live section (front of Wing 1) holds live apps from enterprise pillars and the "live" pillar.
+// A live app from a consumer pillar stays in its own consumer pillar.
+const sectionApps = (p) => {
+  if (p.id === 'live') return apps.filter((a) => a.status === 'live' && appWing(a) === 'enterprise');
+  if (p.wing === 'consumer') return apps.filter((a) => a.pillar === p.id);
+  return apps.filter((a) => a.pillar === p.id && a.status !== 'live');
+};
+const wingPillars = (w) => pillars.filter((p) => p.wing === w.id);
+const wingApps = (w) => apps.filter((a) => appWing(a) === w.id);
+
+const sections = wings.map((w, wi) => {
+  const inner = wingPillars(w).map(renderPillar).filter(Boolean).join('\n\n');
+  if (!inner) return '';
+  const wa = wingApps(w);
+  const wl = wa.filter((a) => a.status === 'live').length;
+  const tally = [`${wa.length} apps`, wl ? `${wl} live` : '', wa.length - wl ? `${wa.length - wl} in App Review` : ''].filter(Boolean).join(' · ');
+  const infra = w.id === 'enterprise'
+    ? `\n        <aside class="ios-infra" aria-label="AI agent infrastructure">\n          <p><strong>AI agent infrastructure:</strong> Zachary Vorsteg's public, read-only MCP server for AI agents and developers: <a href="https://mcp.zachvorsteg.com" target="_blank" rel="noopener">mcp.zachvorsteg.com <span aria-hidden="true">↗</span></a></p>\n        </aside>`
+    : '';
+  return `      <section class="ios-wing ios-wing-${esc(w.id)}" id="wing-${esc(w.id)}" aria-labelledby="wing-${esc(w.id)}-title">
+        <div class="ios-wing-head">
+          <p class="ios-eyebrow">${esc(w.label || `Wing ${wi + 1}`)} · ${esc(tally)}</p>
+          <h2 id="wing-${esc(w.id)}-title">${esc(w.title)}</h2>
+          <p>${esc(w.summary)}</p>
+        </div>${infra}
+
+${inner}
       </section>`;
 }).filter(Boolean).join('\n\n');
 
-const sectionApps = (p) => (p.id === 'live' ? apps.filter((a) => a.status === 'live') : apps.filter((a) => a.pillar === p.id && a.status !== 'live'));
-const navLinks = pillars.filter((p) => sectionApps(p).length)
-  .map((p) => `<a href="#${esc(p.id)}">${esc(p.label)} <span>${sectionApps(p).length}</span></a>`).join('\n            ');
+const navLinks = wings.map((w) => {
+  const links = wingPillars(w).filter((p) => sectionApps(p).length)
+    .map((p) => `<a href="#${esc(p.id)}">${esc(p.label)} <span>${sectionApps(p).length}</span></a>`).join('\n            ');
+  return `<span class="ios-nav-wing"><a class="ios-nav-wing-label" href="#wing-${esc(w.id)}">${esc(w.title)}</a>
+            ${links}</span>`;
+}).join('\n            ');
 
 const person = JSON.parse(fs.readFileSync(path.join(ROOT, 'entity', 'person.jsonld'), 'utf8'));
 const personNode = {
@@ -320,12 +360,14 @@ const catalog = {
   updatedAt: data.updatedAt,
   page: PAGE,
   counts,
-  pillars: pillars.map((p) => ({ id: p.id, title: p.title, apps: sectionApps(p).length })),
+  wings: wings.map((w) => ({ id: w.id, title: w.title, apps: wingApps(w).length, live: wingApps(w).filter((a) => a.status === 'live').length, pillars: wingPillars(w).filter((p) => p.id !== 'live').map((p) => p.id) })),
+  pillars: pillars.map((p) => ({ id: p.id, title: p.title, wing: p.wing, apps: sectionApps(p).length })),
   apps: apps.map((a) => ({
     name: a.name,
     slug: a.slug,
     appStoreId: a.appStoreId,
     pillar: a.pillar,
+    wing: appWing(a),
     status: a.status,
     statusLabel: STATUS_LABEL[a.status],
     operatingSystem: 'iOS',

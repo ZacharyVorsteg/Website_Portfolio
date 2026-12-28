@@ -2,37 +2,56 @@
   "schemaVersion": "1.0",
   "updatedAt": "2026-12-27",
   "page": "https://zacharyvorsteg.com/apps/",
-  "flipInstructions": "To publish an app that clears App Review: set its \"status\" to \"live\" and add \"appStoreUrl\" (https://apps.apple.com/us/app/<slug>/id<appStoreId>). Leave its \"pillar\" unchanged. Then run `node tools/build-ios-apps.cjs` (the Netlify build also runs it) and commit data/ios-apps.json, apps/index.html and apps/catalog.json. The \"Live on the App Store\" section lists every app whose status is \"live\" (wherever its pillar), and each pillar section lists its remaining in-review apps. Counts, badges, links and JSON-LD are all derived from this file.",
+  "flipInstructions": "To publish an app that clears App Review: set its \"status\" to \"live\" and add \"appStoreUrl\" (https://apps.apple.com/us/app/<slug>/id<appStoreId>). Leave its \"pillar\" unchanged. Then run `node tools/build-ios-apps.cjs` (the Netlify build also runs it) and commit data/ios-apps.json, apps/index.html and apps/catalog.json. Wings group the pillars (pillar.wing). A live app from an Enterprise & Vertical Systems pillar (or the \"live\" pillar) is listed in the \"Live on the App Store\" section at the front of Wing 1. A live app from a Consumer & Interactive Studio pillar stays in its own pillar in Wing 2 with the \"Live on App Store\" badge and App Store link, so consumer apps never move into the enterprise wing. Counts, badges, links and JSON-LD are all derived from this file.",
+  "wings": [
+    {
+      "id": "enterprise",
+      "title": "Enterprise & Vertical Systems",
+      "label": "Wing 1",
+      "summary": "Commercial and professional iOS systems: commercial real estate, aviation and marine intelligence, construction and site work, and trades and business tools, led by the apps already live on the App Store."
+    },
+    {
+      "id": "consumer",
+      "title": "Consumer & Interactive Studio",
+      "label": "Wing 2",
+      "summary": "Consumer iOS apps: simulation and tycoon games, large-print play, licensing and exam prep, and apps for families, seniors and pets."
+    }
+  ],
   "pillars": [
     {
       "id": "live",
       "label": "Live on the App Store",
       "title": "Live on the App Store",
-      "summary": "Production iOS apps available to download today from Zachary Vorsteg's App Store developer page."
+      "summary": "Production iOS apps available to download today from Zachary Vorsteg's App Store developer page.",
+      "wing": "enterprise"
     },
     {
       "id": "cre-aviation-marine",
       "label": "CRE, Aviation & Marine",
       "title": "Palm Beach Commercial Real Estate, Aviation & Marine Intelligence",
-      "summary": "Professional planning calculators for commercial real estate underwriting, exchanges, depreciation, warehouses, medical office, site work, jets, hangars, marinas and yachts. Planning estimates only, not professional advice."
+      "summary": "Professional planning calculators for commercial real estate underwriting, exchanges, depreciation, warehouses, medical office, site work, jets, hangars, marinas and yachts. Planning estimates only, not professional advice.",
+      "wing": "enterprise"
     },
     {
       "id": "trades-business",
       "label": "Trades & Business",
       "title": "Trades, Business & Professional Utilities",
-      "summary": "Offline-first tools for detailers, trade contractors, mileage and tax records, household bills and home maintenance."
+      "summary": "Offline-first tools for detailers, trade contractors, mileage and tax records, household bills and home maintenance.",
+      "wing": "enterprise"
     },
     {
       "id": "games",
       "label": "Games & Simulations",
       "title": "Interactive Games & Simulations",
-      "summary": "Business-simulation tycoon games and a large-print, ad-free Mahjong game, with progress saved on the device."
+      "summary": "Business-simulation tycoon games and a large-print, ad-free Mahjong game, with progress saved on the device.",
+      "wing": "consumer"
     },
     {
       "id": "licensing-family",
       "label": "Licensing, Family & Care",
       "title": "Licensing, Family, Senior & Pet Care",
-      "summary": "Exam-prep study apps, a senior medication and vitals binder, a pet records binder, and two Kids Category apps for children ages 5 and under."
+      "summary": "Exam-prep study apps, a senior medication and vitals binder, a pet records binder, and two Kids Category apps for children ages 5 and under.",
+      "wing": "consumer"
     }
   ],
   "apps": [
