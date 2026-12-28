@@ -6,8 +6,8 @@
         .ios-hero h1 em { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; font-style: italic; color: #0060be; }
         .ios-lede { font-size: 18px; line-height: 1.7; color: #404040; max-width: 640px; margin: 0 0 28px; }
         .ios-hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-        .ios-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 1px; margin: 0; background: #d6d6cc; border: 1px solid #d6d6cc; border-radius: 18px; overflow: hidden; box-shadow: 0 24px 48px rgba(17, 43, 56, 0.08); }
-        .ios-stat { background: #ffffff; padding: 26px 18px; text-align: center; }
+        .ios-stats { display: flex; flex-wrap: wrap; gap: 1px; margin: 0; background: #d6d6cc; border: 1px solid #d6d6cc; border-radius: 18px; overflow: hidden; box-shadow: 0 24px 48px rgba(17, 43, 56, 0.08); }
+        .ios-stat { flex: 1 1 110px; background: #ffffff; padding: 26px 18px; text-align: center; }
         .ios-stat dd { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: 44px; line-height: 1; color: #112b38; font-weight: 400; }
         .ios-stat { display: flex; flex-direction: column-reverse; justify-content: center; }
         .ios-stat dt { margin-top: 10px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #525252; }

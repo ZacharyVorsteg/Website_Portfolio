@@ -387,7 +387,7 @@ const catalog = {
   counts,
   wings: wings.map((w) => ({ id: w.id, title: w.title, apps: wingApps(w).length, live: wingApps(w).filter((a) => a.status === 'live').length, pillars: wingPillars(w).filter((p) => p.id !== 'live').map((p) => p.id) })),
   sections: pillars.map((p) => ({ id: p.id, title: p.title, wing: p.wing, apps: sectionApps(p).length, members: sectionApps(p).map((a) => a.slug) })),
-  pillars: pillars.filter((p) => p.id !== 'live').map((p) => ({ id: p.id, title: p.title, wing: p.wing, apps: apps.filter((a) => a.pillar === p.id).length, members: apps.filter((a) => a.pillar === p.id).map((a) => a.slug) })),
+  pillars: pillars.map((p) => ({ id: p.id, title: p.title, wing: p.wing, apps: apps.filter((a) => a.pillar === p.id).length, members: apps.filter((a) => a.pillar === p.id).map((a) => a.slug) })),
   apps: displayOrder.map((a, i) => ({
     position: i + 1,
     name: a.name,

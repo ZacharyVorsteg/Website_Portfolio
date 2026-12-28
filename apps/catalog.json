@@ -102,6 +102,17 @@
   ],
   "pillars": [
     {
+      "id": "live",
+      "title": "Live on the App Store",
+      "wing": "enterprise",
+      "apps": 3,
+      "members": [
+        "trusenda",
+        "palmbeachwebsites",
+        "adshandled"
+      ]
+    },
+    {
       "id": "cre-aviation-marine",
       "title": "Palm Beach Commercial Real Estate, Aviation & Marine Intelligence",
       "wing": "enterprise",
@@ -457,7 +468,7 @@
       "applicationCategory": "FinanceApplication",
       "description": "An iOS app that helps you keep track of recurring bills and subscriptions. It is a 100% offline, on-device tracker with no bank login or account linking required.",
       "supportUrl": "https://zacharyvorsteg.com/privatebilltracker/support",
-      "pricing": "Subscription $3.99/mo or $24.99/yr"
+      "pricing": "Free tier · Private Bills Pro $3.99/mo or $24.99/yr"
     },
     {
       "position": 18,
@@ -473,7 +484,7 @@
       "applicationCategory": "LifestyleApplication",
       "description": "An iOS app that helps you keep track of home maintenance tasks, appliance and warranty records, and receipt photos, and export personal Home Care & Warranty Log PDFs, using 100% offline on-device storage.",
       "supportUrl": "https://zacharyvorsteg.com/homemaintlog/support",
-      "pricing": "Subscription $4.99/mo or $34.99/yr"
+      "pricing": "Free tier · Home Care Pro $4.99/mo or $34.99/yr"
     },
     {
       "position": 19,
@@ -489,7 +500,7 @@
       "applicationCategory": "GameApplication",
       "description": "An iOS game by Zachary Vorsteg. In version 1.0, game progress is saved 100% on-device.",
       "supportUrl": "https://zacharyvorsteg.com/marinayachttycoon/support",
-      "pricing": "Subscription $9.99/mo or $69.99/yr"
+      "pricing": "Free tier · Harbor VIP $9.99/mo or $69.99/yr"
     },
     {
       "position": 20,
@@ -505,7 +516,7 @@
       "applicationCategory": "GameApplication",
       "description": "An iOS simulation game in which you build and run a private jet and fixed-base operator (FBO) business. In version 1.0, game save state is stored 100% offline on-device.",
       "supportUrl": "https://zacharyvorsteg.com/privatejettycoon/support",
-      "pricing": "Subscription $9.99/mo or $69.99/yr"
+      "pricing": "Free tier · FBO Executive VIP $9.99/mo or $69.99/yr"
     },
     {
       "position": 21,
@@ -521,7 +532,7 @@
       "applicationCategory": "GameApplication",
       "description": "A 100% offline, ad-free, large-print solitaire Mahjong game designed for easy reading and relaxed play.",
       "supportUrl": "https://zacharyvorsteg.com/seniormahjong/support",
-      "pricing": "Subscription $2.99/mo or $19.99/yr"
+      "pricing": "Free tier · Senior Mahjong Plus $2.99/mo or $19.99/yr"
     },
     {
       "position": 22,
@@ -585,7 +596,7 @@
       "applicationCategory": "HealthApplication",
       "description": "An iOS app with large-print medication reminders, a manual log for blood pressure, heart rate, weight and glucose readings, and a printable doctor-visit PDF summary, stored in 100% on-device local storage.",
       "supportUrl": "https://zacharyvorsteg.com/seniormedsvitals/support",
-      "pricing": "Subscription $4.99/mo or $34.99/yr"
+      "pricing": "Free tier · Senior Meds Pro $4.99/mo or $34.99/yr"
     },
     {
       "position": 26,
@@ -617,7 +628,7 @@
       "applicationCategory": "EducationalApplication",
       "description": "An iOS app designed for children ages 5 and under, with 100% on-device offline play, built to be strictly compliant with COPPA and Apple App Store Review Guideline 1.3 (Kids Category).",
       "supportUrl": "https://zacharyvorsteg.com/toddlerworld/support",
-      "pricing": "Subscription $6.99/mo or $49.99/yr"
+      "pricing": "Free tier · Toddler World Pro $6.99/mo or $49.99/yr"
     },
     {
       "position": 28,
@@ -633,7 +644,7 @@
       "applicationCategory": "LifestyleApplication",
       "description": "An iOS app designed for children ages 5 and under (Made for Kids — Ages 5 & Under), with a 100% offline, on-device visual bedtime routine and calm stories, built to be strictly compliant with COPPA and Apple App Store Review Guideline 1.3 (Kids Category).",
       "supportUrl": "https://zacharyvorsteg.com/kidsbedtimeroutine/support",
-      "pricing": "Subscription $6.99/mo or $49.99/yr"
+      "pricing": "Free tier · Kids Routine Pro $6.99/mo or $49.99/yr"
     }
   ]
 }
