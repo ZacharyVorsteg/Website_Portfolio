@@ -60,6 +60,13 @@
   [headers.values]
     Cache-Control = "public, max-age=3600, must-revalidate"
 
+# Remove public résumé PDF
+[[redirects]]
+  from = "/Zachary_Vorsteg_Resume.pdf"
+  to = "https://www.linkedin.com/in/zacharyvorsteg/"
+  status = 301
+  force = true
+
 # WO-30 (2026-12-07): /index.html and /index.htm duplicate the homepage -> 301 to /.
 [[redirects]]
   from = "https://zacharyvorsteg.com/index.html"
