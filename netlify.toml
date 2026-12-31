@@ -120,6 +120,8 @@
 
 # /apps and /apps/ share the canonical directory document.
 # Do not add a slash-only redirect: Netlify normalizes these paths before rules.
+# /glidefold, /glidefold/privacy and /glidefold/support likewise resolve from
+# directory index.html files with or without a trailing slash.
 
 [[headers]]
   for = "/facts.json"
