@@ -682,9 +682,9 @@
       "statusLabel": "In App Review — Coming Soon",
       "operatingSystem": "iOS",
       "applicationCategory": "HealthApplication",
-      "description": "An iOS app with large-print medication reminders, a manual log for blood pressure, heart rate, weight and glucose readings, and a printable doctor-visit PDF summary, stored in 100% on-device local storage.",
+      "description": "An iOS app with large-print medication reminders, a follow-up if a dose is still unmarked, a People tab for binders on this phone, a manual vitals log, and a doctor-visit PDF summary. The binder stays on the iPhone.",
       "supportUrl": "https://zacharyvorsteg.com/seniormedsvitals/support",
-      "pricing": "Free tier · Senior Meds Pro $4.99/mo or $34.99/yr"
+      "pricing": "Free tier · Senior Meds Premium $2.99/mo, $19.99/yr, or $49.99 lifetime"
     },
     {
       "position": 30,

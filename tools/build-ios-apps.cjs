@@ -77,9 +77,11 @@ function priceText(a) {
   const parts = [];
   if (p.monthly) parts.push(`${p.monthly}/mo`);
   if (p.yearly) parts.push(`${p.yearly}/yr`);
+  if (p.lifetime) parts.push(`${p.lifetime} lifetime`);
   if (!parts.length) return '';
   const lead = p.freeTier ? `Free tier · ${p.tier || 'Paid upgrade'} ` : 'Subscription ';
-  return lead + parts.join(' or ');
+  const joined = parts.length > 2 ? `${parts.slice(0, -1).join(', ')}, or ${parts[parts.length - 1]}` : parts.join(' or ');
+  return lead + joined;
 }
 
 function supportHref(a) {
@@ -241,6 +243,7 @@ function appNode(a) {
       priceSpecification: [
         { '@type': 'UnitPriceSpecification', price: p.monthly.replace('$', ''), priceCurrency: 'USD', billingDuration: 'P1M', unitText: 'month' },
         ...(p.yearly ? [{ '@type': 'UnitPriceSpecification', price: p.yearly.replace('$', ''), priceCurrency: 'USD', billingDuration: 'P1Y', unitText: 'year' }] : []),
+        ...(p.lifetime ? [{ '@type': 'UnitPriceSpecification', price: p.lifetime.replace('$', ''), priceCurrency: 'USD', unitText: 'lifetime' }] : []),
       ],
     };
   }

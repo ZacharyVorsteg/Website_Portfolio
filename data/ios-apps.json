@@ -535,12 +535,13 @@
       "supportPath": "/seniormedsvitals/support",
       "category": "HealthApplication",
       "tagline": "Large-print medication reminders and vitals log",
-      "description": "An iOS app with large-print medication reminders, a manual log for blood pressure, heart rate, weight and glucose readings, and a printable doctor-visit PDF summary, stored in 100% on-device local storage.",
+      "description": "An iOS app with large-print medication reminders, a follow-up if a dose is still unmarked, a People tab for binders on this phone, a manual vitals log, and a doctor-visit PDF summary. The binder stays on the iPhone.",
       "price": {
-        "monthly": "$4.99",
-        "yearly": "$34.99",
+        "monthly": "$2.99",
+        "yearly": "$19.99",
+        "lifetime": "$49.99",
         "freeTier": true,
-        "tier": "Senior Meds Pro"
+        "tier": "Senior Meds Premium"
       }
     },
     {
