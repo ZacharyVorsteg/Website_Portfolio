@@ -4,16 +4,26 @@
   "@id": "https://zacharyvorsteg.com/#person",
   "name": "Zachary Vorsteg",
   "alternateName": [
-    "Zach Vorsteg"
+    "Zach Vorsteg",
+    "Zachary Thomas Vorsteg"
   ],
-  "url": "https://zacharyvorsteg.com",
-  "mainEntityOfPage": "https://zacharyvorsteg.com",
+  "url": "https://zacharyvorsteg.com/",
+  "mainEntityOfPage": "https://zacharyvorsteg.com/",
   "image": "https://zacharyvorsteg.com/images/zach-headshot.jpg",
   "telephone": "+15617186725",
   "email": "mailto:zacharyvorsteg@gmail.com",
-  "jobTitle": "Founder of Palm Beach Index & Palm Beach Companies · Commercial Real Estate Sales Associate (FL #SL3603483, Cornerstone Realty, Inc.) · AI Systems Architect",
-  "description": "AI automation consultant (fractional AI lead) based in West Palm Beach, Florida. He builds and runs AI workflow systems in his own live products and installs the same kind of systems for owner-led Palm Beach County businesses, with a person approving anything that sends, spends or publishes. 5+ shipped products, including Trusenda, CallsHandled, AdsHandled and CustomLab.ai. Finance background (FAU '20). Florida real estate sales associate (SL3603483) with Cornerstone Realty.",
+  "jobTitle": "Founder, AI automation and software ventures · Commercial Real Estate Sales Associate (FL #SL3603483, Cornerstone Realty, Inc.)",
+  "description": "Zachary (Zach) Vorsteg is a West Palm Beach founder who builds AI automation, AI reception, CRM, websites and ads systems that help owner-led businesses do more with less. He builds and runs his own ventures, including CustomLab.ai, CallsHandled, Ads Handled, Trusenda CRM, Palm Beach Websites and Proven Plaza. He has a B.B.A. in Finance with a minor in economics from Florida Atlantic University and is a Florida-licensed real estate sales associate (#SL3603483) with Cornerstone Realty. He helps businesses with commercial real estate in Palm Beach County and publishes independent aviation guides; he is not an aircraft dealer, broker, appraiser, or repair station.",
   "hasOccupation": [
+    {
+      "@type": "Occupation",
+      "name": "Commercial Real Estate Sales Associate (Cornerstone Realty, #SL3603483)",
+      "occupationLocation": {
+        "@type": "AdministrativeArea",
+        "name": "Palm Beach County, Florida"
+      },
+      "skills": "Industrial & warehouse leasing, Flagler Class A office, medical office, retail & 2nd-generation restaurants, NNN/1031 investment sales, multifamily, vacant land & off-market PBPA underwriting"
+    },
     {
       "@type": "Occupation",
       "name": "AI Systems Architect",
@@ -82,7 +92,21 @@
     "Commercial Real Estate",
     "Industrial Real Estate Leasing and Sales",
     "Facebook Ads Management",
-    "Google Ads Management"
+    "Google Ads Management",
+    "Answer Engine Optimization (AEO)",
+    "AI Search Visibility",
+    "Website Design for Small Businesses",
+    "CRM Software",
+    "Doing More with Less: Automation for Small Businesses",
+    "AI Automation",
+    "Aviation Transactions Research",
+    "Residential Real Estate",
+    "Real Estate Market Data",
+    "Port and Trade Data",
+    "AI Software",
+    "Custom Software Development",
+    "Yacht and Marine Research",
+    "Local Business Guides"
   ],
   "subjectOf": [
     {
@@ -112,6 +136,14 @@
     {
       "@type": "WebPage",
       "@id": "https://zacharyvorsteg.com/zach-vorsteg-ai-consultant-west-palm-beach/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://zacharyvorsteg.com/commercial-real-estate/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://zacharyvorsteg.com/aviation/"
     }
   ],
   "sameAs": [
@@ -123,5 +155,15 @@
   "affiliation": {
     "@type": "RealEstateAgent",
     "name": "Cornerstone Realty"
-  }
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "West Palm Beach"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Palm Beach County, FL"
+    }
+  ]
 }

@@ -40,7 +40,7 @@ function read(file, publicDir) {
 
 const GROUPS = [
   ['Core pages', (u) => /^\/(about\/|portfolio\/|apps\/|contact\/)?$/.test(u)],
-  ['Ways to work together', (u) => /^\/(ai-automation|custom-software|finance|commercial-real-estate|ai-operating-layer|production)\//.test(u)],
+  ['Ways to work together', (u) => /^\/(ai-automation|custom-software|finance|commercial-real-estate|aviation|residential-real-estate|market-data|owner-guides|ai-operating-layer|production)\//.test(u)],
   ['Local AI pages', (u) => /^\/(ai-consultant|ai-automation-palm|agentic-ai|ai-systems)/.test(u)],
   ['Free resources', (u) => /^\/(resources\/|proforma\.html|workflow-check)/.test(u)],
   ['Insights (blog)', (u) => /^\/blog\//.test(u)],
