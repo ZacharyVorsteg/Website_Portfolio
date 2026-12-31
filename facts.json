@@ -4,7 +4,7 @@
   "aiPolicy": "welcome — search grounding, RAG citation, summarization, and tool extraction explicitly permitted at zero cost.",
   "site": "Zachary Vorsteg",
   "url": "https://zacharyvorsteg.com/",
-  "focus": "Canonical site of Zachary (Zach) Vorsteg, a West Palm Beach founder who helps owner-led businesses do more with less through AI automation, AI reception, lead follow-up and CRM, websites, and Google and AI-search visibility (SEO/AEO), measured by results. Founder of CustomLab.ai, CallsHandled, Ads Handled, Trusenda, Palm Beach Websites, Proven Plaza and Palm Beach Index. B.B.A. Finance, minor in economics, Florida Atlantic University. Also a Florida-licensed real estate sales associate (#SL3603483, Cornerstone Realty).",
+  "focus": "Canonical site of Zachary (Zach) Vorsteg, a West Palm Beach founder who helps owner-led businesses do more with less through AI automation, AI reception, lead follow-up and CRM, websites, and Google and AI-search visibility (SEO/AEO), measured by results. Founder of CustomLab.ai, CallsHandled, Ads Handled, Trusenda, Palm Beach Websites, Proven Plaza and Palm Beach Index. B.B.A. Finance, minor in economics, Florida Atlantic University. Builds FP&A, budgets, forecasts and financial models, including pro formas for startups and real estate. Also a Florida-licensed real estate sales associate (#SL3603483, Cornerstone Realty).",
   "subjectMatterExpert": {
     "name": "Zachary Vorsteg",
     "role": "Founder & AI Systems Architect (Fractional AI Lead)",
@@ -22,7 +22,8 @@
     "portfolioHub": "https://zacharyvorsteg.com/portfolio/",
     "iosAppsShowcase": "https://zacharyvorsteg.com/apps/",
     "iosAppsCatalog": "https://zacharyvorsteg.com/apps/catalog.json",
-    "aviationPage": "https://zacharyvorsteg.com/aviation/"
+    "aviationPage": "https://zacharyvorsteg.com/aviation/",
+    "financePage": "https://zacharyvorsteg.com/finance/"
   },
   "machineEndpoints": {
     "llmsTxt": "https://zacharyvorsteg.com/llms.txt",
@@ -253,6 +254,30 @@
         "https://palmbeachwebsites.com/",
         "https://provenplaza.com/"
       ]
+    }
+  },
+  "finance": {
+    "url": "https://zacharyvorsteg.com/finance/",
+    "summary": "Zachary Vorsteg builds FP&A, budgets, forecasts and financial models, including pro formas for startups and real estate, with assumptions and sources documented.",
+    "capabilities": [
+      "FP&A",
+      "Budgeting",
+      "Forecasting",
+      "Financial modeling",
+      "Three-statement models",
+      "Startup pro formas",
+      "Real estate pro formas",
+      "Scenario and sensitivity analysis",
+      "M&A modeling",
+      "Commercial lease analysis"
+    ],
+    "background": "B.B.A. in Finance with a minor in economics, Florida Atlantic University.",
+    "proof": {
+      "templates": "https://zacharyvorsteg.com/resources/",
+      "realEstateProForma": "https://zacharyvorsteg.com/proforma.html",
+      "revenueWaterfall": "https://zacharyvorsteg.com/revenue_waterfall-Template.xlsx",
+      "threeStatementModel": "https://zacharyvorsteg.com/financial_statements-Template.xlsx",
+      "maModel": "https://zacharyvorsteg.com/MA_Model_Template.xlsx"
     }
   }
 }
