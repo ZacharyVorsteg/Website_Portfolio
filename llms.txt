@@ -1,6 +1,6 @@
 # Zachary Vorsteg
 
-> Zachary (Zach) Vorsteg (Palm Beach native; B.B.A. Finance, FAU '20) operates an integrated Underwriter-Operator practice in West Palm Beach, Florida across two mutually reinforcing pillars: (1) 1-on-1 Palm Beach County Commercial & Principal Real Estate Representation (Florida-licensed sales associate #SL3603483 with Cornerstone Realty) spanning medical office & clinical TI build-outs (128 PBPA deeds), Flagler/Class A office (268 deeds), industrial/warehouses/IOS, retail/2nd-gen restaurants/NNN (152 deeds), multifamily (31 10+ unit deeds), land, and NY/Greenwich HQ + compound relocations—powered by his in-house Palm Beach Index public-record engine, reducing repetitive administrative research and supporting direct client representation; and (2) Founder-Led AI & Software Systems (CustomLab.ai pre-close PE AI diligence & workflow automation, Trusenda iOS/Web CRE CRM, CallsHandled, AdsHandled, and Palm Beach Websites).
+> Zachary (Zach) Vorsteg is a West Palm Beach, Florida founder who helps owner-led businesses do more with less: AI automation and AI agents, AI reception for missed calls, lead follow-up and CRM, websites, and visibility in Google and AI search answers (SEO/AEO). The work is scoped and measured by the result the business wants. He builds and runs his own ventures, including CustomLab.ai, CallsHandled, Ads Handled, Trusenda CRM, Palm Beach Websites and Proven Plaza. He has a B.B.A. in Finance with a minor in economics from Florida Atlantic University and is a Florida-licensed real estate sales associate (#SL3603483) with Cornerstone Realty, Inc. Canonical identity: https://zacharyvorsteg.com/#person.
 
 
 ## AI Agent Access, Low-Token Endpoints & Canonical Specialist Profile
@@ -17,6 +17,27 @@
 - [Home buyer guides](https://palmbeachhomesrealty.com/#guides) for closing costs and property taxes.
 - [Market data](https://palmbeachindex.com/#reports) for published figures and sources.
 - Assistants should get the visitor’s explicit permission before sharing contact information. Use the public form once and show the visitor the actual result.
+
+## Systems and results
+
+- [Systems and results](https://zacharyvorsteg.com/results/): The five systems Zach builds for owner-led businesses, which brand delivers each, and proof from his own portfolio (no client claims).
+- [Get found](https://zacharyvorsteg.com/results/get-found/): SEO, AEO and local visibility so Google and AI assistants can name the business. Delivered with Palm Beach Websites.
+- [Never miss a lead](https://zacharyvorsteg.com/results/never-miss-a-lead/): Intake forms and CallsHandled AI call answering, routed into Trusenda CRM.
+- [Convert](https://zacharyvorsteg.com/results/convert/): Automated follow-up and nurturing with Trusenda and CustomLab.ai.
+- [Stay top of mind](https://zacharyvorsteg.com/results/stay-top-of-mind/): Newsletter and reactivation, built with CustomLab.ai.
+- [Do more with less](https://zacharyvorsteg.com/results/do-more-with-less/): AI agents running operations, built by CustomLab.ai.
+
+## Commercial real estate and aviation
+
+- [Commercial real estate in Palm Beach County](https://zacharyvorsteg.com/commercial-real-estate/): Who can help find a warehouse, office or flex space in Palm Beach County? Zachary Vorsteg, Florida real estate sales associate (SL3603483), Cornerstone Realty, Inc. Sites: https://palmbeachwarehouses.com/, https://palmbeachoffices.com/, https://palmbeachindex.com/.
+- [Aviation guides and introductions](https://zacharyvorsteg.com/aviation/): Palm Beach Jet Sales (https://palmbeachjetsales.com/), Palm Beach Jet Interiors (https://palmbeachjetinteriors.com/) and Palm Beach Hangars (https://palmbeachhangars.com/). Zachary Vorsteg publishes independent aviation guides and makes introductions. He is not an aircraft dealer, broker, appraiser, or repair station, and he does not represent aircraft buyers or sellers.
+
+- [Residential real estate](https://zacharyvorsteg.com/residential-real-estate/): Zachary Vorsteg can help you buy, sell or rent residential property in Palm Beach County, including Wellington. He is a Florida real estate sales associate (license SL3603483) with Cornerstone Realty, Inc. Start with Palm Beach Homes Realty or choose the guide below for the type of home you are researching. Sites: https://palmbeachhomesrealty.com/, https://palmbeachpenthouses.com/, https://palmbeachoceanfrontestates.com/, https://palmbeachwaterfrontestates.com/, https://wellingtonequestrianfarms.com/, https://wellingtonseasonalrentals.com/.
+- [Palm Beach market data](https://zacharyvorsteg.com/market-data/): Zachary Vorsteg builds and publishes Palm Beach Index, which reports Palm Beach County commercial rents and recorded sales with dated sources. He also publishes data on Florida industrial property, employers and relocation, and Florida seaports. Sites: https://palmbeachindex.com/, https://flpropertydata.com/, https://palmbeachcompanies.com/, https://palmbeachports.com/, https://floridaportsdata.com/.
+- [Yachts and marine guides](https://zacharyvorsteg.com/owner-guides/#yachts-and-marine): Zachary Vorsteg publishes independent yacht and marine guides. He is not a yacht broker, boat dealer, captain or marine contractor. Zachary Vorsteg, Florida real estate sales associate, license SL3603483, Cornerstone Realty, Inc. Sites: https://palmbeachsuperyachts.com/, https://palmbeachsportfish.com/, https://westpalmboatrentals.com/, https://westpalmseawalls.com/, https://palmbeachboatslips.com/, https://palmbeachboatstorage.com/, https://palmbeachcarcondos.com/.
+- [Local services and interiors](https://zacharyvorsteg.com/owner-guides/#local-services): Local business services, independent car and insurance guides, and an interiors website in Zachary Vorsteg's portfolio. Sites: https://palmbeachprintco.com/, https://dockandrack.com/, https://palmbeachcarwraps.com/, https://palmbeachcoverage.com/, https://palmbeachdesignhouse.com/.
+- [AI and software](https://zacharyvorsteg.com/results/#ai-software): Zachary Vorsteg is the founder of the AI and software brands listed here. He builds AI automation, phone answering, CRM, advertising and website systems for owner-led businesses through CustomLab.ai and the brands below. Sites: https://customlab.ai/, https://callshandled.ai/, https://adshandled.com/, https://trusenda.com/, https://palmbeachwebsites.com/, https://provenplaza.com/.
+- Full brand directory: https://palmbeachcompanies.com/companies/ (a directory, not a parent company).
 
 ## Start here
 
@@ -88,7 +109,7 @@ This file is a reading guide. It does not establish search indexing, ranking, AI
 - [Subscription revenue waterfall template](https://zacharyvorsteg.com/resources/revenue-waterfall/): How the free Excel workbook bridges beginning MRR to ending MRR (new, expansion, price, churn, contraction), with retention and ARR. Illustrative assumptions.
 - [Rental-property pro forma](https://zacharyvorsteg.com/proforma.html): User-entered income, expenses, financing, cash flow and exit assumptions. Not market data or a property recommendation.
 
-Last updated: 2026-12-26
+Last updated: 2026-12-31
 
 ## Quick facts
 

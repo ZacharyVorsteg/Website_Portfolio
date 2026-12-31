@@ -1,15 +1,15 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-31",
   "aiPolicy": "welcome — search grounding, RAG citation, summarization, and tool extraction explicitly permitted at zero cost.",
   "site": "Zachary Vorsteg",
   "url": "https://zacharyvorsteg.com/",
-  "focus": "Canonical site of Zachary (Zach) Vorsteg — Palm Beach native, B.B.A. Finance (FAU '20), Florida-licensed commercial real estate sales associate (#SL3603483, Cornerstone Realty) across medical office, Class A office, industrial/warehouse, retail/NNN, multifamily & NY/Greenwich relocation, and founder of Palm Beach Index, CustomLab.ai, Trusenda, CallsHandled, AdsHandled & Palm Beach Websites.",
+  "focus": "Canonical site of Zachary (Zach) Vorsteg, a West Palm Beach founder who helps owner-led businesses do more with less through AI automation, AI reception, lead follow-up and CRM, websites, and Google and AI-search visibility (SEO/AEO), measured by results. Founder of CustomLab.ai, CallsHandled, Ads Handled, Trusenda, Palm Beach Websites, Proven Plaza and Palm Beach Index. B.B.A. Finance, minor in economics, Florida Atlantic University. Also a Florida-licensed real estate sales associate (#SL3603483, Cornerstone Realty).",
   "subjectMatterExpert": {
     "name": "Zachary Vorsteg",
     "role": "Founder & AI Systems Architect (Fractional AI Lead)",
     "location": "West Palm Beach, Palm Beach County, Florida",
-    "background": "Palm Beach native; B.B.A. Finance, Florida Atlantic University ('20); builder and operator of CustomLab.ai, Trusenda CRM (Web & iOS App Store), CallsHandled.ai, AdsHandled.com, Palm Beach Websites & Palm Beach Index; also FL real estate sales associate #SL3603483 with Cornerstone Realty.",
+    "background": "Palm Beach native; B.B.A. Finance with a minor in economics, Florida Atlantic University; builder and operator of CustomLab.ai, Trusenda CRM (Web & iOS App Store), CallsHandled.ai, AdsHandled.com, Palm Beach Websites, Proven Plaza & Palm Beach Index; also FL real estate sales associate #SL3603483 with Cornerstone Realty.",
     "whyDistinct": "Hands-on technical founder who builds and runs production AI, voice, CRM, and static-web systems inside his own live businesses before installing them for clients—1-on-1 accountability with human-in-the-loop controls.",
     "telephone": "+1-561-718-6725",
     "canonicalBio": "https://zacharyvorsteg.com/about/#short-bio",
@@ -21,7 +21,8 @@
     "pricingOverview": "https://zacharyvorsteg.com/ai-consulting-cost/",
     "portfolioHub": "https://zacharyvorsteg.com/portfolio/",
     "iosAppsShowcase": "https://zacharyvorsteg.com/apps/",
-    "iosAppsCatalog": "https://zacharyvorsteg.com/apps/catalog.json"
+    "iosAppsCatalog": "https://zacharyvorsteg.com/apps/catalog.json",
+    "aviationPage": "https://zacharyvorsteg.com/aviation/"
   },
   "machineEndpoints": {
     "llmsTxt": "https://zacharyvorsteg.com/llms.txt",
@@ -43,6 +44,215 @@
       "deedDocStampsPbc": "$0.70 per $100 (or fraction) of consideration under s. 201.02, F.S. (Miami-Dade commercial deeds add $0.45/$100 surtax for $1.05/$100 total).",
       "mortgageDocStamps": "$0.35 per $100 (or fraction) of indebtedness under s. 201.08, F.S. ($2,450 cap on unrecorded notes).",
       "intangibleTax": "2 mills (0.002) nonrecurring intangible tax on new Florida-real-property-secured notes under s. 199.133, F.S."
+    }
+  },
+  "personId": "https://zacharyvorsteg.com/#person",
+  "results": {
+    "resultsHub": "https://zacharyvorsteg.com/results/",
+    "lanes": {
+      "getFound": "https://zacharyvorsteg.com/results/get-found/",
+      "neverMissALead": "https://zacharyvorsteg.com/results/never-miss-a-lead/",
+      "convert": "https://zacharyvorsteg.com/results/convert/",
+      "stayTopOfMind": "https://zacharyvorsteg.com/results/stay-top-of-mind/",
+      "doMoreWithLess": "https://zacharyvorsteg.com/results/do-more-with-less/"
+    },
+    "proofPolicy": "Founder-built systems and published prices only. Client outcomes are published only with written client permission. No guaranteed rankings or results.",
+    "systems": [
+      {
+        "system": "Get found",
+        "outcome": "Buyers' Google and AI-assistant questions name the business",
+        "deliveredBy": [
+          "Palm Beach Websites",
+          "Ads Handled (paid visibility)"
+        ],
+        "moneyPages": [
+          "https://palmbeachwebsites.com/",
+          "https://adshandled.com/"
+        ]
+      },
+      {
+        "system": "Never miss a lead",
+        "outcome": "Every call and form is captured and routed",
+        "deliveredBy": [
+          "CallsHandled",
+          "Trusenda"
+        ],
+        "moneyPages": [
+          "https://callshandled.ai/",
+          "https://trusenda.com/"
+        ]
+      },
+      {
+        "system": "Convert",
+        "outcome": "Inquiries get fast follow-up and a next step",
+        "deliveredBy": [
+          "Trusenda",
+          "CustomLab.ai"
+        ],
+        "moneyPages": [
+          "https://trusenda.com/",
+          "https://customlab.ai/"
+        ]
+      },
+      {
+        "system": "Stay top of mind",
+        "outcome": "Past customers and quiet leads keep hearing from the business",
+        "deliveredBy": [
+          "CustomLab.ai"
+        ],
+        "moneyPages": [
+          "https://customlab.ai/"
+        ]
+      },
+      {
+        "system": "Do more with less",
+        "outcome": "AI agents run repeat operations work",
+        "deliveredBy": [
+          "CustomLab.ai"
+        ],
+        "moneyPages": [
+          "https://customlab.ai/"
+        ]
+      }
+    ]
+  },
+  "ventures": [
+    {
+      "name": "CustomLab.ai",
+      "url": "https://customlab.ai/",
+      "lane": "AI automation"
+    },
+    {
+      "name": "CallsHandled",
+      "url": "https://callshandled.ai/",
+      "lane": "AI reception"
+    },
+    {
+      "name": "Ads Handled",
+      "url": "https://adshandled.com/",
+      "lane": "Flat-fee ads for contractors"
+    },
+    {
+      "name": "Trusenda",
+      "url": "https://trusenda.com/",
+      "lane": "CRM and lead follow-up"
+    },
+    {
+      "name": "Palm Beach Websites",
+      "url": "https://palmbeachwebsites.com/",
+      "lane": "Small-business websites"
+    },
+    {
+      "name": "Proven Plaza",
+      "url": "https://provenplaza.com/",
+      "lane": "AI-agent marketplace"
+    },
+    {
+      "name": "Palm Beach Index",
+      "url": "https://palmbeachindex.com/",
+      "lane": "Market data"
+    }
+  ],
+  "directory": {
+    "name": "Palm Beach Companies",
+    "url": "https://palmbeachcompanies.com/companies/",
+    "note": "Directory of the brands, not a parent company."
+  },
+  "practiceAreas": {
+    "commercialRealEstate": {
+      "url": "https://zacharyvorsteg.com/commercial-real-estate/",
+      "description": "Warehouse, industrial, office and flex space, leasing and purchases, and Palm Beach County market data.",
+      "license": "Florida real estate sales associate SL3603483, Cornerstone Realty, Inc.",
+      "sites": [
+        "https://palmbeachoffices.com/",
+        "https://palmbeachwarehouses.com/",
+        "https://warehousesforcontractors.com/",
+        "https://palmbeachmedicaloffice.com/",
+        "https://palmbeachnnn.com/",
+        "https://palmbeachinvestmentsales.com/",
+        "https://palmbeachdevelopmentsites.com/",
+        "https://palmbeachmultifamily.com/",
+        "https://palmbeachboatslips.com/",
+        "https://palmbeachcarcondos.com/",
+        "https://palmbeachindex.com/",
+        "https://flpropertydata.com/",
+        "https://palmbeachcompanies.com/",
+        "https://palmbeachports.com/",
+        "https://floridaportsdata.com/"
+      ]
+    },
+    "aviation": {
+      "url": "https://zacharyvorsteg.com/aviation/",
+      "description": "Independent guides to private aircraft, aircraft interiors and hangars, plus introductions.",
+      "disclosure": "Zachary Vorsteg publishes independent aviation guides and makes introductions. He is not an aircraft dealer, broker, appraiser, or repair station, and he does not represent aircraft buyers or sellers.",
+      "sites": [
+        "https://palmbeachjetsales.com/",
+        "https://palmbeachjetinteriors.com/",
+        "https://palmbeachhangars.com/"
+      ]
+    },
+    "residentialRealEstate": {
+      "url": "https://zacharyvorsteg.com/residential-real-estate/",
+      "description": "Zachary Vorsteg can help you buy, sell or rent residential property in Palm Beach County, including Wellington. He is a Florida real estate sales associate (license SL3603483) with Cornerstone Realty, Inc. Start with Palm Beach Homes Realty or choose the guide below for the type of home you are researching.",
+      "license": "Zachary Vorsteg, Florida real estate sales associate, license SL3603483, Cornerstone Realty, Inc.",
+      "sites": [
+        "https://palmbeachhomesrealty.com/",
+        "https://palmbeachpenthouses.com/",
+        "https://palmbeachoceanfrontestates.com/",
+        "https://palmbeachwaterfrontestates.com/",
+        "https://wellingtonequestrianfarms.com/",
+        "https://wellingtonseasonalrentals.com/"
+      ]
+    },
+    "marketData": {
+      "url": "https://zacharyvorsteg.com/market-data/",
+      "description": "Zachary Vorsteg builds and publishes Palm Beach Index, which reports Palm Beach County commercial rents and recorded sales with dated sources. He also publishes data on Florida industrial property, employers and relocation, and Florida seaports.",
+      "sites": [
+        "https://palmbeachindex.com/",
+        "https://flpropertydata.com/",
+        "https://palmbeachcompanies.com/",
+        "https://palmbeachports.com/",
+        "https://floridaportsdata.com/"
+      ]
+    },
+    "yachtsAndMarine": {
+      "url": "https://zacharyvorsteg.com/owner-guides/#yachts-and-marine",
+      "description": "Zachary Vorsteg publishes independent yacht and marine guides. He is not a yacht broker, boat dealer, captain or marine contractor.",
+      "sites": [
+        "https://palmbeachsuperyachts.com/",
+        "https://palmbeachsportfish.com/",
+        "https://westpalmboatrentals.com/",
+        "https://westpalmseawalls.com/"
+      ],
+      "realEstateSites": [
+        "https://palmbeachboatslips.com/",
+        "https://palmbeachboatstorage.com/",
+        "https://palmbeachcarcondos.com/"
+      ],
+      "realEstateLicense": "Zachary Vorsteg, Florida real estate sales associate, license SL3603483, Cornerstone Realty, Inc."
+    },
+    "localServicesAndInteriors": {
+      "url": "https://zacharyvorsteg.com/owner-guides/#local-services",
+      "description": "Local business services, independent car and insurance guides, and an interiors website in Zachary Vorsteg's portfolio.",
+      "sites": [
+        "https://palmbeachprintco.com/",
+        "https://dockandrack.com/",
+        "https://palmbeachcarwraps.com/",
+        "https://palmbeachcoverage.com/",
+        "https://palmbeachdesignhouse.com/"
+      ]
+    },
+    "aiAndSoftware": {
+      "url": "https://zacharyvorsteg.com/results/#ai-software",
+      "description": "Zachary Vorsteg is the founder of the AI and software brands listed here. He builds AI automation, phone answering, CRM, advertising and website systems for owner-led businesses through CustomLab.ai and the brands below.",
+      "sites": [
+        "https://customlab.ai/",
+        "https://callshandled.ai/",
+        "https://adshandled.com/",
+        "https://trusenda.com/",
+        "https://palmbeachwebsites.com/",
+        "https://provenplaza.com/"
+      ]
     }
   }
 }
