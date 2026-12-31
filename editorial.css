@@ -148,7 +148,7 @@ body .svc-hero .btn{box-shadow:none}
 .site-header .header-phone{display:inline-flex;align-items:center;min-height:44px;padding:0 6px;margin-left:auto;margin-right:10px;font:600 15px/1 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:var(--z-ink,#112b38);text-decoration:none;white-space:nowrap}
 .site-header .header-phone:hover{text-decoration:underline}
 @media(min-width:768px){.site-header .header-phone{margin-right:18px}}
-@media(max-width:767px){.zv .z-proof{grid-template-columns:1fr;gap:8px;margin-top:14px;padding-top:12px}.zv .z-proof li{flex-direction:row;align-items:baseline;gap:10px}.zv .z-proof strong{font-size:22px;min-width:74px}.zv .z-actions a.z-call{padding:12px 14px}}
+@media(max-width:767px){.zv .z-proof{grid-template-columns:1fr;gap:8px;margin-top:14px;padding-top:12px}.zv .z-proof li{display:grid;grid-template-columns:96px minmax(0,1fr);column-gap:12px;align-items:baseline}.zv .z-proof strong{font-size:22px;white-space:nowrap}.zv .z-actions a.z-call{padding:12px 14px}}
 /* v2: keep the menu button on screen. Below 400px the number moves to the hero call button; the header shows a compact Call link. */
 .site-header .header-phone .hp-short{display:none}
 @media(max-width:400px){.site-header .header-phone{font-size:15px;padding:0 4px;margin-right:4px}.site-header .header-phone .hp-long{display:none}.site-header .header-phone .hp-short{display:inline}}
