@@ -118,6 +118,55 @@
   status = 301
   force = true
 
+# App-dev buyer URLs that previously 404'd now resolve to the owner page.
+[[redirects]]
+  from = "/ios-app-development/"
+  to = "/ios-app-developer/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ios-app-development"
+  to = "/ios-app-developer/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/app-development/"
+  to = "/ios-app-developer/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/app-development"
+  to = "/ios-app-developer/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/hire-app-developer/"
+  to = "/ios-app-developer/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/hire-app-developer"
+  to = "/ios-app-developer/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ios-apps/"
+  to = "/apps/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ios-apps"
+  to = "/apps/"
+  status = 301
+  force = true
+
 # /apps and /apps/ share the canonical directory document.
 # Do not add a slash-only redirect: Netlify normalizes these paths before rules.
 

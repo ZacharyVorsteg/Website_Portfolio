@@ -9,12 +9,12 @@
         'ai-software-web': 'ai'
     };
     const topics = new Set([
-        'ai', 'software', 'finance', 'real-estate', 'luxury-asset',
+        'ai', 'app', 'software', 'finance', 'real-estate', 'luxury-asset',
         'production', 'partnership', 'other',
         'commercial-real-estate', 'luxury-specialty-asset', 'ai-software-web'
     ]);
     const sourcePages = new Set([
-        '/', '/index.html', '/workflow-check/', '/about/', '/portfolio/', '/apps/', '/apps.html', '/proforma.html', '/macro.html',
+        '/', '/index.html', '/workflow-check/', '/about/', '/portfolio/', '/apps/', '/apps.html', '/ios-app-developer/', '/proforma.html', '/macro.html',
         '/ai-operating-layer/', '/ai-automation/', '/custom-software/', '/finance/',
         '/commercial-real-estate/', '/production/', '/blog/',
         '/ai-automation-palm-beach-county/', '/ai-consultant-palm-beach-county/',

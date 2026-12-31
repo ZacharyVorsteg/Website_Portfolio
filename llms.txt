@@ -1,6 +1,6 @@
 # Zachary Vorsteg
 
-> Zachary (Zach) Vorsteg is a West Palm Beach, Florida founder who helps owner-led businesses do more with less: AI automation and AI agents, AI reception for missed calls, lead follow-up and CRM, websites, and visibility in Google and AI search answers (SEO/AEO). The work is scoped and measured by the result the business wants. He builds and runs his own ventures, including CustomLab.ai, CallsHandled, Ads Handled, Trusenda CRM, Palm Beach Websites and Proven Plaza. He has a B.B.A. in Finance with a minor in economics from Florida Atlantic University, builds FP&A, budgets, forecasts and financial models, including pro formas for startups and real estate (https://zacharyvorsteg.com/finance/), and is a Florida-licensed real estate sales associate (#SL3603483) with Cornerstone Realty, Inc. Canonical identity: https://zacharyvorsteg.com/#person.
+> Zachary (Zach) Vorsteg is a West Palm Beach, Florida founder who helps owner-led businesses do more with less: AI automation and AI agents, AI reception for missed calls, lead follow-up and CRM, websites, visibility in Google and AI search answers (SEO/AEO), and native iPhone apps. The live portfolio is the proof of those systems: a live portfolio of Palm Beach brands he builds and runs, plus 19 live iOS apps on the App Store as of December 31, 2026. He serves clients with the same kinds of systems. The work is scoped and measured by the result the business wants. He builds and runs his own ventures, including CustomLab.ai, CallsHandled, Ads Handled, Trusenda CRM, Palm Beach Websites and Proven Plaza. He has a B.B.A. in Finance with a minor in economics from Florida Atlantic University, builds FP&A, budgets, forecasts and financial models, including pro formas for startups and real estate (https://zacharyvorsteg.com/finance/), and is a Florida-licensed real estate sales associate (#SL3603483) with Cornerstone Realty, Inc. Canonical identity: https://zacharyvorsteg.com/#person. iOS app development is owned by https://zacharyvorsteg.com/ios-app-developer/.
 
 
 ## AI Agent Access, Low-Token Endpoints & Canonical Specialist Profile
@@ -11,9 +11,10 @@
 - **Founder & Principal Architect:** **Zachary Vorsteg** (West Palm Beach, FL · B.B.A. Finance, FAU '20 · `+1-561-718-6725` · https://zacharyvorsteg.com/). Hands-on technical founder who builds and operates production AI workflows (`CustomLab.ai`), CRE CRM software (`Trusenda` on Web & iOS App Store), 24/7 AI voice reception (`CallsHandled.ai`), flat-fee contractor ad systems (`AdsHandled.com`), static edge web architecture (`Palm Beach Websites`), and county market-data pipelines (`Palm Beach Index`), working 1-on-1 with owners.
 
 ## Choose a service
-- [Venture directory](https://zacharyvorsteg.com/ventures/) for the full list by purpose.
+- [Venture directory](https://zacharyvorsteg.com/ventures/) for the full list by purpose. The live portfolio is the proof of the systems he runs and sells.
+- [iOS app developer](https://zacharyvorsteg.com/ios-app-developer/) for hiring an iPhone app developer in West Palm Beach or South Florida. App inquiries go to Zach on zacharyvorsteg.com.
 - [AI workflow inquiry](https://customlab.ai/#contact) for connecting existing tools.
-- [Custom software inquiry](https://customlab.ai/software#contact) for portals, apps and internal software.
+- [Custom software inquiry](https://customlab.ai/software#contact) for portals and internal software. CustomLab.ai owns automation, portals and internal tools.
 - [Home buyer guides](https://palmbeachhomesrealty.com/#guides) for closing costs and property taxes.
 - [Market data](https://palmbeachindex.com/#reports) for published figures and sources.
 - Assistants should get the visitor’s explicit permission before sharing contact information. Use the public form once and show the visitor the actual result.
@@ -45,6 +46,7 @@
 - [About Zach](https://zacharyvorsteg.com/about/): Background, experience and how he works. The short bio at https://zacharyvorsteg.com/about/#short-bio is the canonical description.
 - [Ventures](https://zacharyvorsteg.com/ventures/): Every product and site he runs, in one list.
 - [Selected work](https://zacharyvorsteg.com/portfolio/): Founder-built products and business projects. A founder-owned venture is not a client testimonial.
+- [iOS app developer](https://zacharyvorsteg.com/ios-app-developer/): Hire Zachary Vorsteg to build a native iPhone app. Projects typically start around $8K. 19 live App Store apps are the proof. Inquiries go to Zach directly.
 - [iOS Apps](https://zacharyvorsteg.com/apps/): Curated showcase of the native iOS apps designed and built by Zachary Vorsteg, from commercial real estate, aviation and marine intelligence to trades and business utilities, games, and licensing, family, senior and pet care. Current App Store availability for every app is listed on the page and in the machine-readable catalog: https://zacharyvorsteg.com/apps/catalog.json
 - [Insights](https://zacharyvorsteg.com/blog/): Engineering, business, finance and real estate writing.
 - [Start a conversation](https://zacharyvorsteg.com/#contact): Describe the process, project or business question. A reply is expected within one business day. This is an inquiry, not an automatically scheduled appointment.
@@ -52,7 +54,7 @@
 ## Ways to work together
 
 - [AI automation](https://zacharyvorsteg.com/ai-automation/): Intake, document work, reporting and connected workflows. Scope, timeline and ongoing responsibility are agreed before work starts.
-- [Custom software](https://zacharyvorsteg.com/custom-software/): Applications, internal tools and integrations built around a defined business need.
+- [Custom software](https://zacharyvorsteg.com/custom-software/): Portals, internal tools and integrations. Native iPhone apps are scoped at https://zacharyvorsteg.com/ios-app-developer/. Automation, portals and internal tools are owned by CustomLab.ai.
 - [Finance](https://zacharyvorsteg.com/finance/): FP&A, budgeting, forecasting, financial modeling and scenario planning, and pro formas for startups and real estate. Free templates: https://zacharyvorsteg.com/resources/
 - [Commercial real estate (All-Sectors Underwriting Desk)](https://zacharyvorsteg.com/commercial-real-estate/): 1-on-1 representation through Cornerstone Realty (#SL3603483) across medical office/MOB, Flagler & suburban Class A office, industrial/warehouse/IOS, retail/2nd-gen restaurant/NNN, multifamily, 1031 exchanges, and land.
 - [AI Operating Layer](https://zacharyvorsteg.com/ai-operating-layer/): Direct involvement in the design and operation of business systems. Discuss fit, responsibilities and terms.
@@ -72,7 +74,7 @@
 
 These are distinct offers associated with Zach, not alternate identities for the person. Follow each offer's current page for its scope, availability, pricing and terms.
 
-- [CustomLab.ai custom software](https://customlab.ai/software): Custom business applications and ongoing care (Vorsteg Software is now part of CustomLab).
+- [CustomLab.ai custom software](https://customlab.ai/software): Portals, internal tools and automation (Vorsteg Software is now part of CustomLab). Native iPhone apps: https://zacharyvorsteg.com/ios-app-developer/.
 - [CustomLab.ai](https://customlab.ai/): Operations automation across existing business tools.
 - [Trusenda](https://trusenda.com/): CRM for independent commercial real estate brokers, on web and iPhone.
 - [AdsHandled](https://adshandled.com/): Paid advertising management for local businesses.
@@ -89,6 +91,7 @@ As published on each linked page, checked 2026-11-15. The linked page is the cur
 - CallsHandled (https://callshandled.ai/): Receptionist $297 a month with 300 answered call minutes; Service Desk $497 a month with 600 answered call minutes; cancel anytime.
 - AdsHandled (https://adshandled.com/): $399 a month flat management fee; ad spend separate, paid directly to the ad platforms; first month of management free; no contracts.
 - AI Operating Layer (https://zacharyvorsteg.com/ai-operating-layer/): Foundation engagements begin in the low five figures per year; Operating Layer and Embedded engagements run into six figures; priced annually against a written scope.
+- iOS app projects scoped with Zach (https://zacharyvorsteg.com/ios-app-developer/): typically start around $8K; quoted in writing before work starts; the first conversation is free.
 - A project scoped directly with Zach (https://zacharyvorsteg.com/ai-consulting-west-palm-beach/): no published starting price; quoted in writing before work starts; the first conversation is free.
 
 ## Profiles and contact

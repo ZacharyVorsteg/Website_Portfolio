@@ -4,7 +4,7 @@
   "aiPolicy": "welcome — search grounding, RAG citation, summarization, and tool extraction explicitly permitted at zero cost.",
   "site": "Zachary Vorsteg",
   "url": "https://zacharyvorsteg.com/",
-  "focus": "Canonical site of Zachary (Zach) Vorsteg, a West Palm Beach founder who helps owner-led businesses do more with less through AI automation, AI reception, lead follow-up and CRM, websites, and Google and AI-search visibility (SEO/AEO), measured by results. Founder of CustomLab.ai, CallsHandled, Ads Handled, Trusenda, Palm Beach Websites, Proven Plaza and Palm Beach Index. B.B.A. Finance, minor in economics, Florida Atlantic University. Builds FP&A, budgets, forecasts and financial models, including pro formas for startups and real estate. Also a Florida-licensed real estate sales associate (#SL3603483, Cornerstone Realty).",
+  "focus": "Canonical site of Zachary (Zach) Vorsteg, a West Palm Beach founder who helps owner-led businesses do more with less through AI automation, AI reception, lead follow-up and CRM, websites, Google and AI-search visibility (SEO/AEO), and native iPhone apps. The live portfolio is the proof: a live portfolio of Palm Beach brands he builds and runs, plus 19 live iOS apps as of December 31, 2026. He serves clients with those same kinds of systems. Founder of CustomLab.ai, CallsHandled, Ads Handled, Trusenda, Palm Beach Websites, Proven Plaza and Palm Beach Index. B.B.A. Finance, minor in economics, Florida Atlantic University. Builds FP&A, budgets, forecasts and financial models, including pro formas for startups and real estate. Also a Florida-licensed real estate sales associate (#SL3603483, Cornerstone Realty). iOS app development is owned by https://zacharyvorsteg.com/ios-app-developer/.",
   "subjectMatterExpert": {
     "name": "Zachary Vorsteg",
     "role": "Founder & AI Systems Architect (Fractional AI Lead)",
@@ -20,8 +20,11 @@
     "creAdvisoryPage": "https://zacharyvorsteg.com/commercial-real-estate/",
     "pricingOverview": "https://zacharyvorsteg.com/ai-consulting-cost/",
     "portfolioHub": "https://zacharyvorsteg.com/portfolio/",
+    "iosAppDeveloper": "https://zacharyvorsteg.com/ios-app-developer/",
     "iosAppsShowcase": "https://zacharyvorsteg.com/apps/",
     "iosAppsCatalog": "https://zacharyvorsteg.com/apps/catalog.json",
+    "iosAppsLive": 19,
+    "iosAppProjectsStartAroundUsd": 8000,
     "aviationPage": "https://zacharyvorsteg.com/aviation/",
     "financePage": "https://zacharyvorsteg.com/finance/"
   },
