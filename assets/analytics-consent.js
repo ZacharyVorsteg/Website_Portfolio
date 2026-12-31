@@ -89,7 +89,11 @@
     if (privacySignalsDenied()) return 'denied';
     try {
       const saved = JSON.parse(localStorage.getItem(key));
-      if (saved && Date.now() - saved.at >= 0 && Date.now() - saved.at < 180 * 86400000 && ['granted', 'denied'].includes(saved.value)) return saved.value;
+      /* A rejection stays until the visitor changes it or clears storage. */
+      if (saved && saved.value === 'denied') return 'denied';
+      /* Only an explicit Allow counts as stored consent; older grants without by: 'visitor' are ignored. */
+      if (saved && saved.value === 'granted' && saved.by === 'visitor' && Date.now() - saved.at >= 0 && Date.now() - saved.at < 180 * 86400000) return 'granted';
+      if (sessionStorage.getItem(key + '-default') === 'granted') return 'granted';
     } catch (_) {}
     return 'unknown';
   }
@@ -214,7 +218,7 @@
   }
   function choose(value) {
     choice = privacySignalsDenied() ? 'denied' : value;
-    try { localStorage.setItem(key, JSON.stringify({ value: choice, at: Date.now() })); } catch (_) {}
+    try { localStorage.setItem(key, JSON.stringify({ value: choice, at: Date.now(), by: 'visitor' })); if (choice === 'denied') { try { sessionStorage.removeItem(key + '-default'); } catch (_) {} } } catch (_) {}
     try { localStorage.setItem(noticeKey, '1'); } catch (_) {}
     if (choice === 'denied') {
       window[disabled] = true;
@@ -374,7 +378,7 @@
     mode = 'optout';
     choice = 'granted';
     window[disabled] = false;
-    try { localStorage.setItem(key, JSON.stringify({ value: choice, at: Date.now() })); } catch (_) {}
+    try { sessionStorage.setItem(key + '-default', 'granted'); } catch (_) {}
     start();
     showUsStrip();
   }
