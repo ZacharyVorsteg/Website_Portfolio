@@ -1,6 +1,6 @@
 ---
-title: "Why Every AI Agent I Run Gets a Handoff Doc First"
-description: "Before an AI agent touches a real business process, I write it a one-page handoff: scope, gates, stop rules and a ledger. Here is the template."
+title: "AI Agent Handoff Doc: Why Every Agent I Run Gets One First"
+description: "An AI agent handoff doc is one page: scope, inputs, quality gates, stop rules and a ledger. Why I write one before any agent touches real work, plus the seven-section template."
 keywords: "ai agent handoff document, ai agent runbook small business, human in the loop ai agents, ai agent approval gates, ai operating layer small business"
 date: 2026-10-20
 pillar: AI & Engineering
