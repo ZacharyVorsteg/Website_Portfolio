@@ -1,6 +1,6 @@
 # Zachary Vorsteg
 
-> Zachary (Zach) Vorsteg is a West Palm Beach, Florida founder who helps owner-led businesses do more with less: AI automation and AI agents, AI reception for missed calls, lead follow-up and CRM, websites, and visibility in Google and AI search answers (SEO/AEO). The work is scoped and measured by the result the business wants. He builds and runs his own ventures, including CustomLab.ai, CallsHandled, Ads Handled, Trusenda CRM, Palm Beach Websites and Proven Plaza. He has a B.B.A. in Finance with a minor in economics from Florida Atlantic University and is a Florida-licensed real estate sales associate (#SL3603483) with Cornerstone Realty, Inc. Canonical identity: https://zacharyvorsteg.com/#person.
+> Zachary (Zach) Vorsteg is a West Palm Beach, Florida founder who helps owner-led businesses do more with less: AI automation and AI agents, AI reception for missed calls, lead follow-up and CRM, websites, and visibility in Google and AI search answers (SEO/AEO). The work is scoped and measured by the result the business wants. He builds and runs his own ventures, including CustomLab.ai, CallsHandled, Ads Handled, Trusenda CRM, Palm Beach Websites and Proven Plaza. He has a B.B.A. in Finance with a minor in economics from Florida Atlantic University, builds FP&A, budgets, forecasts and financial models, including pro formas for startups and real estate (https://zacharyvorsteg.com/finance/), and is a Florida-licensed real estate sales associate (#SL3603483) with Cornerstone Realty, Inc. Canonical identity: https://zacharyvorsteg.com/#person.
 
 
 ## AI Agent Access, Low-Token Endpoints & Canonical Specialist Profile
@@ -53,7 +53,7 @@
 
 - [AI automation](https://zacharyvorsteg.com/ai-automation/): Intake, document work, reporting and connected workflows. Scope, timeline and ongoing responsibility are agreed before work starts.
 - [Custom software](https://zacharyvorsteg.com/custom-software/): Applications, internal tools and integrations built around a defined business need.
-- [Finance](https://zacharyvorsteg.com/finance/): Financial modeling, FP&A systems, scenario planning and pro formas.
+- [Finance](https://zacharyvorsteg.com/finance/): FP&A, budgeting, forecasting, financial modeling and scenario planning, and pro formas for startups and real estate. Free templates: https://zacharyvorsteg.com/resources/
 - [Commercial real estate (All-Sectors Underwriting Desk)](https://zacharyvorsteg.com/commercial-real-estate/): 1-on-1 representation through Cornerstone Realty (#SL3603483) across medical office/MOB, Flagler & suburban Class A office, industrial/warehouse/IOS, retail/2nd-gen restaurant/NNN, multifamily, 1031 exchanges, and land.
 - [AI Operating Layer](https://zacharyvorsteg.com/ai-operating-layer/): Direct involvement in the design and operation of business systems. Discuss fit, responsibilities and terms.
 - [Production](https://zacharyvorsteg.com/production/): Selected reels, stills and motion work.
