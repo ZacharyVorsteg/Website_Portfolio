@@ -282,5 +282,115 @@
       "threeStatementModel": "https://zacharyvorsteg.com/financial_statements-Template.xlsx",
       "maModel": "https://zacharyvorsteg.com/MA_Model_Template.xlsx"
     }
-  }
+  },
+  "iosAppPages": [
+    {
+      "name": "Palm Beach Websites",
+      "url": "https://zacharyvorsteg.com/apps/palmbeachwebsites/",
+      "query": "website inquiry app for client teams",
+      "appStoreId": "6811746347"
+    },
+    {
+      "name": "Ads Handled",
+      "url": "https://zacharyvorsteg.com/apps/adshandled/",
+      "query": "campaign lead app for local businesses",
+      "appStoreId": "6797348579"
+    },
+    {
+      "name": "Warehouse & Rack Spec Calc",
+      "url": "https://zacharyvorsteg.com/apps/warehouserackspec/",
+      "query": "warehouse rack calculator app",
+      "appStoreId": "6852599798"
+    },
+    {
+      "name": "FL Site & Pour Calc",
+      "url": "https://zacharyvorsteg.com/apps/flsitepourcalc/",
+      "query": "concrete pour calculator app",
+      "appStoreId": "6852614629"
+    },
+    {
+      "name": "Boat Logbook: Service & Fuel",
+      "url": "https://zacharyvorsteg.com/apps/yachtmaintfuel/",
+      "query": "boat maintenance log app",
+      "appStoreId": "6852649166"
+    },
+    {
+      "name": "SpanLedger: LiDAR Site Measure",
+      "url": "https://zacharyvorsteg.com/apps/clearspanlidar/",
+      "query": "lidar measuring app for iphone",
+      "appStoreId": "6852959350"
+    },
+    {
+      "name": "SiteMemo: Voice Field Report",
+      "url": "https://zacharyvorsteg.com/apps/sitememo/",
+      "query": "voice site inspection app",
+      "appStoreId": "6852959991"
+    },
+    {
+      "name": "Home Care & Warranty Log",
+      "url": "https://zacharyvorsteg.com/apps/homemaintlog/",
+      "query": "home maintenance log app",
+      "appStoreId": "6852707589"
+    },
+    {
+      "name": "SpanBeacon: BLE & NFC Assets",
+      "url": "https://zacharyvorsteg.com/apps/fieldlinkble/",
+      "query": "bluetooth asset tag app",
+      "appStoreId": "6852960336"
+    },
+    {
+      "name": "Marina & Yacht Club Tycoon",
+      "url": "https://zacharyvorsteg.com/apps/marinayachttycoon/",
+      "query": "marina tycoon game for iphone",
+      "appStoreId": "6852683621"
+    },
+    {
+      "name": "Private Jet & FBO Tycoon",
+      "url": "https://zacharyvorsteg.com/apps/privatejettycoon/",
+      "query": "private jet tycoon game",
+      "appStoreId": "6852720402"
+    },
+    {
+      "name": "Large Print Mahjong Puzzles",
+      "url": "https://zacharyvorsteg.com/apps/seniormahjong/",
+      "query": "large print mahjong app",
+      "appStoreId": "6852740635"
+    },
+    {
+      "name": "HarborDrift 3D",
+      "url": "https://zacharyvorsteg.com/apps/harbordrift3d/",
+      "query": "boat docking game for iphone",
+      "appStoreId": "6852960230"
+    },
+    {
+      "name": "RealtyDrill: Real Estate Exam",
+      "url": "https://zacharyvorsteg.com/apps/realtydrill/",
+      "query": "real estate exam prep app",
+      "appStoreId": "6852827970"
+    },
+    {
+      "name": "AxleDrill: CDL Permit Prep",
+      "url": "https://zacharyvorsteg.com/apps/axledrill/",
+      "query": "CDL permit prep app",
+      "appStoreId": "6852832157"
+    },
+    {
+      "name": "CivicsDrill: Citizenship Test",
+      "url": "https://zacharyvorsteg.com/apps/civicsdrill/",
+      "query": "citizenship test app",
+      "appStoreId": "6852775105"
+    },
+    {
+      "name": "VetSatchel: Pet Vaccine & Meds",
+      "url": "https://zacharyvorsteg.com/apps/vetbinder/",
+      "query": "pet vaccine reminder app",
+      "appStoreId": "6852775609"
+    },
+    {
+      "name": "VitaReady: Vitals & Live Timer",
+      "url": "https://zacharyvorsteg.com/apps/pulseguard/",
+      "query": "daily readiness score app",
+      "appStoreId": "6852959972"
+    }
+  ]
 }

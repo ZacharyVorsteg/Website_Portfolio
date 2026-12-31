@@ -1,0 +1,496 @@
+{
+  "pages": [
+    {
+      "slug": "palmbeachwebsites",
+      "appStoreId": "6811746347",
+      "name": "Palm Beach Websites",
+      "query": "website inquiry app for client teams",
+      "title": "Website Inquiry App | Zachary Vorsteg",
+      "meta": "A free iPhone app for Palm Beach Websites client teams to view inquiries, assign follow-ups, and add notes. Invitation required.",
+      "h1": "Website inquiry app for client teams",
+      "answer": "Palm Beach Websites is a free iPhone companion for existing client teams. With an invitation, a team can view inquiries in a private workspace, filter them by status, assign teammates, and schedule follow-ups.",
+      "who": "It is for Palm Beach Websites clients who need to answer website inquiries from an iPhone. It is not a public signup app.",
+      "features": [
+        "View inquiries in a private business workspace",
+        "Search and filter leads by status",
+        "Assign teammates and schedule follow-ups",
+        "Add notes and log call outcomes",
+        "Read previously loaded leads when offline",
+        "A fictional sample workspace works without an account"
+      ],
+      "pricing": "Free. There are no purchases in the app. Access requires an invitation from Palm Beach Websites.",
+      "privacyUrl": "https://palmbeachwebsites.com/privacy/",
+      "supportUrl": "https://palmbeachwebsites.com/",
+      "ownerLead": "This app was built by Zachary Vorsteg. His app work is described on the",
+      "faqs": [
+        { "q": "Who can use the Palm Beach Websites app?", "a": "Existing client teams, after an invitation. A sample workspace lets someone look around without an account." },
+        { "q": "Does the app cost anything?", "a": "No. The store listing says the app is free and has no in-app purchases." },
+        { "q": "Where do I get support?", "a": "Support is handled through palmbeachwebsites.com." }
+      ]
+    },
+    {
+      "slug": "adshandled",
+      "appStoreId": "6797348579",
+      "name": "Ads Handled",
+      "query": "campaign lead app for local businesses",
+      "title": "Campaign Lead App | Zachary Vorsteg",
+      "meta": "The Ads Handled iPhone app shows campaign leads as they arrive, with one-tap callback, a simple pipeline, and follow-up reminders.",
+      "h1": "Campaign lead app for local businesses",
+      "answer": "The Ads Handled app is where campaign leads land. A new lead appears with the name, phone number, and what the person needs, and one tap starts the callback.",
+      "who": "It is for Ads Handled clients who want campaign leads on an iPhone. The advertising service itself is described on adshandled.com.",
+      "features": [
+        "Live lead feed with push notifications",
+        "One-tap callback from the phone number",
+        "Pipeline stages from new through won or lost",
+        "Follow-up reminders",
+        "Call history and notes on each lead",
+        "Each client sees only that business's leads"
+      ],
+      "pricing": "The App Store lists the app as free. The listing does not describe an in-app purchase. The app is for Ads Handled clients.",
+      "privacyUrl": "https://adshandled.com/privacy",
+      "supportUrl": "https://adshandled.com/",
+      "ownerLead": "This app was built by Zachary Vorsteg. His app work is described on the",
+      "faqs": [
+        { "q": "What does the Ads Handled app do?", "a": "It shows campaign leads as they arrive, lets the client call back, and tracks each lead from new to won." },
+        { "q": "Is the app only for Ads Handled clients?", "a": "Yes. The store listing says the app is for Ads Handled clients." },
+        { "q": "Where is support?", "a": "Support is on adshandled.com." }
+      ]
+    },
+    {
+      "slug": "warehouserackspec",
+      "appStoreId": "6852599798",
+      "name": "Warehouse & Rack Spec Calc",
+      "query": "warehouse rack calculator app",
+      "title": "Warehouse Rack Calculator App",
+      "meta": "Plan pallet rack layouts, dock boards, and yard ramps on iPhone. Free to download, with an optional Warehouse Rack Pro subscription.",
+      "h1": "Warehouse rack calculator app",
+      "answer": "Warehouse & Rack Spec Calc is an iPhone planning tool for pallet rack layouts, dock-board and yard-ramp checks, and clear-height notes. Results are planning estimates, not an engineering design.",
+      "who": "It is for warehouse tenants, operators, contractors, and industrial brokers who need a first layout check before a stamped design.",
+      "features": [
+        "GMA, Euro EPAL, drum, or custom pallets",
+        "Selective, double-deep, drive-in, and push-back rack",
+        "Dock board and yard ramp grade and capacity checks",
+        "Clear height and illustrative move-in cost notes",
+        "Save up to 2 specs on the free tier",
+        "Pro adds unlimited specs, comparison, and a PDF spec sheet"
+      ],
+      "pricing": "Free to download. Up to 2 saved specs are free. Warehouse Rack Pro is $14.99 per month or $119.99 per year. Prices are in US dollars and may vary by country.",
+      "privacyUrl": "/warehouserackspec/privacy",
+      "supportUrl": "/warehouserackspec/support",
+      "ownerLead": "This app was built by Zachary Vorsteg. His app work is described on the",
+      "faqs": [
+        { "q": "Is this a warehouse rack calculator?", "a": "Yes. It plans pallet positions, rack type, and related dock and ramp checks on iPhone." },
+        { "q": "What does Pro cost?", "a": "Warehouse Rack Pro is $14.99 per month or $119.99 per year, as stated on the current App Store listing." },
+        { "q": "Can I use the result as an engineering design?", "a": "No. The listing says the figures are planning estimates and should be verified with the manufacturer, a professional engineer, and the authority having jurisdiction." }
+      ]
+    },
+    {
+      "slug": "flsitepourcalc",
+      "appStoreId": "6852614629",
+      "name": "FL Site & Pour Calc",
+      "query": "concrete pour calculator app",
+      "title": "Concrete Pour Calculator App",
+      "meta": "Estimate concrete yardage, rebar, mesh, and ramp slope on iPhone. Free to download, with an optional Site and Pour Pro subscription.",
+      "h1": "Concrete pour calculator app",
+      "answer": "FL Site & Pour Calc estimates concrete cubic yards, truck loads, rebar, mesh, and ramp slope for site work. The figures are planning estimates.",
+      "who": "It is for contractors and site teams who want a first concrete and site-work check on an iPhone, offline.",
+      "features": [
+        "Slabs, footings, piers, and thickened edges",
+        "Waste buffer and ready-mix truck loads",
+        "Rebar grids and welded wire mesh",
+        "Curb, gutter, and ramp slope checks",
+        "Save up to 2 pours on the free tier"
+      ],
+      "pricing": "Free to download. Up to 2 saved pours are free. FL Site & Pour Pro is $14.99 per month or $119.99 per year. Prices are in US dollars and may vary by country.",
+      "privacyUrl": "/flsitepourcalc/privacy",
+      "supportUrl": "/flsitepourcalc/support",
+      "ownerLead": "This app was built by Zachary Vorsteg. His app work is described on the",
+      "faqs": [
+        { "q": "Does the app estimate concrete yardage?", "a": "Yes. It totals cubic yards, truck loads, and bag equivalents for the elements you enter." },
+        { "q": "What does Pro cost?", "a": "FL Site & Pour Pro is $14.99 per month or $119.99 per year on the current App Store listing." },
+        { "q": "Does it work offline?", "a": "Yes. The store listing describes it as an offline planning calculator." }
+      ]
+    },
+    {
+      "slug": "yachtmaintfuel",
+      "appStoreId": "6852649166",
+      "name": "Boat Logbook: Service & Fuel",
+      "query": "boat maintenance log app",
+      "title": "Boat Maintenance Log App",
+      "meta": "Keep engine hours, service, fuel, and boat papers in one iPhone logbook. One boat is free. Pro adds reminders, documents, and a resale PDF.",
+      "h1": "Boat maintenance log app",
+      "answer": "Boat Logbook: Service & Fuel keeps engine hours, service, fuel, and papers for a boat in one iPhone logbook. One boat with basic logs is free. The App Store listing for this App Store ID may still show the previous name until the current update is approved.",
+      "who": "It is for boat owners, captains, and small fleets who need a service and fuel history, including center consoles, sportfish boats, and yachts.",
+      "features": [
+        "Engine hour logs, with more than one engine per boat",
+        "Service intervals by hours, months, or both",
+        "Fuel fill log with cost per hour and per nautical mile",
+        "Registration, insurance, warranty, and receipt records",
+        "Service history PDF for resale",
+        "iCloud sync so a phone change does not wipe the history"
+      ],
+      "pricing": "Free for one boat with basic service and fuel logs. Yacht Maint Pro is $4.99 per month, $39.99 per year with a 7-day free trial, or $99.99 as a one-time lifetime purchase. Prices are in US dollars and may vary by country.",
+      "privacyUrl": "/yachtmaintfuel/privacy",
+      "supportUrl": "/yachtmaintfuel/support",
+      "ownerLead": "This app was built by Zachary Vorsteg. His app work is described on the",
+      "faqs": [
+        { "q": "Is this a boat maintenance log app?", "a": "Yes. It keeps engine hours, service, fuel, and boat papers in one logbook." },
+        { "q": "What does Pro cost?", "a": "The current store metadata lists Pro at $4.99 per month, $39.99 per year with a 7-day free trial, or $99.99 lifetime." },
+        { "q": "Is it for navigation?", "a": "No. The store copy says it is a planning estimate, not for marine navigation or survey decisions." }
+      ]
+    },
+    {
+      "slug": "clearspanlidar",
+      "appStoreId": "6852959350",
+      "name": "SpanLedger: LiDAR Site Measure",
+      "query": "lidar measuring app for iphone",
+      "title": "LiDAR Measuring App for iPhone",
+      "meta": "Measure spans, clear heights, and floor area on iPhone, then export a PDF. Two projects are free. SpanLedger Pro unlocks unlimited projects.",
+      "h1": "LiDAR measuring app for iPhone",
+      "answer": "SpanLedger measures spans, clear heights, bay spacing, and floor area on iPhone, then puts the result in a PDF. LiDAR is used on iPhones that have it. Measurements are for planning, not a survey.",
+      "who": "It is for brokers, inspectors, and contractors who need a field measurement and a clearance check for a warehouse, hangar, or marina slip.",
+      "features": [
+        "Point-to-point spans and clear heights",
+        "Floor area, perimeter, and column bay spacing",
+        "Blueprint mode and typed laser distances",
+        "Hangar, boat slip, and warehouse clearance checks",
+        "One-page summary PDF on the free tier",
+        "Two projects free; Pro removes that limit"
+      ],
+      "pricing": "Free to download. Two projects and a one-page summary PDF are free. SpanLedger Pro is $14.99 per month or $119.99 per year. Prices are in US dollars and may vary by country.",
+      "privacyUrl": "/clearspanlidar/privacy",
+      "supportUrl": "/clearspanlidar/support",
+      "ownerLead": "This app was built by Zachary Vorsteg. His app work is described on the",
+      "faqs": [
+        { "q": "Does SpanLedger use LiDAR?", "a": "Yes, on iPhones that have a LiDAR scanner. Other supported iPhones use camera tracking." },
+        { "q": "What does Pro cost?", "a": "SpanLedger Pro is $14.99 per month or $119.99 per year on the current App Store listing." },
+        { "q": "Is a SpanLedger measurement a survey?", "a": "No. The listing says the measurements are for field planning and should be verified with a tape or survey." }
+      ]
+    },
+    {
+      "slug": "sitememo",
+      "appStoreId": "6852959991",
+      "name": "SiteMemo: Voice Field Report",
+      "query": "voice site inspection app",
+      "title": "Voice Site Inspection App",
+      "meta": "Turn spoken or typed site notes into a punch list and deal memo on iPhone. Free to start. SiteMemo Pro adds extra export formats.",
+      "h1": "Voice site inspection app",
+      "answer": "SiteMemo turns spoken or typed site notes into a punch list, cost items, follow-ups, and a deal memo PDF, on the iPhone, with no account.",
+      "who": "It is for commercial real estate brokers, general contractors, property managers, and inspectors who walk a property and need a written report.",
+      "features": [
+        "On-device speech recognition, plus typed notes",
+        "Punch-list items with location, severity, cost, and due date",
+        "Deal takeaways such as asking price and lease terms",
+        "Site inspection and deal memo PDF",
+        "Notes stay on the device"
+      ],
+      "pricing": "Free to download. The free tier includes voice and typed capture, PDF export, and up to 3 saved reports. SiteMemo Pro is $12.99 per month or $99.99 per year. Pro adds unlimited saved reports, Markdown and JSON export, and a company header. If Pro ends, saved reports stay readable.",
+      "privacyUrl": "/sitememo/privacy",
+      "supportUrl": "/sitememo/support",
+      "ownerLead": "This app was built by Zachary Vorsteg. His app work is described on the",
+      "faqs": [
+        { "q": "Can I dictate a site inspection?", "a": "Yes. SiteMemo transcribes spoken notes and also accepts typed notes." },
+        { "q": "What does Pro cost?", "a": "SiteMemo Pro is $12.99 per month or $99.99 per year on the current App Store listing." },
+        { "q": "Does it need an account?", "a": "No. The listing says it works with no account, and notes stay on the iPhone." }
+      ]
+    },
+    {
+      "slug": "homemaintlog",
+      "appStoreId": "6852707589",
+      "name": "Home Care & Warranty Log",
+      "query": "home maintenance log app",
+      "title": "Home Maintenance Log App",
+      "meta": "Track home maintenance, warranties, and repair costs on iPhone, offline. The free tier covers seasonal tasks and up to 5 appliances.",
+      "h1": "Home maintenance log app",
+      "answer": "Home Care & Warranty Log keeps seasonal home tasks, appliance warranties, and repair costs on the iPhone, without a cloud account.",
+      "who": "It is for homeowners who want a private maintenance and warranty log instead of a spreadsheet.",
+      "features": [
+        "Seasonal maintenance presets and due-soon badges",
+        "Appliance and warranty records with expiry status",
+        "Repair cost ledger",
+        "Offline storage on the device",
+        "Care Report PDF on the Pro tier"
+      ],
+      "pricing": "Free to download. The free tier includes the seasonal tracker and up to 5 appliances or warranties. Home Care Pro is $4.99 per month or $34.99 per year.",
+      "privacyUrl": "/homemaintlog/privacy",
+      "supportUrl": "/homemaintlog/support",
+      "ownerLead": "This app was built by Zachary Vorsteg. His app work is described on the",
+      "faqs": [
+        { "q": "What can I log?", "a": "Seasonal maintenance, appliance and warranty records, and repair costs." },
+        { "q": "What does Pro cost?", "a": "Home Care Pro is $4.99 per month or $34.99 per year on the current App Store listing." },
+        { "q": "Is an account required?", "a": "No. The listing describes offline storage without a cloud account." }
+      ]
+    },
+    {
+      "slug": "fieldlinkble",
+      "appStoreId": "6852960336",
+      "name": "SpanBeacon: BLE & NFC Assets",
+      "query": "bluetooth asset tag app",
+      "title": "Bluetooth Asset Tag App",
+      "meta": "Scan Bluetooth beacons, read NFC asset tags, and keep inspections with each asset on iPhone. SpanBeacon Pro is an optional subscription.",
+      "h1": "Bluetooth asset tag app",
+      "answer": "SpanBeacon scans nearby Bluetooth Low Energy devices, reads and writes NFC asset tags, and keeps inspections and readings with each asset.",
+      "who": "It is for hangars, marinas, warehouses, and jobsites that need an equipment list tied to the hardware on site.",
+      "features": [
+        "Live list of nearby Bluetooth LE devices",
+        "GATT inspector for services and characteristics",
+        "NFC asset tag reads and NDEF writes",
+        "Inspections, readings, and a timestamped event log",
+        "Demo Bench for trying the steps without hardware"
+      ],
+      "pricing": "Free to download, with an on-screen preview. SpanBeacon Pro is $12.99 per month or $99.99 per year. Prices are in US dollars and may vary by region.",
+      "privacyUrl": "/fieldlinkble/privacy",
+      "supportUrl": "/fieldlinkble/support",
+      "ownerLead": "This app was built by Zachary Vorsteg. His app work is described on the",
+      "faqs": [
+        { "q": "Can it scan Bluetooth beacons?", "a": "Yes. It lists nearby Bluetooth Low Energy devices and can inspect their services and characteristics." },
+        { "q": "What does Pro cost?", "a": "SpanBeacon Pro is $12.99 per month or $99.99 per year on the current App Store listing." },
+        { "q": "Are the readings a calibrated measurement?", "a": "No. The listing says readings are as reported by the device and critical equipment should be verified with calibrated instruments." }
+      ]
+    },
+    {
+      "slug": "marinayachttycoon",
+      "appStoreId": "6852683621",
+      "name": "Marina & Yacht Club Tycoon",
+      "query": "marina tycoon game for iphone",
+      "title": "Marina Tycoon Game for iPhone",
+      "meta": "Build a marina and yacht club in an idle iPhone game with no ads. Harbor VIP is an optional subscription. Game cash has no real-world value.",
+      "h1": "Marina tycoon game for iPhone",
+      "answer": "Marina & Yacht Club Tycoon is an idle iPhone game about building a marina, from a sportfish pier to a yacht club. It has no ads. Game cash has no real-world value.",
+      "who": "It is for players who want a marina management game on iPhone.",
+      "features": [
+        "Six marina zones, starting with sportfish slips",
+        "Slip count, dockage rate, and fuel margin upgrades",
+        "Harbor managers who keep zones earning while you are away",
+        "No ads",
+        "Harbor VIP is optional"
+      ],
+      "pricing": "Free to download. Harbor VIP is $9.99 per month or $69.99 per year. Prices are in US dollars and may vary by country. In-game cash cannot be cashed out.",
+      "privacyUrl": "/marinayachttycoon/privacy",
+      "supportUrl": "/marinayachttycoon/support",
+      "ownerLead": "This app was built by Zachary Vorsteg. His app work is described on the",
+      "faqs": [
+        { "q": "Is this a marina tycoon game?", "a": "Yes. You build and run a marina and yacht club on iPhone." },
+        { "q": "What does Harbor VIP cost?", "a": "Harbor VIP is $9.99 per month or $69.99 per year on the current App Store listing." },
+        { "q": "Are there ads?", "a": "No. The store listing says the game has no ads." }
+      ]
+    },
+    {
+      "slug": "privatejettycoon",
+      "appStoreId": "6852720402",
+      "name": "Private Jet & FBO Tycoon",
+      "query": "private jet tycoon game",
+      "title": "Private Jet Tycoon Game",
+      "meta": "Run a private jet and FBO business in an offline iPhone game. The full loop is free. FBO Executive VIP is an optional subscription.",
+      "h1": "Private jet tycoon game",
+      "answer": "Private Jet & FBO Tycoon is an offline iPhone game about running a fixed-base operator, from ramp slots and hangars to charter routes. The complete loop is free to play.",
+      "who": "It is for players who want a private aviation business game. It is a fictional simulation, not flight training.",
+      "features": [
+        "Ramp slots, charter bays, hangars, and a fuel farm",
+        "Charter routes with fuel and handling choices",
+        "Offline play, with no account and no third-party ads",
+        "Optional FBO Executive VIP subscription"
+      ],
+      "pricing": "Free to download, and the complete FBO loop can be played for free. FBO Executive VIP is an optional monthly or annual subscription. The current App Store listing does not state the dollar price in its description; the price is shown on the App Store before purchase.",
+      "privacyUrl": "/privatejettycoon/privacy",
+      "supportUrl": "/privatejettycoon/support",
+      "ownerLead": "This app was built by Zachary Vorsteg. His app work is described on the",
+      "faqs": [
+        { "q": "Can I play the full game for free?", "a": "Yes. The store listing says the complete FBO tycoon loop can be played for free." },
+        { "q": "What does VIP include?", "a": "The listing says VIP adds higher income, a longer offline earnings cap, instant fuel refills, and no charter cooldown." },
+        { "q": "Does the game work offline?", "a": "Yes. The listing says gameplay is offline. Purchases and subscription restoration need a connection." }
+      ]
+    },
+    {
+      "slug": "seniormahjong",
+      "appStoreId": "6852740635",
+      "name": "Large Print Mahjong Puzzles",
+      "query": "large print mahjong app",
+      "title": "Large Print Mahjong App",
+      "meta": "A large-print iPhone puzzle app with Mahjong, Solitaire, Sudoku, Word Search, and a daily mini crossword. No ads, and it works offline.",
+      "h1": "Large print mahjong app",
+      "answer": "Large Print Mahjong Puzzles is a calm set of classic games with big type: Mahjong, Solitaire, Sudoku, Word Search, and a daily mini crossword. There are no ads, and it works offline. The App Store listing for this App Store ID may still show the previous name until the current update is approved.",
+      "who": "It is for players who want large type, high contrast, and generous tap targets, including older adults who prefer easy-to-see boards.",
+      "features": [
+        "Mahjong, Solitaire, Sudoku, Word Search, and a daily mini crossword",
+        "A journey map for each game, with levels that grow gently harder",
+        "Stars, daily rewards, and a gentle streak",
+        "No ads, no lives, and no energy meter",
+        "Works offline, with no account required",
+        "High-contrast and colorblind-safe mode"
+      ],
+      "pricing": "Free to download. Every game and journey level is playable, with 3 hints per game. Unlimited Hints is a $4.99 one-time purchase. Premium is $1.99 per month or $12.99 per year, with a 7-day free trial on the annual plan. Prices vary by region.",
+      "privacyUrl": "/seniormahjong/privacy",
+      "supportUrl": "/seniormahjong/support",
+      "ownerLead": "This app was built by Zachary Vorsteg. His app work is described on the",
+      "faqs": [
+        { "q": "Is this a large print mahjong app?", "a": "Yes. It includes Mahjong and other classic puzzles in large print, with high contrast and generous tap targets." },
+        { "q": "What do the optional purchases cost?", "a": "Unlimited Hints is $4.99 one-time. Premium is $1.99 per month or $12.99 per year, with a 7-day free trial on the annual plan." },
+        { "q": "Are there ads?", "a": "No. The current store copy says there are no ads and the app works offline." }
+      ]
+    },
+    {
+      "slug": "harbordrift3d",
+      "appStoreId": "6852960230",
+      "name": "HarborDrift 3D",
+      "query": "boat docking game for iphone",
+      "title": "Boat Docking Game for iPhone",
+      "meta": "A 3D boat docking game with twin throttles, a bow thruster, wind, and current. Free to start. Pro Pass is an optional subscription.",
+      "h1": "Boat docking game for iPhone",
+      "answer": "HarborDrift 3D is a boat docking game. You control port and starboard throttles and a bow thruster while wind and current push the hull toward the berth.",
+      "who": "It is for players who want a docking skill game. The harbors are fictional and are not for navigation or boat training.",
+      "features": [
+        "Separate port and starboard throttles",
+        "Bow thruster, wind, and tidal current",
+        "Free play includes harbors 1 to 4 and the Center Console",
+        "Pro Pass adds harbors 5 to 24 and the Sportfish and Superyacht hulls",
+        "No ads"
+      ],
+      "pricing": "Free to download. Pro Pass is $4.99 per month or $29.99 per year. Prices are in US dollars and may vary by country or region.",
+      "privacyUrl": "/harbordrift3d/privacy",
+      "supportUrl": "/harbordrift3d/support",
+      "ownerLead": "This app was built by Zachary Vorsteg. His app work is described on the",
+      "faqs": [
+        { "q": "What kind of game is HarborDrift 3D?", "a": "It is a 3D boat docking skill game with twin throttles, a bow thruster, wind, and current." },
+        { "q": "What does Pro Pass cost?", "a": "Pro Pass is $4.99 per month or $29.99 per year on the current App Store listing." },
+        { "q": "Can I use it for real docking?", "a": "No. The listing says the harbors are fictional and the game is not for navigation or boat training." }
+      ]
+    },
+    {
+      "slug": "realtydrill",
+      "appStoreId": "6852827970",
+      "name": "RealtyDrill: Real Estate Exam",
+      "query": "real estate exam prep app",
+      "title": "Real Estate Exam Prep App",
+      "meta": "Study for the national and Florida real estate sales associate exams on iPhone, offline. RealtyDrill Plus unlocks the full question bank.",
+      "h1": "Real estate exam prep app",
+      "answer": "RealtyDrill helps you prepare for the national and Florida real estate sales associate exams, offline, with original practice questions and explanations. It is an independent study aid.",
+      "who": "It is for people studying for a real estate sales associate license, including Florida candidates.",
+      "features": [
+        "National and Florida practice questions with explanations",
+        "Timed mock exams",
+        "Real estate math drills and a formula sheet",
+        "Weak-spot review and vocabulary flashcards",
+        "Offline, with no ads and no account"
+      ],
+      "pricing": "Free to download. The free tier includes 30 sample questions, the formula sheet, and the Quick Quiz. RealtyDrill Plus is $9.99 per month or $49.99 per year.",
+      "privacyUrl": "/realtydrill/privacy",
+      "supportUrl": "/realtydrill/support",
+      "ownerLead": "This app was built by Zachary Vorsteg. His app work is described on the",
+      "faqs": [
+        { "q": "Does RealtyDrill cover the Florida exam?", "a": "Yes. The listing includes national questions and Florida questions on licensing, escrow, homestead, and transfer taxes." },
+        { "q": "What does Plus cost?", "a": "RealtyDrill Plus is $9.99 per month or $49.99 per year on the current App Store listing." },
+        { "q": "Are these official exam questions?", "a": "No. The listing says the questions are original study material and the app is not affiliated with DBPR, FREC, or Pearson VUE." }
+      ]
+    },
+    {
+      "slug": "axledrill",
+      "appStoreId": "6852832157",
+      "name": "AxleDrill: CDL Permit Prep",
+      "query": "CDL permit prep app",
+      "title": "CDL Permit Prep App",
+      "meta": "Study for CDL knowledge tests and the pre-trip inspection on iPhone, offline. AxleDrill Plus unlocks all 8 tests and the full question bank.",
+      "h1": "CDL permit prep app",
+      "answer": "AxleDrill helps you study for CDL knowledge tests and the pre-trip inspection, offline, with original practice questions and explanations.",
+      "who": "It is for people preparing for a commercial learner's permit or CDL endorsement knowledge tests.",
+      "features": [
+        "Free tier includes 30 General Knowledge questions and one timed quiz",
+        "Plus unlocks all 8 CDL knowledge tests",
+        "Pre-trip inspection trainer, with every zone on Plus",
+        "Stopping-distance calculator on the free tier",
+        "Offline, with no ads and no account"
+      ],
+      "pricing": "Free to download. The free tier includes 30 General Knowledge questions and one timed quiz. AxleDrill Plus is $7.99 per month or $39.99 per year.",
+      "privacyUrl": "/axledrill/privacy",
+      "supportUrl": "/axledrill/support",
+      "ownerLead": "This app was built by Zachary Vorsteg. His app work is described on the",
+      "faqs": [
+        { "q": "Which CDL tests does AxleDrill cover?", "a": "The listing covers all 8 knowledge tests, including General Knowledge, Air Brakes, Combination Vehicles, and the endorsement tests." },
+        { "q": "What does Plus cost?", "a": "AxleDrill Plus is $7.99 per month or $39.99 per year on the current App Store listing." },
+        { "q": "Does it work offline?", "a": "Yes. The store listing says study is entirely offline." }
+      ]
+    },
+    {
+      "slug": "civicsdrill",
+      "appStoreId": "6852775105",
+      "name": "CivicsDrill: Citizenship Test",
+      "query": "citizenship test app",
+      "title": "Citizenship Test App",
+      "meta": "Study for the U.S. naturalization civics test on iPhone, including the 2008 and 2025 question banks. CivicsDrill Plus unlocks the full banks.",
+      "h1": "Citizenship test app",
+      "answer": "CivicsDrill helps you prepare for the U.S. naturalization civics test and the English reading and writing interview, offline. It includes the 2008 and 2025 civics banks.",
+      "who": "It is for people preparing for a naturalization interview, including applicants who qualify for the 65/20 senior consideration.",
+      "features": [
+        "2008 civics test with 100 questions",
+        "2025 civics test with 128 questions",
+        "Spoken mock interviews",
+        "Reading and writing practice",
+        "65/20 senior mode",
+        "Offline, with no ads and no account"
+      ],
+      "pricing": "Free to download. The free tier includes questions 1 through 25 of each bank and one mock interview per day. CivicsDrill Plus is $4.99 per month or $19.99 per year.",
+      "privacyUrl": "/civicsdrill/privacy",
+      "supportUrl": "/civicsdrill/support",
+      "ownerLead": "This app was built by Zachary Vorsteg. His app work is described on the",
+      "faqs": [
+        { "q": "Which civics tests are included?", "a": "Both the 2008 bank of 100 questions and the 2025 bank of 128 questions." },
+        { "q": "What does Plus cost?", "a": "CivicsDrill Plus is $4.99 per month or $19.99 per year on the current App Store listing." },
+        { "q": "Is there a senior mode?", "a": "Yes. CivicsDrill Plus includes 65/20 senior mode, which studies the 20 marked questions for that special consideration." }
+      ]
+    },
+    {
+      "slug": "vetbinder",
+      "appStoreId": "6852775609",
+      "name": "VetSatchel: Pet Vaccine & Meds",
+      "query": "pet vaccine reminder app",
+      "title": "Pet Vaccine Reminder App",
+      "meta": "Keep pet vaccine dates, medications, and vet visits in a private iPhone binder. The free tier covers 1 pet. VetSatchel Plus unlocks more.",
+      "h1": "Pet vaccine reminder app",
+      "answer": "VetSatchel keeps vaccine dates, medications, weight history, and vet visits for a pet in a private iPhone binder. Records stay on the device.",
+      "who": "It is for dog, cat, and multi-pet owners who want vaccine and medication dates without an account or cloud sync.",
+      "features": [
+        "Pet profiles with microchip, allergies, and vet contact",
+        "Vaccine due dates and overdue status",
+        "Daily medications and monthly preventives",
+        "Weight history and vet visit log",
+        "Offline, with no account and no tracking"
+      ],
+      "pricing": "Free to download. The free version covers 1 pet and up to 5 vaccine and visit records. VetSatchel Plus is $3.99 per month or $24.99 per year.",
+      "privacyUrl": "/vetbinder/privacy",
+      "supportUrl": "/vetbinder/support",
+      "ownerLead": "This app was built by Zachary Vorsteg. His app work is described on the",
+      "faqs": [
+        { "q": "Can VetSatchel remind me when a vaccine is due?", "a": "Yes. It tracks vaccine dates and shows what is current, coming up, or overdue. Reminders are part of VetSatchel Plus." },
+        { "q": "What does Plus cost?", "a": "VetSatchel Plus is $3.99 per month or $24.99 per year on the current App Store listing." },
+        { "q": "Where are the records stored?", "a": "On the iPhone. The listing says there is no account, no cloud, and no tracking." }
+      ]
+    },
+    {
+      "slug": "pulseguard",
+      "appStoreId": "6852959972",
+      "name": "VitaReady: Vitals & Live Timer",
+      "query": "daily readiness score app",
+      "title": "Daily Readiness Score App",
+      "meta": "Turn heart rate variability, resting heart rate, sleep, and activity into a daily readiness score on iPhone. VitaReady Pro is optional.",
+      "h1": "Daily readiness score app",
+      "answer": "VitaReady turns heart rate variability, resting heart rate, sleep, and the previous day's activity into a daily readiness score from 0 to 100, compared with your own baseline. It is for general wellness, not diagnosis.",
+      "who": "It is for people who want a personal readiness score, trend charts, a water log, and timers on iPhone.",
+      "features": [
+        "Daily readiness score from 0 to 100",
+        "Trend charts for readiness, HRV, resting heart rate, sleep, and hydration",
+        "Hydration logging with a daily goal",
+        "Recovery, hydration, and medication interval timers",
+        "Optional Apple Health access, or manual entry"
+      ],
+      "pricing": "Free to download. The free tier includes the daily readiness score, 7-day trends, water logging, and one active timer of each kind. VitaReady Pro is $4.99 per month or $34.99 per year and adds 30-day trends, unlimited timers, and the Wellness Summary PDF. Prices are in US dollars and may vary by region.",
+      "privacyUrl": "/pulseguard/privacy",
+      "supportUrl": "/pulseguard/support",
+      "ownerLead": "This app was built by Zachary Vorsteg. His app work is described on the",
+      "faqs": [
+        { "q": "What goes into the readiness score?", "a": "Heart rate variability, resting heart rate, sleep, and the previous day's activity, compared with a 28-day baseline." },
+        { "q": "What does Pro cost?", "a": "VitaReady Pro is $4.99 per month or $34.99 per year on the current App Store listing." },
+        { "q": "Is VitaReady a medical device?", "a": "No. The listing says it is for general wellness and personal tracking only." }
+      ]
+    }
+  ]
+}

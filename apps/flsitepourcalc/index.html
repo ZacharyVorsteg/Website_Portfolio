@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concrete Pour Calculator App</title>
+    <meta name="description" content="Estimate concrete yardage, rebar, mesh, and ramp slope on iPhone. Free to download, with an optional Site and Pour Pro subscription.">
+    <meta name="author" content="Zachary Vorsteg">
+    <meta name="theme-color" content="#000000">
+    <link rel="canonical" href="https://zacharyvorsteg.com/apps/flsitepourcalc/">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta property="og:title" content="Concrete Pour Calculator App">
+    <meta property="og:description" content="Estimate concrete yardage, rebar, mesh, and ramp slope on iPhone. Free to download, with an optional Site and Pour Pro subscription.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://zacharyvorsteg.com/apps/flsitepourcalc/">
+    <meta property="og:image" content="https://zacharyvorsteg.com/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Concrete Pour Calculator App">
+    <meta name="twitter:description" content="Estimate concrete yardage, rebar, mesh, and ramp slope on iPhone. Free to download, with an optional Site and Pour Pro subscription.">
+    <link rel="stylesheet" href="/styles.css?v=polish-1">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "FL Site & Pour Calc",
+  "operatingSystem": "iOS",
+  "applicationCategory": "UtilitiesApplication",
+  "url": "https://zacharyvorsteg.com/apps/flsitepourcalc/",
+  "installUrl": "https://apps.apple.com/app/id6852614629",
+  "description": "FL Site & Pour Calc estimates concrete cubic yards, truck loads, rebar, mesh, and ramp slope for site work. The figures are planning estimates.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "description": "Free to download. Up to 2 saved pours are free. FL Site & Pour Pro is $14.99 per month or $119.99 per year. Prices are in US dollars and may vary by country.",
+    "url": "https://apps.apple.com/app/id6852614629"
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does the app estimate concrete yardage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It totals cubic yards, truck loads, and bag equivalents for the elements you enter."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does Pro cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "FL Site & Pour Pro is $14.99 per month or $119.99 per year on the current App Store listing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work offline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The store listing describes it as an offline planning calculator."
+      }
+    }
+  ]
+}
+    </script>
+    <style>
+        .svc-hero { padding: 56px 0 48px; margin-top: 80px; }
+        .svc-hero h1 { font-size: clamp(32px, 4vw, 48px); line-height: 1.16; margin-bottom: 16px; }
+        .svc-hero p.lead { font-size: 20px; color: var(--gray-600); line-height: 1.7; max-width: 760px; }
+        .svc-section { padding: 48px 0; border-top: 1px solid var(--gray-200); }
+        .svc-section h2 { font-size: 28px; margin-bottom: 14px; }
+        .svc-section p, .svc-section li { font-size: 17px; color: var(--gray-700); line-height: 1.75; }
+        .svc-section p { max-width: 760px; margin-bottom: 14px; }
+        .svc-list { max-width: 760px; padding-left: 22px; }
+        .store-badge { display: inline-block; margin: 8px 12px 8px 0; line-height: 0; }
+        .store-badge img { display: block; width: 120px; height: 40px; }
+        .faq-item { border-bottom: 1px solid var(--gray-200); padding: 20px 0; max-width: 760px; }
+        .faq-item h3 { font-size: 19px; margin: 0 0 8px; }
+        .faq-item p { margin: 0; }
+    </style>
+    <link rel="stylesheet" href="/site-shell.css?v=ios-nav-1">
+    <link rel="stylesheet" href="/editorial.css?v=ios-nav-1">
+</head>
+<body class="secondary-page">
+    <a href="#main" class="skip-link">Skip to main content</a>
+    <header class="site-header">
+        <div class="container header-container">
+            <a class="logo" href="/">Zachary Vorsteg<span class="logo-subline">Founder &amp; builder · West Palm Beach</span></a>
+            <nav class="desktop-nav" aria-label="Main navigation">
+                <a href="/#disciplines">How I help</a><a href="/#work">Selected work</a><a href="/apps/">iOS apps</a><a href="/about/">About</a><a href="/zach-vorsteg-ai-consultant-west-palm-beach/">AI consultant</a><a href="/blog/">Insights</a>
+                <a href="/?topic=app#contact" class="btn btn-accent">Let's talk <span aria-hidden="true">↗</span></a>
+            </nav>
+            <a class="header-phone" href="tel:+15617186725" aria-label="Call Zachary Vorsteg at 561-718-6725"><span class="hp-long">561-718-6725</span><span class="hp-short" aria-hidden="true">Call</span></a>
+            <button class="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+    <div class="mobile-menu site-menu" id="mobileMenu" hidden>
+        <div class="mobile-menu-content">
+            <button class="mobile-menu-close" type="button" aria-label="Close menu">×</button>
+            <nav aria-label="Mobile navigation">
+                <a href="/#disciplines">How I help</a><a href="/#work">Selected work</a><a href="/apps/">iOS apps</a><a href="/about/">About</a><a href="/zach-vorsteg-ai-consultant-west-palm-beach/">AI consultant</a><a href="/blog/">Insights</a>
+                <a href="/?topic=app#contact" class="btn btn-accent">Let's talk</a><a href="tel:5617186725">Call (561) 718-6725</a>
+            </nav>
+        </div>
+    </div>
+    <main id="main" tabindex="-1">
+        <section class="svc-hero">
+            <div class="container">
+                <div class="hero-eyebrow">concrete pour calculator app</div>
+                <h1>Concrete pour calculator app</h1>
+                <p class="lead">FL Site &amp; Pour Calc estimates concrete cubic yards, truck loads, rebar, mesh, and ramp slope for site work. The figures are planning estimates.</p>
+                <p>
+                    <a class="store-badge" href="https://apps.apple.com/app/id6852614629" target="_blank" rel="noopener"><img src="/apps/download-on-the-app-store.svg" width="120" height="40" alt="Download on the App Store"></a>
+                    <a href="/flsitepourcalc/privacy">Privacy</a>
+                    ·
+                    <a href="/flsitepourcalc/support">Support</a>
+                </p>
+            </div>
+        </section>
+        <section class="svc-section">
+            <div class="container">
+                <h2>Who it is for</h2>
+                <p>It is for contractors and site teams who want a first concrete and site-work check on an iPhone, offline.</p>
+            </div>
+        </section>
+        <section class="svc-section">
+            <div class="container">
+                <h2>Key features</h2>
+                <ul class="svc-list">
+                    <li>Slabs, footings, piers, and thickened edges</li>
+                    <li>Waste buffer and ready-mix truck loads</li>
+                    <li>Rebar grids and welded wire mesh</li>
+                    <li>Curb, gutter, and ramp slope checks</li>
+                    <li>Save up to 2 pours on the free tier</li>
+                </ul>
+            </div>
+        </section>
+        <section class="svc-section">
+            <div class="container">
+                <h2>Pricing</h2>
+                <p>Free to download. Up to 2 saved pours are free. FL Site &amp; Pour Pro is $14.99 per month or $119.99 per year. Prices are in US dollars and may vary by country.</p>
+            </div>
+        </section>
+        <section class="svc-section">
+            <div class="container">
+                <h2>Questions</h2>
+                    <div class="faq-item">
+                        <h3>Does the app estimate concrete yardage?</h3>
+                        <p>Yes. It totals cubic yards, truck loads, and bag equivalents for the elements you enter.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>What does Pro cost?</h3>
+                        <p>FL Site &amp; Pour Pro is $14.99 per month or $119.99 per year on the current App Store listing.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Does it work offline?</h3>
+                        <p>Yes. The store listing describes it as an offline planning calculator.</p>
+                    </div>
+                <p style="margin-top:24px">This app was built by Zachary Vorsteg. His app work is described on the <a href="/ios-app-developer/">iOS app developer page</a>.</p>
+            </div>
+        </section>
+    </main>
+    <footer class="home-footer"><div class="container"><div class="home-footer-top"><div><a class="logo" href="/">Zachary Vorsteg</a><p>West Palm Beach, Florida.</p></div><nav aria-label="Footer navigation"><a href="/apps/">iOS apps</a><a href="/about/">About</a><a href="/privacy/">Privacy Policy</a></nav></div></div></footer>
+    <script src="/app.js?v=conversion-1" defer></script>
+</body>
+</html>

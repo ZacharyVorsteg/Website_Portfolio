@@ -8,6 +8,8 @@ const path = require('node:path');
 
 const ROOT = path.resolve(__dirname, '..');
 const DATA = path.join(ROOT, 'data', 'ios-apps.json');
+const LANDINGS = path.join(ROOT, 'data', 'ios-app-landings.json');
+const TRUSENDA_ID = '6754225499';
 const UA = 'Mozilla/5.0 (compatible; zacharyvorsteg-build/1.0)';
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -76,7 +78,9 @@ function escapeHtml(value) {
 function proofList(apps) {
   return apps.map((app) => {
     const label = app.name || `App Store ID ${app.id}`;
-    return `                    <li><a href="${app.url}" target="_blank" rel="noopener">${escapeHtml(label)}</a></li>`;
+    const external = /^https?:/.test(app.url);
+    const attrs = external ? ' target="_blank" rel="noopener"' : '';
+    return `                    <li><a href="${app.url}"${attrs}>${escapeHtml(label)}</a></li>`;
   }).join('\n');
 }
 
@@ -89,16 +93,27 @@ function updateFile(relative, transform) {
 
 async function main() {
   const data = JSON.parse(fs.readFileSync(DATA, 'utf8'));
+  const landings = fs.existsSync(LANDINGS)
+    ? JSON.parse(fs.readFileSync(LANDINGS, 'utf8')).pages
+    : [];
+  const landingById = new Map(landings.map((page) => [String(page.appStoreId), page]));
   const live = [];
   for (const app of data.apps) {
     if (!app.appStoreId) continue;
     const resolved = await resolveApp(app.appStoreId);
     if (resolved) {
-      live.push({
-        id: String(app.appStoreId),
-        name: resolved.name || `App Store ID ${app.appStoreId}`,
-        url: storeUrl(app.appStoreId),
-      });
+      const id = String(app.appStoreId);
+      const landing = landingById.get(id);
+      let url = storeUrl(id);
+      let name = resolved.name || `App Store ID ${id}`;
+      if (id === TRUSENDA_ID) {
+        url = 'https://trusenda.com';
+        name = 'Trusenda';
+      } else if (landing) {
+        url = `/apps/${landing.slug}/`;
+        name = landing.name;
+      }
+      live.push({ id, name, url });
     }
     await sleep(400);
   }
