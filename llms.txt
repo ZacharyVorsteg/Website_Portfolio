@@ -46,6 +46,7 @@
 - [Ventures](https://zacharyvorsteg.com/ventures/): Every product and site he runs, in one list.
 - [Selected work](https://zacharyvorsteg.com/portfolio/): Founder-built products and business projects. A founder-owned venture is not a client testimonial.
 - [iOS Apps](https://zacharyvorsteg.com/apps/): Curated showcase of the native iOS apps designed and built by Zachary Vorsteg, from commercial real estate, aviation and marine intelligence to trades and business utilities, games, and licensing, family, senior and pet care. Current App Store availability for every app is listed on the page and in the machine-readable catalog: https://zacharyvorsteg.com/apps/catalog.json
+- [Glidefold](https://zacharyvorsteg.com/glidefold/): Free daily paper-plane glide game by Zachary Vorsteg LLC. One seeded course a day, keyed on UTC and the same worldwide. Also playable on the web at https://glidefold.apps.grok.bot. Privacy: https://zacharyvorsteg.com/glidefold/privacy. Support: https://zacharyvorsteg.com/glidefold/support.
 - [Insights](https://zacharyvorsteg.com/blog/): Engineering, business, finance and real estate writing.
 - [Start a conversation](https://zacharyvorsteg.com/#contact): Describe the process, project or business question. A reply is expected within one business day. This is an inquiry, not an automatically scheduled appointment.
 
