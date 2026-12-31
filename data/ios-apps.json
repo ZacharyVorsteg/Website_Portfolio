@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-31",
   "page": "https://zacharyvorsteg.com/apps/",
   "flipInstructions": "To publish an app that clears App Review: set its \"status\" to \"live\" and add \"appStoreUrl\" (https://apps.apple.com/us/app/<slug>/id<appStoreId>). Leave its \"pillar\" unchanged. Then run `node tools/build-ios-apps.cjs` (the Netlify build also runs it) and commit data/ios-apps.json, apps/index.html and apps/catalog.json. Wings group the pillars (pillar.wing). A live app from an Enterprise & Vertical Systems pillar (or the \"live\" pillar) is listed in the \"Live on the App Store\" section at the front of Wing 1. A live app from a Consumer & Interactive Studio pillar stays in its own pillar in Wing 2 with the \"Live on App Store\" badge and App Store link, so consumer apps never move into the enterprise wing. Counts, badges, links and JSON-LD are all derived from this file. Status values: \"live\", \"in_review\", \"coming_soon\". coming_soon cards show the badge \"Coming Soon\" and link to /<slug>/support, exactly like in_review cards, but are never described as in App Review.",
   "wings": [
@@ -167,7 +167,7 @@
       "slug": "warehouserackspec",
       "appStoreId": "6852599798",
       "pillar": "cre-aviation-marine",
-      "status": "in_review",
+      "status": "live",
       "supportPath": "/warehouserackspec/support",
       "category": "BusinessApplication",
       "tagline": "Pallet racking layouts, dock boards and yard ramps",
@@ -175,7 +175,8 @@
       "relatedSites": [
         "dockandrack.com",
         "palmbeachwarehouses.com"
-      ]
+      ],
+      "appStoreUrl": "https://apps.apple.com/us/app/warehouse-rack-spec-calc/id6852599798"
     },
     {
       "name": "MOB & Office Space + TI Calc",
@@ -198,12 +199,13 @@
       "slug": "flsitepourcalc",
       "appStoreId": "6852614629",
       "pillar": "cre-aviation-marine",
-      "status": "in_review",
+      "status": "live",
       "supportPath": "/flsitepourcalc/support",
       "category": "UtilitiesApplication",
       "tagline": "Concrete yardage, rebar, mesh and ramp slopes",
       "description": "An iOS app for planning-level concrete cubic-yardage and truck-load estimates, rebar grid and wire mesh quantity estimates, and ramp slope checks for site work.",
-      "benchmark": "The 2010 ADA Standards for Accessible Design, § 405.2, set a maximum ramp running slope of 1:12 (8.33% grade)."
+      "benchmark": "The 2010 ADA Standards for Accessible Design, § 405.2, set a maximum ramp running slope of 1:12 (8.33% grade).",
+      "appStoreUrl": "https://apps.apple.com/us/app/fl-site-pour-calc/id6852614629"
     },
     {
       "name": "CRE Depreciation & Cost Seg",
@@ -241,7 +243,7 @@
       "slug": "yachtmaintfuel",
       "appStoreId": "6852649166",
       "pillar": "cre-aviation-marine",
-      "status": "in_review",
+      "status": "live",
       "supportPath": "/yachtmaintfuel/support",
       "category": "LifestyleApplication",
       "tagline": "Maintenance and fuel log, range and ownership costs",
@@ -250,14 +252,15 @@
       "relatedSites": [
         "palmbeachsuperyachts.com",
         "palmbeachboatslips.com"
-      ]
+      ],
+      "appStoreUrl": "https://apps.apple.com/us/app/yacht-sportfish-maint-fuel/id6852649166"
     },
     {
       "name": "SpanLedger: LiDAR Site Measure",
       "slug": "clearspanlidar",
       "appStoreId": "6852959350",
       "pillar": "cre-aviation-marine",
-      "status": "in_review",
+      "status": "live",
       "supportPath": "/clearspanlidar/support",
       "category": "BusinessApplication",
       "tagline": "AR spans, clear heights and clearance checks",
@@ -267,14 +270,15 @@
         "yearly": "$119.99",
         "freeTier": true,
         "tier": "SpanLedger Pro"
-      }
+      },
+      "appStoreUrl": "https://apps.apple.com/us/app/spanledger-lidar-site-measure/id6852959350"
     },
     {
       "name": "SiteMemo: Voice Field Report",
       "slug": "sitememo",
       "appStoreId": "6852959991",
       "pillar": "cre-aviation-marine",
-      "status": "in_review",
+      "status": "live",
       "supportPath": "/sitememo/support",
       "category": "BusinessApplication",
       "tagline": "Spoken site walks turned into punch lists and deal memos",
@@ -284,7 +288,8 @@
         "yearly": "$99.99",
         "freeTier": true,
         "tier": "SiteMemo Pro"
-      }
+      },
+      "appStoreUrl": "https://apps.apple.com/us/app/sitememo-voice-field-report/id6852959991"
     },
     {
       "name": "DetailPro CRM",
@@ -362,7 +367,7 @@
       "slug": "homemaintlog",
       "appStoreId": "6852707589",
       "pillar": "trades-business",
-      "status": "in_review",
+      "status": "live",
       "supportPath": "/homemaintlog/support",
       "category": "LifestyleApplication",
       "tagline": "Home care tasks, warranties and receipts",
@@ -372,14 +377,15 @@
         "yearly": "$34.99",
         "freeTier": true,
         "tier": "Home Care Pro"
-      }
+      },
+      "appStoreUrl": "https://apps.apple.com/us/app/home-care-warranty-log/id6852707589"
     },
     {
       "name": "SpanBeacon: BLE & NFC Assets",
       "slug": "fieldlinkble",
       "appStoreId": "6852960336",
       "pillar": "trades-business",
-      "status": "in_review",
+      "status": "live",
       "supportPath": "/fieldlinkble/support",
       "category": "UtilitiesApplication",
       "tagline": "Scan Bluetooth beacons, tag assets and log inspections",
@@ -389,14 +395,15 @@
         "yearly": "$99.99",
         "freeTier": true,
         "tier": "SpanBeacon Pro"
-      }
+      },
+      "appStoreUrl": "https://apps.apple.com/us/app/spanbeacon-ble-nfc-assets/id6852960336"
     },
     {
       "name": "Marina & Yacht Club Tycoon",
       "slug": "marinayachttycoon",
       "appStoreId": "6852683621",
       "pillar": "games",
-      "status": "in_review",
+      "status": "live",
       "supportPath": "/marinayachttycoon/support",
       "category": "GameApplication",
       "tagline": "Build and run a marina and yacht club",
@@ -406,14 +413,15 @@
         "yearly": "$69.99",
         "freeTier": true,
         "tier": "Harbor VIP"
-      }
+      },
+      "appStoreUrl": "https://apps.apple.com/us/app/marina-yacht-club-tycoon/id6852683621"
     },
     {
       "name": "Private Jet & FBO Tycoon",
       "slug": "privatejettycoon",
       "appStoreId": "6852720402",
       "pillar": "games",
-      "status": "in_review",
+      "status": "live",
       "supportPath": "/privatejettycoon/support",
       "category": "GameApplication",
       "tagline": "Run a private jet and FBO business",
@@ -423,14 +431,15 @@
         "yearly": "$69.99",
         "freeTier": true,
         "tier": "FBO Executive VIP"
-      }
+      },
+      "appStoreUrl": "https://apps.apple.com/us/app/private-jet-fbo-tycoon/id6852720402"
     },
     {
       "name": "Large-Print Senior Mahjong",
       "slug": "seniormahjong",
       "appStoreId": "6852740635",
       "pillar": "games",
-      "status": "in_review",
+      "status": "live",
       "supportPath": "/seniormahjong/support",
       "category": "GameApplication",
       "tagline": "Ad-free, large-print solitaire Mahjong",
@@ -440,14 +449,15 @@
         "yearly": "$19.99",
         "freeTier": true,
         "tier": "Senior Mahjong Plus"
-      }
+      },
+      "appStoreUrl": "https://apps.apple.com/us/app/large-print-senior-mahjong/id6852740635"
     },
     {
       "name": "HarborDrift 3D",
       "slug": "harbordrift3d",
       "appStoreId": "6852960230",
       "pillar": "games",
-      "status": "in_review",
+      "status": "live",
       "supportPath": "/harbordrift3d/support",
       "category": "GameApplication",
       "tagline": "Twin-screw boat docking skill game",
@@ -457,14 +467,15 @@
         "yearly": "$29.99",
         "freeTier": true,
         "tier": "Pro Pass"
-      }
+      },
+      "appStoreUrl": "https://apps.apple.com/us/app/harbordrift-3d/id6852960230"
     },
     {
       "name": "RealtyDrill: Real Estate Exam",
       "slug": "realtydrill",
       "appStoreId": "6852827970",
       "pillar": "licensing-family",
-      "status": "in_review",
+      "status": "live",
       "supportPath": "/realtydrill/support",
       "category": "EducationalApplication",
       "tagline": "Real estate sales associate exam prep",
@@ -475,14 +486,15 @@
         "yearly": "$49.99",
         "freeTier": true,
         "tier": "RealtyDrill Plus"
-      }
+      },
+      "appStoreUrl": "https://apps.apple.com/us/app/realtydrill-real-estate-exam/id6852827970"
     },
     {
       "name": "AxleDrill: CDL Permit Prep",
       "slug": "axledrill",
       "appStoreId": "6852832157",
       "pillar": "licensing-family",
-      "status": "in_review",
+      "status": "live",
       "supportPath": "/axledrill/support",
       "category": "EducationalApplication",
       "tagline": "CDL knowledge test and endorsement prep",
@@ -493,14 +505,15 @@
         "yearly": "$39.99",
         "freeTier": true,
         "tier": "AxleDrill Plus"
-      }
+      },
+      "appStoreUrl": "https://apps.apple.com/us/app/axledrill-cdl-permit-prep/id6852832157"
     },
     {
       "name": "CivicsDrill: Citizenship Test",
       "slug": "civicsdrill",
       "appStoreId": "6852775105",
       "pillar": "licensing-family",
-      "status": "in_review",
+      "status": "live",
       "supportPath": "/civicsdrill/support",
       "category": "EducationalApplication",
       "tagline": "Naturalization civics test and interview prep",
@@ -510,7 +523,8 @@
         "yearly": "$19.99",
         "freeTier": true,
         "tier": "CivicsDrill Plus"
-      }
+      },
+      "appStoreUrl": "https://apps.apple.com/us/app/civicsdrill-citizenship-test/id6852775105"
     },
     {
       "name": "Senior Meds & Vitals Binder",
@@ -534,7 +548,7 @@
       "slug": "vetbinder",
       "appStoreId": "6852775609",
       "pillar": "licensing-family",
-      "status": "in_review",
+      "status": "live",
       "supportPath": "/vetbinder/support",
       "category": "LifestyleApplication",
       "tagline": "Private pet vaccine and medication binder",
@@ -544,14 +558,15 @@
         "yearly": "$24.99",
         "freeTier": true,
         "tier": "VetSatchel Plus"
-      }
+      },
+      "appStoreUrl": "https://apps.apple.com/us/app/vetsatchel-pet-vaccine-meds/id6852775609"
     },
     {
       "name": "Toddler Vehicle & Animal World",
       "slug": "toddlerworld",
       "appStoreId": "6852707148",
       "pillar": "licensing-family",
-      "status": "in_review",
+      "status": "coming_soon",
       "supportPath": "/toddlerworld/support",
       "category": "EducationalApplication",
       "tagline": "Offline play for children ages 5 and under",
@@ -568,7 +583,7 @@
       "slug": "kidsbedtimeroutine",
       "appStoreId": "6852742936",
       "pillar": "licensing-family",
-      "status": "in_review",
+      "status": "coming_soon",
       "supportPath": "/kidsbedtimeroutine/support",
       "category": "LifestyleApplication",
       "tagline": "Visual bedtime routine and calm stories",
@@ -585,7 +600,7 @@
       "slug": "pulseguard",
       "appStoreId": "6852959972",
       "pillar": "licensing-family",
-      "status": "in_review",
+      "status": "live",
       "supportPath": "/pulseguard/support",
       "category": "HealthApplication",
       "tagline": "Daily readiness score, hydration log and timers",
@@ -595,7 +610,8 @@
         "yearly": "$34.99",
         "freeTier": true,
         "tier": "VitaReady Pro"
-      }
+      },
+      "appStoreUrl": "https://apps.apple.com/us/app/vitaready-vitals-live-timer/id6852959972"
     }
   ],
   "statusValues": {
