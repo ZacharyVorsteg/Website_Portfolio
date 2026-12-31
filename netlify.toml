@@ -1,7 +1,7 @@
 # Static HTML site - NO framework
 [build]
   publish = "public"
-  command = "npm install && node build-blog.js && node tools/build-ios-apps.cjs && node stage-public.cjs"
+  command = "npm install && node build-blog.js && node tools/build-ios-apps.cjs && node tools/sync-ios-live-proof.cjs && node stage-public.cjs"
   # zacharyvorsteg.com is served by the Netlify site "zacharyvorsteg", which always builds (exit 1).
   # Two stale extra Netlify sites linked to this repo skip their builds (exit 0 = canceled, not failed).
   # Remove this line once those sites are unlinked in the Netlify dashboard.
@@ -114,6 +114,55 @@
 # Canonical apps collection
 [[redirects]]
   from = "/apps.html"
+  to = "/apps/"
+  status = 301
+  force = true
+
+# App-dev buyer URLs that previously 404'd now resolve to the owner page.
+[[redirects]]
+  from = "/ios-app-development/"
+  to = "/ios-app-developer/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ios-app-development"
+  to = "/ios-app-developer/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/app-development/"
+  to = "/ios-app-developer/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/app-development"
+  to = "/ios-app-developer/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/hire-app-developer/"
+  to = "/ios-app-developer/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/hire-app-developer"
+  to = "/ios-app-developer/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ios-apps/"
+  to = "/apps/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ios-apps"
   to = "/apps/"
   status = 301
   force = true

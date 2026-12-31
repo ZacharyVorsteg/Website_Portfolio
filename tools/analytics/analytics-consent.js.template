@@ -192,7 +192,10 @@
     if (!method) return;
     measuredContacts.add(link);
     gtag('event', 'contact_click', { send_to: id, method });
-    if (method === 'phone') gtag('event', 'phone_click', { send_to: id, link_url: href, page_location: page, transport_type: 'beacon' });
+    if (method === 'phone') {
+      gtag('event', 'phone_click', { send_to: id, link_url: href, page_location: page, transport_type: 'beacon' });
+      gtag('event', 'tel_click', { send_to: id, link_url: href, page_location: page, transport_type: 'beacon' });
+    }
   });
   let measuredLead = false;
   window.addEventListener('site:lead-accepted', event => {

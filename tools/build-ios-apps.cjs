@@ -125,8 +125,8 @@ function card(a, index) {
 }
 
 function statusTally(list) {
-  const n = (st) => list.filter((a) => a.status === st).length;
-  return [n('live') ? `${n('live')} live` : '', n('in_review') ? `${n('in_review')} in App Review` : '', n('coming_soon') ? `${n('coming_soon')} coming soon` : ''].filter(Boolean).join(' · ');
+  const liveCount = list.filter((a) => a.status === 'live').length;
+  return liveCount ? `${liveCount} live` : '';
 }
 
 let counter = 0;
@@ -136,9 +136,10 @@ function renderPillar(p) {
   const cards = list.map((a) => card(a, ++counter)).join('\n');
   const num = p.id === 'live' ? 'Collection' : `Pillar ${String(curatedPillars.indexOf(p) + 1).padStart(2, '0')}`;
   const tally = statusTally(list);
+  const eyebrow = tally ? `${num} · ${tally}` : num;
   return `        <section class="ios-pillar" id="${esc(p.id)}" aria-labelledby="${esc(p.id)}-title">
           <div class="ios-pillar-head">
-            <p class="ios-eyebrow">${esc(num)} · ${esc(tally)}</p>
+            <p class="ios-eyebrow">${esc(eyebrow)}</p>
             <h3 id="${esc(p.id)}-title">${esc(p.title)}</h3>
             <p>${esc(p.summary)}</p>
           </div>
@@ -179,13 +180,13 @@ const sections = wings.map((w, wi) => {
   const inner = wingPillars(w).map(renderPillar).filter(Boolean).join('\n\n');
   if (!inner) return '';
   const wa = wingApps(w);
-  const tally = [`${wa.length} apps`, statusTally(wa)].filter(Boolean).join(' · ');
+  const tally = statusTally(wa);
   const infra = w.id === 'enterprise'
     ? `\n        <aside class="ios-infra" aria-label="AI agent infrastructure">\n          <p><strong>AI agent infrastructure:</strong> Zachary Vorsteg's public, read-only MCP server for AI agents and developers: <a href="https://mcp.zachvorsteg.com" target="_blank" rel="noopener">mcp.zachvorsteg.com <span aria-hidden="true">↗</span></a></p>\n        </aside>`
     : '';
   return `      <section class="ios-wing ios-wing-${esc(w.id)}" id="wing-${esc(w.id)}" aria-labelledby="wing-${esc(w.id)}-title">
         <div class="ios-wing-head">
-          <p class="ios-eyebrow">${esc(w.label || `Wing ${wi + 1}`)} · ${esc(tally)}</p>
+          <p class="ios-eyebrow">${esc(tally ? `${w.label || `Wing ${wi + 1}`} · ${tally}` : (w.label || `Wing ${wi + 1}`))}</p>
           <h2 id="wing-${esc(w.id)}-title">${esc(w.title)}</h2>
           <p>${esc(w.summary)}</p>
         </div>${infra}
@@ -196,7 +197,10 @@ ${inner}
 
 const navLinks = wings.map((w) => {
   const links = wingPillars(w).filter((p) => sectionApps(p).length)
-    .map((p) => `<a href="#${esc(p.id)}">${esc(p.label)} <span>${sectionApps(p).length}</span></a>`).join('\n            ');
+    .map((p) => {
+      const liveCount = sectionApps(p).filter((a) => a.status === 'live').length;
+      return `<a href="#${esc(p.id)}">${esc(p.label)}${liveCount ? ` <span>${liveCount}</span>` : ''}</a>`;
+    }).join('\n            ');
   return `<span class="ios-nav-wing"><a class="ios-nav-wing-label" href="#wing-${esc(w.id)}">${esc(w.title)}</a>
             ${links}</span>`;
 }).join('\n            ');
@@ -255,7 +259,7 @@ const graph = {
       '@id': PAGE + '#webpage',
       url: PAGE,
       name: 'iOS Apps by Zachary Vorsteg',
-      description: `A curated showcase of ${counts.total} native iOS apps designed and built by Zachary Vorsteg: ${counts.live} live on the App Store, ${counts.inReview} in App Review${counts.comingSoon ? ` and ${counts.comingSoon} coming soon` : ''}, spanning commercial real estate, aviation and marine intelligence, business utilities, games, and family and care apps.`,
+      description: `${counts.live} native iOS apps by Zachary Vorsteg are live on the App Store, spanning commercial real estate, aviation and marine intelligence, business utilities, games, and family and care apps.`,
       inLanguage: 'en-US',
       isPartOf: { '@type': 'WebSite', '@id': ORIGIN + '/#website', name: 'Zachary Vorsteg', url: ORIGIN + '/' },
       about: { '@id': ORIGIN + '/#person' },
@@ -284,8 +288,8 @@ const graph = {
 };
 const jsonLd = JSON.stringify(graph, null, 2).replace(/</g, '\\u003c');
 
-const title = `iOS Apps by Zachary Vorsteg | ${counts.total} Native Apps, Enterprise to Consumer`;
-const metaDesc = `${counts.total} native iOS apps by Zachary Vorsteg: ${counts.live} live on the App Store, ${counts.inReview} in App Review${counts.comingSoon ? ` and ${counts.comingSoon} coming soon` : ''}, from commercial real estate, aviation and marine calculators to business tools, games and family apps.`;
+const title = `iOS Apps by Zachary Vorsteg | ${counts.live} Live on the App Store`;
+const metaDesc = `${counts.live} native iOS apps by Zachary Vorsteg are live on the App Store. See the live apps, with App Store links, from West Palm Beach.`;
 
 const css = fs.readFileSync(path.join(__dirname, 'ios-apps.css'), 'utf8');
 const chromeTop = fs.readFileSync(path.join(__dirname, 'ios-apps-chrome-top.html'), 'utf8');
@@ -330,8 +334,8 @@ ${jsonLd}
     <link rel="stylesheet" href="/styles.css?v=polish-1">
     <style>
 ${css}    </style>
-    <link rel="stylesheet" href="/site-shell.css?v=polish-1">
-    <link rel="stylesheet" href="/editorial.css">
+    <link rel="stylesheet" href="/site-shell.css?v=ios-nav-1">
+    <link rel="stylesheet" href="/editorial.css?v=ios-nav-1">
 </head>
 ${chromeTop}<main id="main" tabindex="-1">
       <section class="ios-hero" aria-labelledby="ios-hero-title">
@@ -339,17 +343,14 @@ ${chromeTop}<main id="main" tabindex="-1">
           <div>
             <p class="ios-eyebrow">iOS App Collection · Zachary Vorsteg</p>
             <h1 id="ios-hero-title">Native iOS apps, <em>enterprise to consumer.</em></h1>
-            <p class="ios-lede">A curated display case of ${counts.total} native iOS apps designed and built by Zachary Vorsteg in West Palm Beach, Florida: commercial real estate, aviation and marine planning tools, business and trades utilities, simulation games, and apps for licensing, families, seniors and pets. Every app is built and operated by the same person, from professional-grade calculators to kids' apps.</p>
+            <p class="ios-lede">${counts.live} native iOS apps by Zachary Vorsteg are live on the App Store, built in West Palm Beach, Florida: commercial real estate, aviation and marine planning tools, business and trades utilities, simulation games, and apps for licensing, families, seniors and pets. Every live app is built and operated by the same person.</p>
             <div class="ios-hero-actions">
               <a href="#live" class="btn btn-accent">See the collection</a>
               <a href="https://apps.apple.com/us/developer/zachary-vorsteg/id1847188302" class="btn btn-secondary" target="_blank" rel="noopener">App Store developer page <span aria-hidden="true">↗</span></a>
             </div>
           </div>
           <dl class="ios-stats" aria-label="Collection summary">
-            <div class="ios-stat"><dt>iOS apps</dt><dd>${counts.total}</dd></div>
             <div class="ios-stat is-live"><dt>Live on App Store</dt><dd>${counts.live}</dd></div>
-            <div class="ios-stat"><dt>In App Review</dt><dd>${counts.inReview}</dd></div>${counts.comingSoon ? `
-            <div class="ios-stat"><dt>Coming Soon</dt><dd>${counts.comingSoon}</dd></div>` : ''}
           </dl>
         </div>
       </section>
@@ -366,13 +367,13 @@ ${sections}
       <section class="ios-cta" aria-labelledby="ios-cta-title">
         <div>
           <p class="ios-eyebrow">Work with the builder</p>
-          <h2 id="ios-cta-title">Need an app, portal or AI workflow built?</h2>
-          <p>Zachary Vorsteg designs, builds and operates software end to end, from native iOS apps to business systems with a person approving anything that sends, spends or publishes. Start a conversation on zacharyvorsteg.com, or let your AI agent read the public portfolio data.</p>
+          <h2 id="ios-cta-title">Need an iPhone app built?</h2>
+          <p>These live App Store apps are the proof. Hire Zachary Vorsteg to scope, build, TestFlight and submit a native iOS app, with Apple accounts kept in the client's name. Portals and automation stay with CustomLab.ai.</p>
         </div>
         <div class="ios-cta-actions">
-          <a class="primary" href="/#contact">Start a conversation <span aria-hidden="true">↗</span></a>
-          <a href="/portfolio/">See the portfolio <span aria-hidden="true">→</span></a>
-          <a href="https://customlab.ai/" target="_blank" rel="noopener">Custom software at CustomLab.ai <span aria-hidden="true">↗</span></a>
+          <a class="primary" href="/ios-app-developer/">Hire an iOS app developer <span aria-hidden="true">↗</span></a>
+          <a href="/?topic=app#contact">Start an app project <span aria-hidden="true">→</span></a>
+          <a href="https://customlab.ai/software" target="_blank" rel="noopener">Portals and internal tools at CustomLab.ai <span aria-hidden="true">↗</span></a>
           <a href="https://mcp.zachvorsteg.com" target="_blank" rel="noopener">mcp.zachvorsteg.com <span aria-hidden="true">↗</span></a>
         </div>
       </section>

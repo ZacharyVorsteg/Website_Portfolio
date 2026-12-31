@@ -23,6 +23,7 @@ class Page(HTMLParser):
 FAQ_CORE_PAGES = {
     'ai-automation/index.html', 'custom-software/index.html',
     'finance/index.html', 'commercial-real-estate/index.html',
+    'ios-app-developer/index.html',
 }
 
 class FAQText(HTMLParser):
