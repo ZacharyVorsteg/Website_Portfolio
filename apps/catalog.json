@@ -1,19 +1,19 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-31",
   "page": "https://zacharyvorsteg.com/apps/",
   "counts": {
     "total": 33,
-    "live": 3,
-    "inReview": 28,
-    "comingSoon": 2
+    "live": 19,
+    "inReview": 10,
+    "comingSoon": 4
   },
   "wings": [
     {
       "id": "enterprise",
       "title": "Enterprise & Vertical Systems",
       "apps": 21,
-      "live": 3,
+      "live": 10,
       "pillars": [
         "cre-aviation-marine",
         "trades-business"
@@ -23,7 +23,7 @@
       "id": "consumer",
       "title": "Consumer & Interactive Studio",
       "apps": 12,
-      "live": 0,
+      "live": 9,
       "pillars": [
         "games",
         "licensing-family"
@@ -35,45 +35,45 @@
       "id": "live",
       "title": "Live on the App Store",
       "wing": "enterprise",
-      "apps": 3,
+      "apps": 10,
       "members": [
         "trusenda",
         "palmbeachwebsites",
-        "adshandled"
+        "adshandled",
+        "warehouserackspec",
+        "flsitepourcalc",
+        "yachtmaintfuel",
+        "clearspanlidar",
+        "sitememo",
+        "homemaintlog",
+        "fieldlinkble"
       ]
     },
     {
       "id": "cre-aviation-marine",
       "title": "Palm Beach Commercial Real Estate, Aviation & Marine Intelligence",
       "wing": "enterprise",
-      "apps": 12,
+      "apps": 7,
       "members": [
         "palmbeachcreunderwrite",
         "palmbeachjethangar",
         "floridamarineslip",
         "fl1031nnn",
-        "warehouserackspec",
         "mobofficespace",
-        "flsitepourcalc",
         "crecostseg",
-        "jetmissioncalc",
-        "yachtmaintfuel",
-        "clearspanlidar",
-        "sitememo"
+        "jetmissioncalc"
       ]
     },
     {
       "id": "trades-business",
       "title": "Trades, Business & Professional Utilities",
       "wing": "enterprise",
-      "apps": 6,
+      "apps": 4,
       "members": [
         "detailpro",
         "bidledger",
         "milesatchel",
-        "privatebilltracker",
-        "homemaintlog",
-        "fieldlinkble"
+        "privatebilltracker"
       ]
     },
     {
@@ -234,6 +234,130 @@
     },
     {
       "position": 4,
+      "name": "Warehouse & Rack Spec Calc",
+      "slug": "warehouserackspec",
+      "appStoreId": "6852599798",
+      "pillar": "cre-aviation-marine",
+      "wing": "enterprise",
+      "displaySection": "live",
+      "status": "live",
+      "statusLabel": "Live on App Store",
+      "operatingSystem": "iOS",
+      "applicationCategory": "BusinessApplication",
+      "description": "An iOS app for planning warehouse pallet racking layouts and checking dock-board and yard-ramp slope and grade.",
+      "appStoreUrl": "https://apps.apple.com/us/app/warehouse-rack-spec-calc/id6852599798",
+      "supportUrl": "https://zacharyvorsteg.com/warehouserackspec/support",
+      "relatedSites": [
+        "https://dockandrack.com/",
+        "https://palmbeachwarehouses.com/"
+      ]
+    },
+    {
+      "position": 5,
+      "name": "FL Site & Pour Calc",
+      "slug": "flsitepourcalc",
+      "appStoreId": "6852614629",
+      "pillar": "cre-aviation-marine",
+      "wing": "enterprise",
+      "displaySection": "live",
+      "status": "live",
+      "statusLabel": "Live on App Store",
+      "operatingSystem": "iOS",
+      "applicationCategory": "UtilitiesApplication",
+      "description": "An iOS app for planning-level concrete cubic-yardage and truck-load estimates, rebar grid and wire mesh quantity estimates, and ramp slope checks for site work.",
+      "appStoreUrl": "https://apps.apple.com/us/app/fl-site-pour-calc/id6852614629",
+      "supportUrl": "https://zacharyvorsteg.com/flsitepourcalc/support"
+    },
+    {
+      "position": 6,
+      "name": "Yacht & Sportfish Maint + Fuel",
+      "slug": "yachtmaintfuel",
+      "appStoreId": "6852649166",
+      "pillar": "cre-aviation-marine",
+      "wing": "enterprise",
+      "displaySection": "live",
+      "status": "live",
+      "statusLabel": "Live on App Store",
+      "operatingSystem": "iOS",
+      "applicationCategory": "LifestyleApplication",
+      "description": "An iOS app for keeping a personal maintenance and fuel log and for illustrative, on-device planning estimates of yacht and sportfish fuel burn, range, and annual ownership costs.",
+      "appStoreUrl": "https://apps.apple.com/us/app/yacht-sportfish-maint-fuel/id6852649166",
+      "supportUrl": "https://zacharyvorsteg.com/yachtmaintfuel/support",
+      "relatedSites": [
+        "https://palmbeachsuperyachts.com/",
+        "https://palmbeachboatslips.com/"
+      ]
+    },
+    {
+      "position": 7,
+      "name": "SpanLedger: LiDAR Site Measure",
+      "slug": "clearspanlidar",
+      "appStoreId": "6852959350",
+      "pillar": "cre-aviation-marine",
+      "wing": "enterprise",
+      "displaySection": "live",
+      "status": "live",
+      "statusLabel": "Live on App Store",
+      "operatingSystem": "iOS",
+      "applicationCategory": "BusinessApplication",
+      "description": "An iOS app for commercial real estate brokers, warehouse, hangar and marina slip inspectors, and contractors. It measures linear spans, ceiling clear heights, column bay spacing, and floor area and perimeter in augmented reality, using the LiDAR scanner on LiDAR-equipped iPhones and camera tracking on other supported iPhones, and runs hangar, boat slip and warehouse clearance checks. The hangar checks compare door width, door height and hangar depth with a built-in catalog of 10 business aircraft, including the Embraer Phenom 300E (52.2 ft wingspan, 51.33 ft length, 16.75 ft tail height) and Gulfstream G280, G500 and G650ER, or with custom aircraft dimensions. It also offers a Blueprint and manual laser-input mode, 3D sample sites, and dimensioned PDF floor plan and site spec export, and works offline with no account required. Planning measurements only; not a survey or a stamped engineering design.",
+      "appStoreUrl": "https://apps.apple.com/us/app/spanledger-lidar-site-measure/id6852959350",
+      "supportUrl": "https://zacharyvorsteg.com/clearspanlidar/support",
+      "pricing": "Free tier · SpanLedger Pro $14.99/mo or $119.99/yr"
+    },
+    {
+      "position": 8,
+      "name": "SiteMemo: Voice Field Report",
+      "slug": "sitememo",
+      "appStoreId": "6852959991",
+      "pillar": "cre-aviation-marine",
+      "wing": "enterprise",
+      "displaySection": "live",
+      "status": "live",
+      "statusLabel": "Live on App Store",
+      "operatingSystem": "iOS",
+      "applicationCategory": "BusinessApplication",
+      "description": "An iOS app for commercial real estate brokers, general contractors, property managers and inspectors. Walk a property and talk: SiteMemo transcribes spoken notes with on-device speech recognition (typed notes are also supported) and organizes them into site details, punch-list action items with severity tags, estimated cost line items, follow-up deadlines and broker deal-memo takeaways, then produces a Site Inspection / Deal Memo PDF. Notes and reports are processed and stored locally on the device (they may be included in your own iCloud or computer backup if device backups are enabled), and no account is required. Field notes organizer; not an engineering, legal, or appraisal opinion.",
+      "appStoreUrl": "https://apps.apple.com/us/app/sitememo-voice-field-report/id6852959991",
+      "supportUrl": "https://zacharyvorsteg.com/sitememo/support",
+      "pricing": "Free tier · SiteMemo Pro $12.99/mo or $99.99/yr"
+    },
+    {
+      "position": 9,
+      "name": "Home Care & Warranty Log",
+      "slug": "homemaintlog",
+      "appStoreId": "6852707589",
+      "pillar": "trades-business",
+      "wing": "enterprise",
+      "displaySection": "live",
+      "status": "live",
+      "statusLabel": "Live on App Store",
+      "operatingSystem": "iOS",
+      "applicationCategory": "LifestyleApplication",
+      "description": "An iOS app that helps you keep track of home maintenance tasks, appliance and warranty records, and receipt photos, and export personal Home Care & Warranty Log PDFs, using 100% offline on-device storage.",
+      "appStoreUrl": "https://apps.apple.com/us/app/home-care-warranty-log/id6852707589",
+      "supportUrl": "https://zacharyvorsteg.com/homemaintlog/support",
+      "pricing": "Free tier · Home Care Pro $4.99/mo or $34.99/yr"
+    },
+    {
+      "position": 10,
+      "name": "SpanBeacon: BLE & NFC Assets",
+      "slug": "fieldlinkble",
+      "appStoreId": "6852960336",
+      "pillar": "trades-business",
+      "wing": "enterprise",
+      "displaySection": "live",
+      "status": "live",
+      "statusLabel": "Live on App Store",
+      "operatingSystem": "iOS",
+      "applicationCategory": "UtilitiesApplication",
+      "description": "An iOS app for hangars, marinas, warehouses and jobsites that connects an equipment list to the hardware on it. It scans nearby Bluetooth Low Energy beacons and sensors, browses their services and characteristics with a GATT inspector, reads and writes NDEF NFC asset tags, and keeps inspections, readings and a timestamped event log for each asset, with an Asset & Telemetry Report. A Demo Bench with simulated beacons and tags lets you try every step without hardware. Data is stored on the iPhone unless a file is shared or a tag is written, and may be part of your own iCloud or computer backup. No account is required.",
+      "appStoreUrl": "https://apps.apple.com/us/app/spanbeacon-ble-nfc-assets/id6852960336",
+      "supportUrl": "https://zacharyvorsteg.com/fieldlinkble/support",
+      "pricing": "Free tier · SpanBeacon Pro $12.99/mo or $99.99/yr"
+    },
+    {
+      "position": 11,
       "name": "Palm Beach CRE Underwrite",
       "slug": "palmbeachcreunderwrite",
       "appStoreId": "6852568445",
@@ -252,7 +376,7 @@
       ]
     },
     {
-      "position": 5,
+      "position": 12,
       "name": "Jet & Hangar Spec + Tax Calc",
       "slug": "palmbeachjethangar",
       "appStoreId": "6852577168",
@@ -271,7 +395,7 @@
       ]
     },
     {
-      "position": 6,
+      "position": 13,
       "name": "Florida Marine & Slip Calc",
       "slug": "floridamarineslip",
       "appStoreId": "6852584135",
@@ -290,7 +414,7 @@
       ]
     },
     {
-      "position": 7,
+      "position": 14,
       "name": "FL 1031 & NNN Exchange Calc",
       "slug": "fl1031nnn",
       "appStoreId": "6852596068",
@@ -308,26 +432,7 @@
       ]
     },
     {
-      "position": 8,
-      "name": "Warehouse & Rack Spec Calc",
-      "slug": "warehouserackspec",
-      "appStoreId": "6852599798",
-      "pillar": "cre-aviation-marine",
-      "wing": "enterprise",
-      "displaySection": "cre-aviation-marine",
-      "status": "in_review",
-      "statusLabel": "In App Review — Coming Soon",
-      "operatingSystem": "iOS",
-      "applicationCategory": "BusinessApplication",
-      "description": "An iOS app for planning warehouse pallet racking layouts and checking dock-board and yard-ramp slope and grade.",
-      "supportUrl": "https://zacharyvorsteg.com/warehouserackspec/support",
-      "relatedSites": [
-        "https://dockandrack.com/",
-        "https://palmbeachwarehouses.com/"
-      ]
-    },
-    {
-      "position": 9,
+      "position": 15,
       "name": "MOB & Office Space + TI Calc",
       "slug": "mobofficespace",
       "appStoreId": "6852609540",
@@ -346,22 +451,7 @@
       ]
     },
     {
-      "position": 10,
-      "name": "FL Site & Pour Calc",
-      "slug": "flsitepourcalc",
-      "appStoreId": "6852614629",
-      "pillar": "cre-aviation-marine",
-      "wing": "enterprise",
-      "displaySection": "cre-aviation-marine",
-      "status": "in_review",
-      "statusLabel": "In App Review — Coming Soon",
-      "operatingSystem": "iOS",
-      "applicationCategory": "UtilitiesApplication",
-      "description": "An iOS app for planning-level concrete cubic-yardage and truck-load estimates, rebar grid and wire mesh quantity estimates, and ramp slope checks for site work.",
-      "supportUrl": "https://zacharyvorsteg.com/flsitepourcalc/support"
-    },
-    {
-      "position": 11,
+      "position": 16,
       "name": "CRE Depreciation & Cost Seg",
       "slug": "crecostseg",
       "appStoreId": "6852634221",
@@ -380,7 +470,7 @@
       ]
     },
     {
-      "position": 12,
+      "position": 17,
       "name": "Jet & Turboprop Mission Cost",
       "slug": "jetmissioncalc",
       "appStoreId": "6852644334",
@@ -398,58 +488,7 @@
       ]
     },
     {
-      "position": 13,
-      "name": "Yacht & Sportfish Maint + Fuel",
-      "slug": "yachtmaintfuel",
-      "appStoreId": "6852649166",
-      "pillar": "cre-aviation-marine",
-      "wing": "enterprise",
-      "displaySection": "cre-aviation-marine",
-      "status": "in_review",
-      "statusLabel": "In App Review — Coming Soon",
-      "operatingSystem": "iOS",
-      "applicationCategory": "LifestyleApplication",
-      "description": "An iOS app for keeping a personal maintenance and fuel log and for illustrative, on-device planning estimates of yacht and sportfish fuel burn, range, and annual ownership costs.",
-      "supportUrl": "https://zacharyvorsteg.com/yachtmaintfuel/support",
-      "relatedSites": [
-        "https://palmbeachsuperyachts.com/",
-        "https://palmbeachboatslips.com/"
-      ]
-    },
-    {
-      "position": 14,
-      "name": "SpanLedger: LiDAR Site Measure",
-      "slug": "clearspanlidar",
-      "appStoreId": "6852959350",
-      "pillar": "cre-aviation-marine",
-      "wing": "enterprise",
-      "displaySection": "cre-aviation-marine",
-      "status": "in_review",
-      "statusLabel": "In App Review — Coming Soon",
-      "operatingSystem": "iOS",
-      "applicationCategory": "BusinessApplication",
-      "description": "An iOS app for commercial real estate brokers, warehouse, hangar and marina slip inspectors, and contractors. It measures linear spans, ceiling clear heights, column bay spacing, and floor area and perimeter in augmented reality, using the LiDAR scanner on LiDAR-equipped iPhones and camera tracking on other supported iPhones, and runs hangar, boat slip and warehouse clearance checks. The hangar checks compare door width, door height and hangar depth with a built-in catalog of 10 business aircraft, including the Embraer Phenom 300E (52.2 ft wingspan, 51.33 ft length, 16.75 ft tail height) and Gulfstream G280, G500 and G650ER, or with custom aircraft dimensions. It also offers a Blueprint and manual laser-input mode, 3D sample sites, and dimensioned PDF floor plan and site spec export, and works offline with no account required. Planning measurements only; not a survey or a stamped engineering design.",
-      "supportUrl": "https://zacharyvorsteg.com/clearspanlidar/support",
-      "pricing": "Free tier · SpanLedger Pro $14.99/mo or $119.99/yr"
-    },
-    {
-      "position": 15,
-      "name": "SiteMemo: Voice Field Report",
-      "slug": "sitememo",
-      "appStoreId": "6852959991",
-      "pillar": "cre-aviation-marine",
-      "wing": "enterprise",
-      "displaySection": "cre-aviation-marine",
-      "status": "in_review",
-      "statusLabel": "In App Review — Coming Soon",
-      "operatingSystem": "iOS",
-      "applicationCategory": "BusinessApplication",
-      "description": "An iOS app for commercial real estate brokers, general contractors, property managers and inspectors. Walk a property and talk: SiteMemo transcribes spoken notes with on-device speech recognition (typed notes are also supported) and organizes them into site details, punch-list action items with severity tags, estimated cost line items, follow-up deadlines and broker deal-memo takeaways, then produces a Site Inspection / Deal Memo PDF. Notes and reports are processed and stored locally on the device (they may be included in your own iCloud or computer backup if device backups are enabled), and no account is required. Field notes organizer; not an engineering, legal, or appraisal opinion.",
-      "supportUrl": "https://zacharyvorsteg.com/sitememo/support",
-      "pricing": "Free tier · SiteMemo Pro $12.99/mo or $99.99/yr"
-    },
-    {
-      "position": 16,
+      "position": 18,
       "name": "DetailPro CRM",
       "slug": "detailpro",
       "appStoreId": "6849896281",
@@ -465,7 +504,7 @@
       "pricing": "Free tier · Pro $14.99/mo or $119.99/yr"
     },
     {
-      "position": 17,
+      "position": 19,
       "name": "BidLedger: Estimate & Invoice",
       "slug": "bidledger",
       "appStoreId": "6852774456",
@@ -481,7 +520,7 @@
       "pricing": "Free tier · BidLedger Pro $12.99/mo or $99.99/yr"
     },
     {
-      "position": 18,
+      "position": 20,
       "name": "MileSatchel: Mileage Tax Log",
       "slug": "milesatchel",
       "appStoreId": "6852831923",
@@ -497,7 +536,7 @@
       "pricing": "Free tier · MileSatchel Plus $4.99/mo or $29.99/yr"
     },
     {
-      "position": 19,
+      "position": 21,
       "name": "Private Bill & Sub Tracker",
       "slug": "privatebilltracker",
       "appStoreId": "6852761913",
@@ -513,38 +552,6 @@
       "pricing": "Free tier · Private Bills Pro $3.99/mo or $24.99/yr"
     },
     {
-      "position": 20,
-      "name": "Home Care & Warranty Log",
-      "slug": "homemaintlog",
-      "appStoreId": "6852707589",
-      "pillar": "trades-business",
-      "wing": "enterprise",
-      "displaySection": "trades-business",
-      "status": "in_review",
-      "statusLabel": "In App Review — Coming Soon",
-      "operatingSystem": "iOS",
-      "applicationCategory": "LifestyleApplication",
-      "description": "An iOS app that helps you keep track of home maintenance tasks, appliance and warranty records, and receipt photos, and export personal Home Care & Warranty Log PDFs, using 100% offline on-device storage.",
-      "supportUrl": "https://zacharyvorsteg.com/homemaintlog/support",
-      "pricing": "Free tier · Home Care Pro $4.99/mo or $34.99/yr"
-    },
-    {
-      "position": 21,
-      "name": "SpanBeacon: BLE & NFC Assets",
-      "slug": "fieldlinkble",
-      "appStoreId": "6852960336",
-      "pillar": "trades-business",
-      "wing": "enterprise",
-      "displaySection": "trades-business",
-      "status": "in_review",
-      "statusLabel": "In App Review — Coming Soon",
-      "operatingSystem": "iOS",
-      "applicationCategory": "UtilitiesApplication",
-      "description": "An iOS app for hangars, marinas, warehouses and jobsites that connects an equipment list to the hardware on it. It scans nearby Bluetooth Low Energy beacons and sensors, browses their services and characteristics with a GATT inspector, reads and writes NDEF NFC asset tags, and keeps inspections, readings and a timestamped event log for each asset, with an Asset & Telemetry Report. A Demo Bench with simulated beacons and tags lets you try every step without hardware. Data is stored on the iPhone unless a file is shared or a tag is written, and may be part of your own iCloud or computer backup. No account is required.",
-      "supportUrl": "https://zacharyvorsteg.com/fieldlinkble/support",
-      "pricing": "Free tier · SpanBeacon Pro $12.99/mo or $99.99/yr"
-    },
-    {
       "position": 22,
       "name": "Marina & Yacht Club Tycoon",
       "slug": "marinayachttycoon",
@@ -552,11 +559,12 @@
       "pillar": "games",
       "wing": "consumer",
       "displaySection": "games",
-      "status": "in_review",
-      "statusLabel": "In App Review — Coming Soon",
+      "status": "live",
+      "statusLabel": "Live on App Store",
       "operatingSystem": "iOS",
       "applicationCategory": "GameApplication",
       "description": "An iOS game by Zachary Vorsteg. In version 1.0, game progress is saved 100% on-device.",
+      "appStoreUrl": "https://apps.apple.com/us/app/marina-yacht-club-tycoon/id6852683621",
       "supportUrl": "https://zacharyvorsteg.com/marinayachttycoon/support",
       "pricing": "Free tier · Harbor VIP $9.99/mo or $69.99/yr"
     },
@@ -568,11 +576,12 @@
       "pillar": "games",
       "wing": "consumer",
       "displaySection": "games",
-      "status": "in_review",
-      "statusLabel": "In App Review — Coming Soon",
+      "status": "live",
+      "statusLabel": "Live on App Store",
       "operatingSystem": "iOS",
       "applicationCategory": "GameApplication",
       "description": "An iOS simulation game in which you build and run a private jet and fixed-base operator (FBO) business. In version 1.0, game save state is stored 100% offline on-device.",
+      "appStoreUrl": "https://apps.apple.com/us/app/private-jet-fbo-tycoon/id6852720402",
       "supportUrl": "https://zacharyvorsteg.com/privatejettycoon/support",
       "pricing": "Free tier · FBO Executive VIP $9.99/mo or $69.99/yr"
     },
@@ -584,11 +593,12 @@
       "pillar": "games",
       "wing": "consumer",
       "displaySection": "games",
-      "status": "in_review",
-      "statusLabel": "In App Review — Coming Soon",
+      "status": "live",
+      "statusLabel": "Live on App Store",
       "operatingSystem": "iOS",
       "applicationCategory": "GameApplication",
       "description": "A 100% offline, ad-free, large-print solitaire Mahjong game designed for easy reading and relaxed play.",
+      "appStoreUrl": "https://apps.apple.com/us/app/large-print-senior-mahjong/id6852740635",
       "supportUrl": "https://zacharyvorsteg.com/seniormahjong/support",
       "pricing": "Free tier · Senior Mahjong Plus $2.99/mo or $19.99/yr"
     },
@@ -600,11 +610,12 @@
       "pillar": "games",
       "wing": "consumer",
       "displaySection": "games",
-      "status": "in_review",
-      "statusLabel": "In App Review — Coming Soon",
+      "status": "live",
+      "statusLabel": "Live on App Store",
       "operatingSystem": "iOS",
       "applicationCategory": "GameApplication",
       "description": "A real-time 3D boat docking skill game built with Apple's SceneKit. You handle twin-screw boats with separate port and starboard throttles and a bow thruster, while wind and tidal current push the hull as you line up with the berth. It has 24 handcrafted harbors in six chapters, three hulls, chase and overhead cameras, an Endless Wind-Shift challenge, and optional Game Center leaderboards, with no ads and no account required. Fictional harbors inspired by the Palm Beach waterfront; not for navigation or boat training.",
+      "appStoreUrl": "https://apps.apple.com/us/app/harbordrift-3d/id6852960230",
       "supportUrl": "https://zacharyvorsteg.com/harbordrift3d/support",
       "pricing": "Free tier · Pro Pass $4.99/mo or $29.99/yr"
     },
@@ -616,11 +627,12 @@
       "pillar": "licensing-family",
       "wing": "consumer",
       "displaySection": "licensing-family",
-      "status": "in_review",
-      "statusLabel": "In App Review — Coming Soon",
+      "status": "live",
+      "statusLabel": "Live on App Store",
       "operatingSystem": "iOS",
       "applicationCategory": "EducationalApplication",
       "description": "An iOS study app for the real estate sales associate licensing exam, with 240+ original practice questions and detailed explanations (150+ national and 100+ Florida questions) and a timed mock exam simulator. Independent study tool, not affiliated with FREC, DBPR or Pearson VUE.",
+      "appStoreUrl": "https://apps.apple.com/us/app/realtydrill-real-estate-exam/id6852827970",
       "supportUrl": "https://zacharyvorsteg.com/realtydrill/support",
       "pricing": "Free tier · RealtyDrill Plus $9.99/mo or $49.99/yr"
     },
@@ -632,11 +644,12 @@
       "pillar": "licensing-family",
       "wing": "consumer",
       "displaySection": "licensing-family",
-      "status": "in_review",
-      "statusLabel": "In App Review — Coming Soon",
+      "status": "live",
+      "statusLabel": "Live on App Store",
       "operatingSystem": "iOS",
       "applicationCategory": "EducationalApplication",
       "description": "An iOS study app for the CDL knowledge tests for a commercial learner's permit and CDL endorsements, covering all 8 knowledge test categories with 240+ original practice questions, a pre-trip inspection walk-around trainer, an air-brake reference and a stopping distance calculator.",
+      "appStoreUrl": "https://apps.apple.com/us/app/axledrill-cdl-permit-prep/id6852832157",
       "supportUrl": "https://zacharyvorsteg.com/axledrill/support",
       "pricing": "Free tier · AxleDrill Plus $7.99/mo or $39.99/yr"
     },
@@ -648,11 +661,12 @@
       "pillar": "licensing-family",
       "wing": "consumer",
       "displaySection": "licensing-family",
-      "status": "in_review",
-      "statusLabel": "In App Review — Coming Soon",
+      "status": "live",
+      "statusLabel": "Live on App Store",
       "operatingSystem": "iOS",
       "applicationCategory": "EducationalApplication",
       "description": "An iOS study app for the naturalization civics test and interview, with the 2008 civics test (100 questions) and the 2025 civics test (128 questions), spaced-repetition flashcards, spoken mock interviews with scoring, and reading and writing practice. 100% offline and on-device.",
+      "appStoreUrl": "https://apps.apple.com/us/app/civicsdrill-citizenship-test/id6852775105",
       "supportUrl": "https://zacharyvorsteg.com/civicsdrill/support",
       "pricing": "Free tier · CivicsDrill Plus $4.99/mo or $19.99/yr"
     },
@@ -680,11 +694,12 @@
       "pillar": "licensing-family",
       "wing": "consumer",
       "displaySection": "licensing-family",
-      "status": "in_review",
-      "statusLabel": "In App Review — Coming Soon",
+      "status": "live",
+      "statusLabel": "Live on App Store",
       "operatingSystem": "iOS",
       "applicationCategory": "LifestyleApplication",
       "description": "An iOS app that keeps pets' vaccine records, booster dates, medication and flea/tick/heartworm schedules, weight history, vet visits, vet contacts and certificates in one private binder. 100% offline and on-device, with no account required.",
+      "appStoreUrl": "https://apps.apple.com/us/app/vetsatchel-pet-vaccine-meds/id6852775609",
       "supportUrl": "https://zacharyvorsteg.com/vetbinder/support",
       "pricing": "Free tier · VetSatchel Plus $3.99/mo or $24.99/yr"
     },
@@ -696,8 +711,8 @@
       "pillar": "licensing-family",
       "wing": "consumer",
       "displaySection": "licensing-family",
-      "status": "in_review",
-      "statusLabel": "In App Review — Coming Soon",
+      "status": "coming_soon",
+      "statusLabel": "Coming Soon",
       "operatingSystem": "iOS",
       "applicationCategory": "EducationalApplication",
       "description": "An iOS app designed for children ages 5 and under, with 100% on-device offline play, built to be strictly compliant with COPPA and Apple App Store Review Guideline 1.3 (Kids Category).",
@@ -712,8 +727,8 @@
       "pillar": "licensing-family",
       "wing": "consumer",
       "displaySection": "licensing-family",
-      "status": "in_review",
-      "statusLabel": "In App Review — Coming Soon",
+      "status": "coming_soon",
+      "statusLabel": "Coming Soon",
       "operatingSystem": "iOS",
       "applicationCategory": "LifestyleApplication",
       "description": "An iOS app designed for children ages 5 and under (Made for Kids — Ages 5 & Under), with a 100% offline, on-device visual bedtime routine and calm stories, built to be strictly compliant with COPPA and Apple App Store Review Guideline 1.3 (Kids Category).",
@@ -728,11 +743,12 @@
       "pillar": "licensing-family",
       "wing": "consumer",
       "displaySection": "licensing-family",
-      "status": "in_review",
-      "statusLabel": "In App Review — Coming Soon",
+      "status": "live",
+      "statusLabel": "Live on App Store",
       "operatingSystem": "iOS",
       "applicationCategory": "HealthApplication",
       "description": "An iOS general-wellness app that turns heart rate variability, resting heart rate, sleep and the previous day's activity into a daily readiness score from 0 to 100, compared with your own 28-day baseline. It adds trend charts, hydration logging with a daily goal, and recovery, hydration reminder, and medication and supplement interval timers with an in-app countdown and local notifications, plus Siri and Shortcuts actions. Apple Health access is optional, and Manual Entry is available. For general wellness and personal tracking only; not a medical device.",
+      "appStoreUrl": "https://apps.apple.com/us/app/vitaready-vitals-live-timer/id6852959972",
       "supportUrl": "https://zacharyvorsteg.com/pulseguard/support",
       "pricing": "Free tier · VitaReady Pro $4.99/mo or $34.99/yr"
     }
