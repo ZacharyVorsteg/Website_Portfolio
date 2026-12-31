@@ -59,7 +59,11 @@ function injectConsent(dir) {
     // App Review privacy pages that state zero third-party analytics: no analytics or consent scripts on homemaintlog pages.
     // App Review privacy pages that state zero third-party analytics: no analytics or consent scripts on privatejettycoon pages.
     // App Review privacy pages (Wave 3 iOS Apps #16-#18) that state zero third-party analytics: no analytics or consent scripts on seniormahjong, kidsbedtimeroutine (Kids Category / COPPA), or privatebilltracker pages.
-    if (['toddlerworld', 'homemaintlog', 'privatejettycoon', 'seniormahjong', 'kidsbedtimeroutine', 'privatebilltracker', 'vetbinder', 'bidledger', 'civicsdrill', 'milesatchel', 'sitememo', 'pulseguard', 'clearspanlidar', 'harbordrift3d', 'fieldlinkble', 'realtydrill', 'axledrill'].includes(path.relative(out, full).split(path.sep)[0])) continue;
+    const consentPath = path.relative(out, full).split(path.sep);
+    if (['toddlerworld', 'homemaintlog', 'privatejettycoon', 'seniormahjong', 'kidsbedtimeroutine', 'privatebilltracker', 'vetbinder', 'bidledger', 'civicsdrill', 'milesatchel', 'sitememo', 'pulseguard', 'clearspanlidar', 'harbordrift3d', 'fieldlinkble', 'realtydrill', 'axledrill'].includes(consentPath[0])) continue;
+    // Kids landing pages under /apps/ load no analytics or tracking scripts.
+    // Landing pages for apps whose own pages already omit analytics follow the same rule.
+    if (consentPath[0] === 'apps' && ['toddlerworld', 'homemaintlog', 'privatejettycoon', 'seniormahjong', 'kidsbedtimeroutine', 'privatebilltracker', 'vetbinder', 'bidledger', 'civicsdrill', 'milesatchel', 'sitememo', 'pulseguard', 'clearspanlidar', 'harbordrift3d', 'fieldlinkble', 'realtydrill', 'axledrill'].includes(consentPath[1])) continue;
     let html = fs.readFileSync(full, 'utf8');
     if (!html.includes('</head>')) continue;
     // Drop legacy ungated GA4 bootstraps if present
@@ -90,7 +94,11 @@ function injectCfBeacon(dir) {
     // App Review privacy pages that state zero third-party analytics: no fleet telemetry or Cloudflare beacon on homemaintlog pages.
     // App Review privacy pages that state zero third-party analytics: no fleet telemetry or Cloudflare beacon on privatejettycoon pages.
     // App Review privacy pages (Wave 3 iOS Apps #16-#18) that state zero third-party analytics: no fleet telemetry or Cloudflare beacon on seniormahjong, kidsbedtimeroutine (Kids Category / COPPA), or privatebilltracker pages.
-    if (['toddlerworld', 'homemaintlog', 'privatejettycoon', 'seniormahjong', 'kidsbedtimeroutine', 'privatebilltracker', 'vetbinder', 'bidledger', 'civicsdrill', 'milesatchel', 'sitememo', 'pulseguard', 'clearspanlidar', 'harbordrift3d', 'fieldlinkble', 'realtydrill', 'axledrill'].includes(path.relative(out, full).split(path.sep)[0])) continue;
+    const beaconPath = path.relative(out, full).split(path.sep);
+    if (['toddlerworld', 'homemaintlog', 'privatejettycoon', 'seniormahjong', 'kidsbedtimeroutine', 'privatebilltracker', 'vetbinder', 'bidledger', 'civicsdrill', 'milesatchel', 'sitememo', 'pulseguard', 'clearspanlidar', 'harbordrift3d', 'fieldlinkble', 'realtydrill', 'axledrill'].includes(beaconPath[0])) continue;
+    // Kids landing pages under /apps/ load no analytics or tracking scripts.
+    // Landing pages for apps whose own pages already omit analytics follow the same rule.
+    if (beaconPath[0] === 'apps' && ['toddlerworld', 'homemaintlog', 'privatejettycoon', 'seniormahjong', 'kidsbedtimeroutine', 'privatebilltracker', 'vetbinder', 'bidledger', 'civicsdrill', 'milesatchel', 'sitememo', 'pulseguard', 'clearspanlidar', 'harbordrift3d', 'fieldlinkble', 'realtydrill', 'axledrill'].includes(beaconPath[1])) continue;
     let html = fs.readFileSync(full, 'utf8');
     if (!html.includes('</body>')) continue;
     // Fleet telemetry (first-party, cookieless, honors GPC/DNT and the Reject choice), per the 2026-10-31 decision.
