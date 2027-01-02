@@ -17,7 +17,7 @@
 </head>
 <body><div class="wrap">
 <h1>Privacy Policy</h1>
-<div class="upd">zacharyvorsteg.com · Effective December 26, 2026</div>
+<div class="upd">zacharyvorsteg.com · Effective December 26, 2026 · Last updated January 2, 2027</div>
 
 <h2>Who runs this site</h2>
 <p>This site is operated by Zachary Vorsteg LLC (West Palm Beach, Florida). Real estate references on this site relate to Zachary Vorsteg's work as a Florida-licensed real estate Sales Associate (#SL3603483) with Cornerstone Realty, Inc.</p>
@@ -33,6 +33,14 @@
 <p>We also use Cloudflare Web Analytics, which is cookieless and reports aggregate page views without personal identifiers.</p>
 <p>We also record first-party usage signals (page path, referring domain, campaign source, page title, viewport size, scroll depth, time on page, which buttons or links are clicked and their labels, and whether a form is viewed, started or submitted, never what is typed) on servers we operate at customlab.ai. They contain no name, email, phone number or form entries and set no cookies; a temporary per-tab identifier is discarded when the tab closes. They are not sent if your browser sends Do Not Track or Global Privacy Control, and stop from the next page you load after you choose Reject.</p>
 
+<h2 id="mcp-server">Portfolio MCP server (mcp.zachvorsteg.com)</h2>
+<p>Zachary Vorsteg LLC operates a public, zero-login MCP server at <code>https://mcp.zachvorsteg.com/mcp</code>, with a free-only directory endpoint at <code>https://mcp.zachvorsteg.com/mcp/directory</code>. No account or API key is needed.</p>
+<p><strong>What the server receives.</strong> When an AI assistant or other client calls it, the server receives the JSON-RPC request: the method (such as initialize, tools/list or tools/call), the tool name, and the tool inputs. Tool inputs are calculation values such as prices, income, assessed values, tax rates, dimensions or property lists, a topic for the specialist-resource lookup, optional property addresses or free-text labels in property lists, an optional agent identifier, or, for the endpoint readiness check, the public URL to check. The tools do not ask for names, email addresses or phone numbers. Please do not include personal information that a calculation does not need. Like any web request, the connection also carries standard technical data such as the IP address and user agent, which Cloudflare processes to deliver and secure the service.</p>
+<p><strong>How inputs are used.</strong> Inputs are used only to compute or look up the requested result and return it in the same response. The server code does not write requests or tool inputs to a database or file, does not set cookies, and does not send them to analytics or advertising services.</p>
+<p><strong>Third parties.</strong> The endpoint readiness check (<code>verify_agent_trust_score</code>, available through the full <code>/mcp</code> endpoint and the REST API, and excluded from <code>/mcp/directory</code>) sends HTTPS requests to the supplied URL and related discovery paths on that site, may try the site's <code>/mcp</code> path, and may follow validated redirects that can reach other hosts. Query parameters in the supplied URL are sent to the destination. It may also query Cloudflare's public DNS resolver using the hostname. Do not include credentials, access tokens or confidential information in submitted URLs. The other tools run entirely on the server. When x402 payments are enabled for paid-tier tools on the full <code>/mcp</code> endpoint or the REST API, the configured x402 facilitator receives the payment payload and payment requirements for verification and settlement. The server does not separately forward calculator arguments. Cloudflare hosts the server.</p>
+<p><strong>Retention.</strong> The server keeps no stored copy of requests or tool inputs after it responds. Hosting and security records, if kept, are held by Cloudflare under its own terms and retention settings.</p>
+<p><strong>No sale.</strong> We do not sell MCP request data or share it with advertisers or data brokers.</p>
+<p><strong>Your choices.</strong> You can stop using the MCP server at any time. To ask about this policy, use the contact form, call 561-718-6725, or write to Zachary Vorsteg LLC, 1691 Forum Pl, Ste B PMB 1092, West Palm Beach, FL 33401.</p>
 <h2>Cookies</h2>
 <p>Cookies on this site are limited to Google Analytics, subject to the choices above. No advertising cookies are set by this site.</p>
 
